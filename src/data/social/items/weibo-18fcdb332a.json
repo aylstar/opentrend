@@ -1,0 +1,21 @@
+{
+  "id": "weibo-18fcdb332a",
+  "slug": "weibo-洛杉矶发生地震",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 18,
+  "title": "洛杉矶发生地震",
+  "summary": "微博热榜第 18 位：洛杉矶发生地震。",
+  "url": "https://s.weibo.com/weibo?q=%E6%B4%9B%E6%9D%89%E7%9F%B6%E5%8F%91%E7%94%9F%E5%9C%B0%E9%9C%87",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-11-29T03:42:33.030Z",
+  "fetchedAt": "2026-11-29T03:52:46.180Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

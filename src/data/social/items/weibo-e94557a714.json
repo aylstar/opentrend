@@ -1,0 +1,21 @@
+{
+  "id": "weibo-e94557a714",
+  "slug": "weibo-国考",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 1,
+  "title": "国考",
+  "summary": "微博热榜第 1 位：国考。",
+  "url": "https://s.weibo.com/weibo?q=%E5%9B%BD%E8%80%83",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-11-29T03:42:33.030Z",
+  "fetchedAt": "2026-11-29T03:52:46.179Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

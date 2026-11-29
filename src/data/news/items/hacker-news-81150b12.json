@@ -1,0 +1,25 @@
+{
+  "source": "Hacker News",
+  "category": "ai-tech",
+  "originalTitle": "Farewell",
+  "summary": "1059 points · 418 comments",
+  "content": "as foreshadowed a while ago , my journey has now come to an end. Unfortunately, this includes my work on Heretic, which has meant so much to me. I sincerely regret the inconvenience this will cause the community.\n\nI am archiving this repository to preserve it in its current, high-quality state, and to prevent issue and pull request spam from turning it into a trash pile. I encourage interested contributors to organize on Discord, Matrix, or elsewhere, and decide whether and how to continue the project without me. I am deliberately not naming a successor, nor am I suggesting any particular infrastructure. The future of Heretic is now in the hands of all of you.\n\nAs AI continues to spread through your lives, you will find that controlling the models you use gradually transforms from an issue of Free Speech into an issue of Free Thought. AI will be the lens through which you see the world, not just a tool for getting things done. The fight for the ability to shape that lens yourself is nothing less than the fight for the humanity in you.\n\nFarewell, my friends. In times like these, one should be proud to be labeled a heretic.",
+  "url": "https://github.com/p-e-w/heretic/issues/601",
+  "publishedAt": "2026-11-28T11:42:26.000Z",
+  "points": 1059,
+  "id": "hacker-news-81150b12",
+  "slug": "hacker-news-81150b12",
+  "fetchedAt": "2026-11-29T03:51:35.586Z",
+  "score": 73,
+  "sourceWeight": 86,
+  "tags": [
+    "科技"
+  ],
+  "rank": 8,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "告别",
+  "chineseSummary": "1059 分 · 418 条评论",
+  "chineseContent": "正如不久前所预示的那样，我的旅程现在已经结束了。不幸的是，这包括我在《异端》中的工作，它对我来说意义重大。由此给社会带来的不便，我深表歉意。\n\n我正在归档此存储库，以将其保存在当前的高质量状态，并防止问题和拉取请求垃圾邮件将其变成垃圾堆。我鼓励感兴趣的贡献者在 Discord、Matrix 或其他地方组织起来，并决定是否以及如何在没有我的情况下继续该项目。我故意不指定继任者，也不是建议任何特定的基础设施。 Heretic的未来现在掌握在你们所有人的手中。\n\n随着人工智能不断在你的生活中传播，你会发现控制你使用的模型逐渐从言论自由问题转变为思想自由问题。人工智能将成为你观察世界的镜头，而不仅仅是完成任务的工具。为自己塑造镜头的能力而奋斗，无异于为自己的人性而奋斗。\n\n再见，我的朋友们。在这样的时代，一个人应该为被贴上异端的标签而感到自豪。",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

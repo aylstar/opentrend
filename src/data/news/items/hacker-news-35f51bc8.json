@@ -1,0 +1,25 @@
+{
+  "source": "Hacker News",
+  "category": "ai-tech",
+  "originalTitle": "Silently degrading the model's capabilities is sabotage",
+  "summary": "706 points · 286 comments",
+  "content": "@edwinarbus Silently degrading the model’s capabilities on developer tasks that compete with your company’s work IS sabotage. That’s the straight up definition of sabotage. It’s distinct from prompt refusals with clear disclosure of anticompetitive purpose, which is merely shitty.",
+  "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+  "publishedAt": "2026-11-28T15:55:54.000Z",
+  "points": 706,
+  "id": "hacker-news-35f51bc8",
+  "slug": "hacker-news-35f51bc8",
+  "fetchedAt": "2026-11-29T03:51:35.585Z",
+  "score": 81,
+  "sourceWeight": 86,
+  "tags": [
+    "AI"
+  ],
+  "rank": 2,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "默默地降低模型的能力是破坏行为",
+  "chineseSummary": "706 分 · 286 条评论",
+  "chineseContent": "@edwinarbus 在与公司工作竞争的开发人员任务上默默地降低模型的能力是破坏行为。这就是破坏的直接定义。这与明确披露反竞争目的而立即拒绝是不同的，后者简直就是糟糕的。",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "weibo-0d3b2d9521",
+  "slug": "weibo-iphoneduo直播中爆屏",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 2,
+  "title": "iPhoneDuo直播中爆屏",
+  "summary": "微博热榜第 2 位：iPhoneDuo直播中爆屏。",
+  "url": "https://s.weibo.com/weibo?q=iPhoneDuo%E7%9B%B4%E6%92%AD%E4%B8%AD%E7%88%86%E5%B1%8F",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-11-29T03:42:33.030Z",
+  "fetchedAt": "2026-11-29T03:52:46.179Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "weibo-8897681775",
+  "slug": "weibo-避风塘-炸味精",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 9,
+  "title": "避风塘 炸味精",
+  "summary": "微博热榜第 9 位：避风塘 炸味精。",
+  "url": "https://s.weibo.com/weibo?q=%E9%81%BF%E9%A3%8E%E5%A1%98%20%E7%82%B8%E5%91%B3%E7%B2%BE",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-11-29T03:42:33.030Z",
+  "fetchedAt": "2026-11-29T03:52:46.179Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

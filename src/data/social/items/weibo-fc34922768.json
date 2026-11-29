@@ -1,0 +1,21 @@
+{
+  "id": "weibo-fc34922768",
+  "slug": "weibo-国乒vs巴西",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 10,
+  "title": "国乒vs巴西",
+  "summary": "微博热榜第 10 位：国乒vs巴西。",
+  "url": "https://s.weibo.com/weibo?q=%E5%9B%BD%E4%B9%92vs%E5%B7%B4%E8%A5%BF",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-11-29T03:42:33.030Z",
+  "fetchedAt": "2026-11-29T03:52:46.179Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

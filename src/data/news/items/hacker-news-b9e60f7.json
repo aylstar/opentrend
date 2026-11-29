@@ -1,0 +1,25 @@
+{
+  "source": "Hacker News",
+  "category": "ai-tech",
+  "originalTitle": "Show HN: I made a tiny live replica of SFO",
+  "summary": "343 points · 112 comments",
+  "content": "Hey all! For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up in the bay area and have spent a lot of time at this airport, so it felt like a good way to pay omage to a place that almost feels like a second home. I welcome feedback, and hope you have fun exploring!!",
+  "url": "https://tinysfo.com/",
+  "publishedAt": "2026-11-28T20:19:37.000Z",
+  "points": 343,
+  "id": "hacker-news-b9e60f7",
+  "slug": "hacker-news-b9e60f7",
+  "fetchedAt": "2026-11-29T03:51:35.585Z",
+  "score": 76,
+  "sourceWeight": 86,
+  "tags": [
+    "科技"
+  ],
+  "rank": 3,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "Show HN：我做了一个 SFO 的小型实时复制品",
+  "chineseSummary": "343 分 · 112 条评论",
+  "chineseContent": "嘿大家！在过去的几周里，我一直在开发一个在浏览器中运行的 SFO 小型副本。它有现场飞机、真正的 ATC、定制制服、AirTrain、BART 和大量的复活节彩蛋！我在湾区长大，在这个机场度过了很多时间，所以感觉这是一个向这个几乎感觉像第二个家的地方致敬的好方法。我欢迎反馈，并希望您探索愉快！",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

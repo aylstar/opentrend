@@ -1,0 +1,24 @@
+{
+  "source": "BBC",
+  "category": "global",
+  "originalTitle": "Watch: Flight aborts landing at LAX due to earthquake",
+  "summary": "Video captures the moment a magnitude 5.0 earthquake forced a Delta Air Lines flight to abort its landing.",
+  "url": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss",
+  "publishedAt": "2026-11-29T00:15:37.000Z",
+  "id": "bbc-2acf2382",
+  "slug": "bbc-2acf2382",
+  "content": "Video captures the moment a magnitude 5.0 earthquake forced a Delta Air Lines flight to abort its landing.",
+  "fetchedAt": "2026-11-29T03:51:35.581Z",
+  "score": 77,
+  "sourceWeight": 90,
+  "tags": [
+    "视频"
+  ],
+  "rank": 12,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "观看：航班因地震而中止在洛杉矶国际机场降落",
+  "chineseSummary": "视频捕捉到了 5.0 级地震迫使达美航空一架航班中止着陆的瞬间。",
+  "chineseContent": "视频捕捉到了 5.0 级地震迫使达美航空一架航班中止着陆的瞬间。",
+  "whyItMatters": "这条信息属于全球新闻信号，适合用于观察外部环境、政策变化、地缘风险和市场情绪。",
+  "translationStatus": "translated"
+}
