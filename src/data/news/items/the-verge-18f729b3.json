@@ -1,0 +1,24 @@
+{
+  "source": "The Verge",
+  "category": "ai-tech",
+  "originalTitle": "RuneScape breached, dev says change your password ASAP",
+  "summary": "RuneScape and Old School RuneScape went offline Saturday after developer Jagex detected unauthorized access to its systems. It later confirmed a breach that exposed millions of player email addresses and potentially hashed passwords and authenticator information. Service has been restored, and Jagex is recommending that all players immediately change their passwords. While it's very difficult […]",
+  "url": "https://www.theverge.com/tech/1045947/runescape-breach",
+  "publishedAt": "2026-11-29T20:02:26.000Z",
+  "id": "the-verge-18f729b3",
+  "slug": "the-verge-18f729b3",
+  "content": "RuneScape and Old School RuneScape went offline Saturday after developer Jagex detected unauthorized access to its systems. It later confirmed a breach that exposed millions of player email addresses and potentially hashed passwords and authenticator information. Service has been restored, and Jagex is recommending that all players immediately change their passwords. While it’s very difficult to decrypt a hashed password, it’s best to take precautions. Jagex also said that if you were using an authenticator app for two-factor it has been temporarily disabled, and you’ll need to use email authentication to sign in. Users can set up their preferred method again once logged in. [Media: https://twitter.com/RuneScape/status/2126854830391988668] The company says that no “game information, payment details or other sensitive data has been exposed.” Still, it encouraged players to remain vigilant against phishing scams and has pledged to “Make Good for the time lost.” What that means exactly isn’t clear at the moment, but Jagex says it’ll “have more info for you later this week.”",
+  "fetchedAt": "2026-11-30T04:21:58.457Z",
+  "score": 72,
+  "sourceWeight": 80,
+  "tags": [
+    "安全"
+  ],
+  "rank": 11,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "RuneScape 被泄露，开发者表示尽快更改密码",
+  "chineseSummary": "在开发商 Jagex 检测到对其系统进行未经授权的访问后，RuneScape 和 Old School RuneScape 周六下线。后来证实了一次泄露事件，该事件暴露了数百万玩家的电子邮件地址以及可能经过哈希处理的密码和身份验证器信息。服务已恢复，Jagex 建议所有玩家立即更改密码。虽然这非常困难[…]",
+  "chineseContent": "在开发商 Jagex 检测到对其系统进行未经授权的访问后，RuneScape 和 Old School RuneScape 周六下线。后来证实了一次泄露事件，该事件暴露了数百万玩家的电子邮件地址以及可能经过哈希处理的密码和身份验证器信息。服务已恢复，Jagex 建议所有玩家立即更改密码。虽然解密哈希密码非常困难，但最好采取预防措施。 Jagex还表示，如果你使用双因素身份验证器应用程序，它已被暂时禁用，你需要使用电子邮件身份验证才能登录。用户登录后可以再次设置他们的首选方法。[媒体：https://twitter.com/RuneScape/status/2126854830391988668]该公司表示，没有“游戏信息、支付详细信息或其他敏感数据被泄露”。尽管如此，它仍然鼓励玩家对网络钓鱼诈骗保持警惕，并承诺“弥补失去的时间”。目前尚不清楚这到底意味着什么，但 Jagex 表示“本周晚些时候将向您提供更多信息”。",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

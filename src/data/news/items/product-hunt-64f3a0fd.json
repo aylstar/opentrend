@@ -1,25 +1,24 @@
 {
   "source": "Product Hunt",
   "category": "ai-tech",
-  "originalTitle": "GLM-5.3-Flash",
-  "summary": "The first natively multimodal model in GLM-5 series Discussion | Link",
+  "originalTitle": "GLM-5.4",
+  "summary": "Z.ai's first loop transformer, built for coding Discussion | Link",
   "url": "https://www.producthunt.com/products/z-ai",
-  "publishedAt": "2026-08-26T15:01:51.000Z",
+  "publishedAt": "2026-11-23T10:05:45.000Z",
   "id": "product-hunt-64f3a0fd",
   "slug": "product-hunt-64f3a0fd",
-  "content": "The first natively multimodal model in GLM-5 series Discussion | Link",
-  "fetchedAt": "2026-08-28T06:59:01.483Z",
-  "score": 73,
+  "content": "Z.ai's first loop transformer, built for coding Discussion | Link",
+  "fetchedAt": "2026-11-30T04:21:58.455Z",
+  "score": 69,
   "sourceWeight": 84,
   "tags": [
-    "AI",
     "全球"
   ],
-  "rank": 15,
+  "rank": 17,
   "contentStatus": "fetch-failed",
-  "chineseTitle": "GLM-5.3-Flash",
-  "chineseSummary": "The first natively multimodal model in GLM-5 series Discussion | Link",
-  "chineseContent": "The first natively multimodal model in GLM-5 series Discussion | Link",
-  "whyItMatters": "该条目已进入今日趋势池，后续可在翻译服务恢复后自动补全中文解读。",
-  "translationStatus": "fallback"
+  "chineseTitle": "GLM-5.4",
+  "chineseSummary": "Z.ai 的第一个循环变压器，专为编码而设计关联",
+  "chineseContent": "Z.ai 的第一个循环变压器，专为编码而设计关联",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
 }

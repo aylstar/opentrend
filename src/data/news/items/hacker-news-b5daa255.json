@@ -1,0 +1,25 @@
+{
+  "source": "Hacker News",
+  "category": "ai-tech",
+  "originalTitle": "Claude and I found a dwarf planet candidate",
+  "summary": "217 points · 100 comments",
+  "content": "Claude and I found a dwarf planet candidate. It's the ~50th largest known object in our entire solar system. That includes the Sun, planets, and moons. Among minor planets, it ranks ~27th.\n\nThe Rubin Observatory is a new observatory in Chile with the largest camera ever built. We found traces of the object in its 2025 data, in a crowded strip of the Milky Way.\n\nFor a week, we couldn't find more proof it existed. While the Rubin data was still strong, it was very suspicious that the object didn't appear in any older survey. Then Fable 5.2, a Claude model that released during our analysis, spotted a bug in the orbit code.\n\nWith the code fixed, we tested 50 billion orbits against old public telescope images. One hit.\n\nThe object was there in 2013, 2014, 2015, 2017, 2018, and 2019 across the Dark Energy Camera and the Canada-France-Hawaii Telescope. It had been sitting in public archives for 12 years.\n\nIn all, we found it in 13 archival images from 2013 to 2019. With Rubin’s 2025 sightings, that’s a 12-year track, and one orbit fits every position to within 0.08 arcseconds.\n\nIt's ~590 km wide based on best estimates. Using albedos measured from distant bodies beyond Neptune (TNOs) of similar brightness, the likely range is 462 km to 707 km, though the object may reach above 1000 km.\n\nA dwarf planet is in part defined by its ability to pull itself round. While we can't yet be sure of the object's shape, its large size makes this a borderline candidate for dwarf planet status.\n\nThe object is currently twice as far out as Pluto, with a rather eccentric orbit (32 to 79 au, tilted 12° to the planets' orbits). It takes 410 Earth years to orbit, and sunlight takes 10.9 hours to reach it.\n\nIt's filed with the Minor Planet Center and doesn't have a name yet. Our next goal is an official designation, then measurements of its size and shape (a stellar occultation, or ALMA). A search for moons would also help. If it has one, the moon’s orbit would give its mass and density.\n\nThis is the first of many exciting astronomy announcements we're making at Macrogrants. Thank you to my collaborators Will DePue and Luke Farritor.\n\nI'm very grateful to astronomer Mario Juric of Rubin's Solar System team for verifying the find, and to University of Washington astronomers Joseph Murtagh and Colin Orion Chandler for further analysis.",
+  "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+  "publishedAt": "2026-11-29T23:39:37.000Z",
+  "points": 217,
+  "id": "hacker-news-b5daa255",
+  "slug": "hacker-news-b5daa255",
+  "fetchedAt": "2026-11-30T04:21:58.454Z",
+  "score": 75,
+  "sourceWeight": 86,
+  "tags": [
+    "科技"
+  ],
+  "rank": 4,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "克劳德和我找到了一颗矮行星候选者",
+  "chineseSummary": "217 分 · 100 条评论",
+  "chineseContent": "克劳德和我找到了一颗矮行星候选者。它是整个太阳系中第 50 大已知天体。其中包括太阳、行星和卫星。在小行星中，它排名第 27 位。\n\n鲁宾天文台是智利的一座新天文台，拥有有史以来最大的相机。我们在 2025 年的数据中发现了该物体的踪迹，位于银河系的一条拥挤地带。\n\n一周以来，我们找不到更多证据证明它存在。虽然鲁宾的数据仍然很强大，但令人非常怀疑的是，该物体没有出现在任何较早的调查中。然后，在我们的分析过程中发布的克劳德模型《神鬼寓言 5.2》发现了轨道代码中的一个错误。\n\n代码修复后，我们针对旧的公共望远镜图像测试了 500 亿个轨道。一击。\n\n该物体曾于 2013 年、2014 年、2015 年、2017 年、2018 年和 2019 年出现在暗能量相机和加拿大-法国-夏威夷望远镜的上方。它已在公共档案馆保存了 12 年。\n\n总之，我们在 2013 年至 2019 年的 13 张档案图像中发现了它。鲁宾在 2025 年的目击事件，这是一个 12 年的轨迹，一个轨道将每个位置的误差控制在 0.08 弧秒以内。\n\n根据最佳估计，其宽度约为 590 公里。使用从海王星以外的具有相似亮度的遥远天体（TNO）测量的反照率，可能的范围是 462 公里到 707 公里，尽管该物体可能达到 1000 公里以上。\n\n矮行星的部分定义是其自转能力。虽然我们还不能确定该物体的形状，但其巨大的尺寸使其成为矮行星状态的边缘候选者。\n\n目前该物体距离冥王星的距离是冥王星的两倍，其轨道相当偏心（32至79天文单位，与行星轨道倾斜12°）。它绕轨道运行需要 410 个地球年，阳光需要 10.9 小时才能到达它。\n\n它已向小行星中心提交，但尚未命名。我们的下一个目标是正式命名，然后测量其大小和形状（恒星掩星，或 ALMA）。寻找卫星也会有所帮助。如果有的话，月球的轨道就会给出它的质量和密度。\n\n这是我们在 Macrogrants 上发布的许多激动人心的天文学公告中的第一个。感谢我的合作者威尔·德普和卢克·法里托。\n\n我非常感谢鲁宾太阳系团队的天文学家 Mario Juric 验证了这一发现，并感谢华盛顿大学天文学家 Joseph Murtagh 和 Colin Orion Chandler 进行了进一步分析。",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

@@ -1,0 +1,25 @@
+{
+  "source": "Hacker News",
+  "category": "ai-tech",
+  "originalTitle": "Researchers make AI text generation up to 7.5x faster without changing output",
+  "summary": "53 points · 5 comments",
+  "content": "arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\n\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\n\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .",
+  "url": "https://arxiv.org/abs/2611.33896",
+  "publishedAt": "2026-11-30T01:08:47.000Z",
+  "points": 53,
+  "id": "hacker-news-6fc76904",
+  "slug": "hacker-news-6fc76904",
+  "fetchedAt": "2026-11-30T04:21:58.454Z",
+  "score": 73,
+  "sourceWeight": 86,
+  "tags": [
+    "AI"
+  ],
+  "rank": 6,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "研究人员在不改变输出的情况下使 AI 文本生成速度提高了 7.5 倍",
+  "chineseSummary": "53 分 · 5 条评论",
+  "chineseContent": "arXivLabs 是一个框架，允许合作者直接在我们的网站上开发和共享新的 arXiv 功能。\n\n与 arXivLabs 合作的个人和组织都接受并接受了我们开放、社区、卓越和用户数据隐私的价值观。 arXiv 致力于这些价值观，并且只与遵守这些价值观的合作伙伴合作。\n\n您有一个能为 arXiv 社区增加价值的项目想法吗？了解有关 arXivLabs 的更多信息。",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "weibo-53aaf9d1cb",
+  "slug": "weibo-神舟二十三号返回全记录",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 3,
+  "title": "神舟二十三号返回全记录",
+  "summary": "微博热榜第 3 位：神舟二十三号返回全记录。",
+  "url": "https://s.weibo.com/weibo?q=%E7%A5%9E%E8%88%9F%E4%BA%8C%E5%8D%81%E4%B8%89%E5%8F%B7%E8%BF%94%E5%9B%9E%E5%85%A8%E8%AE%B0%E5%BD%95",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-11-30T04:02:32.240Z",
+  "fetchedAt": "2026-11-30T04:22:49.485Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}
