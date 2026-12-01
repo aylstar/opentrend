@@ -1,0 +1,24 @@
+{
+  "source": "Financial Times",
+  "category": "finance",
+  "originalTitle": "Eurozone inflation eases to 3.7% in November",
+  "summary": "Consumer price growth remains far above the ECB’s 2% target",
+  "url": "https://www.ft.com/content/70330e23-e499-40bc-abcd-ab54a93b3128?syn-25a6b1a6=1",
+  "publishedAt": "2026-12-01T10:43:20.000Z",
+  "id": "financial-times-2d73c1ae",
+  "slug": "financial-times-2d73c1ae",
+  "content": "Consumer price growth remains far above the ECB’s 2% target",
+  "fetchedAt": "2026-12-01T11:58:30.307Z",
+  "score": 90,
+  "sourceWeight": 93,
+  "tags": [
+    "金融"
+  ],
+  "rank": 15,
+  "contentStatus": "fetch-failed",
+  "chineseTitle": "Eurozone inflation eases to 3.7% in November",
+  "chineseSummary": "Consumer price growth remains far above the ECB’s 2% target",
+  "chineseContent": "Consumer price growth remains far above the ECB’s 2% target",
+  "whyItMatters": "该条目已进入今日趋势池，后续可在翻译服务恢复后自动补全中文解读。",
+  "translationStatus": "fallback"
+}

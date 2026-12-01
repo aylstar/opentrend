@@ -6591,3 +6591,100 @@
 {"type":"article_fetch_error","at":"2026-11-30T04:22:00.756Z","id":"investing-e70f6925","source":"Investing","url":"https://www.investing.com/news/stock-market-news/why-is-daiichi-life-stock-rallying-today-93CH-5054878","error":"403 Forbidden"}
 {"type":"article_fetch_error","at":"2026-11-30T04:22:01.545Z","id":"investing-5366df4a","source":"Investing","url":"https://www.investing.com/analysis/why-trumps-tariffs-have-failed-to-reverse-americas-growing-trade-deficit-200692468","error":"403 Forbidden"}
 {"type":"news_report_generated","at":"2026-11-30T04:22:45.821Z","date":"2026-11-30","total":80,"global":20,"aiTech":20,"finance":30,"youtube":10}
+{"type":"source_error","at":"2026-12-01T11:58:20.270Z","source":"Guardian","url":"https://content.guardianapis.com/search?api-key=test&show-fields=trailText,bodyText,headline&page-size=20&order-by=newest","error":"401 Unauthorized"}
+{"type":"source_error","at":"2026-12-01T11:58:30.296Z","source":"GDELT","url":"https://api.gdeltproject.org/api/v2/doc/doc?query=(world%20OR%20economy%20OR%20technology%20OR%20policy)&mode=ArtList&format=json&maxrecords=30&sort=HybridRel","error":"429 Too Many Requests"}
+{"type":"article_fetch_error","at":"2026-12-01T11:58:30.617Z","id":"product-hunt-64ecdac6","source":"Product Hunt","url":"https://www.producthunt.com/products/inba","error":"403 Forbidden"}
+{"type":"article_fetch_error","at":"2026-12-01T11:58:30.618Z","id":"product-hunt-f952f1b","source":"Product Hunt","url":"https://www.producthunt.com/products/aws-quick-docs-sheets-slides","error":"403 Forbidden"}
+{"type":"article_fetch_error","at":"2026-12-01T11:58:31.106Z","id":"product-hunt-7ed8f60a","source":"Product Hunt","url":"https://www.producthunt.com/products/browser-layer","error":"403 Forbidden"}
+{"type":"article_fetch_error","at":"2026-12-01T11:58:31.107Z","id":"product-hunt-2c8be617","source":"Product Hunt","url":"https://www.producthunt.com/products/rho","error":"403 Forbidden"}
+{"type":"article_fetch_error","at":"2026-12-01T11:58:31.108Z","id":"product-hunt-835e4f1a","source":"Product Hunt","url":"https://www.producthunt.com/products/mistral-7b","error":"403 Forbidden"}
+{"type":"article_fetch_error","at":"2026-12-01T11:58:31.111Z","id":"product-hunt-410ffc11","source":"Product Hunt","url":"https://www.producthunt.com/products/xiaomi-lens-0","error":"403 Forbidden"}
+{"type":"article_fetch_error","at":"2026-12-01T11:58:31.143Z","id":"product-hunt-43013d11","source":"Product Hunt","url":"https://www.producthunt.com/products/aulopolis-slides","error":"403 Forbidden"}
+{"type":"article_fetch_error","at":"2026-12-01T11:58:32.595Z","id":"financial-times-2d73c1ae","source":"Financial Times","url":"https://www.ft.com/content/70330e23-e499-40bc-abcd-ab54a93b3128?syn-25a6b1a6=1","error":"403 Forbidden"}
+{"type":"article_fetch_error","at":"2026-12-01T11:58:32.598Z","id":"financial-times-bd7772c4","source":"Financial Times","url":"https://www.ft.com/content/2a4f40ea-c83c-4d00-88de-cb623a999c71?syn-25a6b1a6=1","error":"403 Forbidden"}
+{"type":"article_fetch_error","at":"2026-12-01T11:58:32.608Z","id":"financial-times-3348b872","source":"Financial Times","url":"https://www.ft.com/content/2775844a-b8ee-408f-86a4-48e642521202?syn-25a6b1a6=1","error":"403 Forbidden"}
+{"type":"article_fetch_error","at":"2026-12-01T11:58:33.012Z","id":"marketwatch-1f83c651","source":"MarketWatch","url":"https://www.marketwatch.com/story/stock-market-rebounds-are-a-trap-says-strategist-who-warns-the-bull-run-has-already-peaked-d9c36335?mod=mw_rss_topstories","error":"401 HTTP Forbidden"}
+{"type":"article_fetch_error","at":"2026-12-01T11:58:33.017Z","id":"marketwatch-fe9a7765","source":"MarketWatch","url":"https://www.marketwatch.com/story/one-banks-outrageous-2027-bets-include-a-trump-resignation-the-s-p-500-falling-into-a-bear-market-and-a-ban-on-human-driving-0d8f4687?mod=mw_rss_topstories","error":"401 HTTP Forbidden"}
+{"type":"article_fetch_error","at":"2026-12-01T11:58:33.051Z","id":"marketwatch-4fea2dd6","source":"MarketWatch","url":"https://www.marketwatch.com/story/will-stocks-go-up-in-december-what-history-shows-for-the-dow-s-p-500-and-nasdaq-2dd8622a?mod=mw_rss_topstories","error":"401 HTTP Forbidden"}
+{"type":"article_fetch_error","at":"2026-12-01T11:58:33.212Z","id":"marketwatch-ee52ca83","source":"MarketWatch","url":"https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories","error":"401 HTTP Forbidden"}
+{"type":"article_fetch_error","at":"2026-12-01T11:58:33.270Z","id":"yahoo-finance-e9da315f","source":"Yahoo Finance","url":"https://beincrypto.com/tom-lee-2027-outlook-nvidia-cisco/?.tsrc=rss","error":"403 Forbidden"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:38.580Z","id":"bbc-1997c965","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:38.862Z","id":"bbc-99cd9b81","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:39.123Z","id":"bbc-d9e80b53","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:39.354Z","id":"bbc-f665f41d","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:39.778Z","id":"bbc-a7d2fb34","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:40.027Z","id":"bbc-ee0ece41","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:40.415Z","id":"bbc-f07f71b","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:40.677Z","id":"bbc-e748a751","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:40.941Z","id":"bbc-b372ee8c","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:41.285Z","id":"bbc-ab9a5626","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:41.698Z","id":"bbc-8eafa3b3","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:42.005Z","id":"bbc-4a4c74c","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:42.347Z","id":"bbc-d254b5cb","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:42.791Z","id":"bbc-f32b57bf","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:43.142Z","id":"bbc-3d088be3","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:43.374Z","id":"bbc-7b2b6689","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:43.644Z","id":"bbc-6264d06f","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:43.880Z","id":"bbc-91226f8","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:44.226Z","id":"bbc-bddb8597","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:44.484Z","id":"hacker-news-229f5a03","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:44.704Z","id":"the-verge-ab07dbd","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:44.997Z","id":"product-hunt-f952f1b","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:45.311Z","id":"product-hunt-64ecdac6","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:45.538Z","id":"product-hunt-7ed8f60a","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:45.800Z","id":"product-hunt-2c8be617","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:46.162Z","id":"product-hunt-835e4f1a","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:46.443Z","id":"product-hunt-410ffc11","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:46.664Z","id":"product-hunt-43013d11","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:47.030Z","id":"hacker-news-cc0b8294","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:47.287Z","id":"hacker-news-18aa63c7","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:47.569Z","id":"hacker-news-e50000c9","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:47.938Z","id":"hacker-news-557b76bb","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:48.178Z","id":"the-verge-bf83018a","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:48.491Z","id":"the-verge-1c7c6512","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:48.800Z","id":"the-verge-53ee4aa8","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:49.203Z","id":"the-verge-c17a86fe","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:49.481Z","id":"hacker-news-f47fe162","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:49.797Z","id":"hacker-news-46f887a3","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:50.263Z","id":"hugging-face-18f92cbb","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:50.779Z","id":"bloomberg-650b8e37","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:51.229Z","id":"bloomberg-57b91d63","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:51.698Z","id":"bloomberg-796adfc1","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:52.011Z","id":"bloomberg-1ac31063","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:52.373Z","id":"bloomberg-e77e2ea6","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:52.803Z","id":"bloomberg-63a323eb","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:53.128Z","id":"reuters-2716a884","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:53.445Z","id":"reuters-d0d2418a","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:53.685Z","id":"reuters-99c81ea4","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:53.990Z","id":"reuters-4702ce76","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:54.244Z","id":"reuters-55846e06","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:54.527Z","id":"reuters-8e4a0e6f","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:54.861Z","id":"financial-times-3348b872","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:55.156Z","id":"financial-times-bd7772c4","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:55.549Z","id":"financial-times-2d73c1ae","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:55.821Z","id":"cnbc-506c6fe8","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:56.178Z","id":"cnbc-22bc7e58","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:56.483Z","id":"cnbc-c906ada3","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:56.807Z","id":"cnbc-e7f4da91","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:57.298Z","id":"cnbc-7f2b061c","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:57.775Z","id":"cnbc-734e8581","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:58.138Z","id":"marketwatch-1f83c651","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:58.424Z","id":"marketwatch-fe9a7765","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:58.739Z","id":"marketwatch-4fea2dd6","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:59.092Z","id":"marketwatch-ee52ca83","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:59.495Z","id":"yahoo-finance-5b449dd2","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:58:59.826Z","id":"yahoo-finance-649a0e94","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:59:00.163Z","id":"yahoo-finance-e9da315f","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:59:00.448Z","id":"yahoo-finance-a2185227","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:59:00.674Z","id":"yahoo-finance-8825c684","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:59:01.083Z","id":"youtube-6e710b6b","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:59:01.485Z","id":"youtube-8ad72762","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:59:01.895Z","id":"youtube-cb8852d","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:59:02.172Z","id":"youtube-1c88011a","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:59:02.540Z","id":"youtube-c28b6767","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:59:02.781Z","id":"youtube-51cfbce1","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:59:03.171Z","id":"youtube-2dd14067","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:59:03.518Z","id":"youtube-d93b6b2e","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:59:04.015Z","id":"youtube-563334d8","error":"429 Too Many Requests"}
+{"type":"public_translation_error","at":"2026-12-01T11:59:04.301Z","id":"youtube-874eace2","error":"429 Too Many Requests"}
+{"type":"news_report_generated","at":"2026-12-01T11:59:04.306Z","date":"2026-12-01","total":80,"global":20,"aiTech":20,"finance":30,"youtube":10}

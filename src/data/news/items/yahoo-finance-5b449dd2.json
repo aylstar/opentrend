@@ -1,0 +1,26 @@
+{
+  "source": "Yahoo Finance",
+  "category": "finance",
+  "originalTitle": "Stock market today: Dow, S&P 500, Nasdaq futures edge higher as AI trade steadies",
+  "summary": "US stock futures crept higher in premarket trading on Tuesday ahead of economic data and Nvidia CEO Jensen Huang's questioning by lawmakers.",
+  "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-091513322.html?.tsrc=rss",
+  "publishedAt": "2026-12-01T09:15:13.000Z",
+  "id": "yahoo-finance-5b449dd2",
+  "slug": "yahoo-finance-5b449dd2",
+  "content": "US stock futures crept higher in premarket trading on Tuesday ahead of economic data and Nvidia CEO Jensen Huang's questioning by lawmakers.Futures on the Dow Jones Industrial Average (YM=F) edged higher by 0.2%, while those on the S&P 500 (ES=F) rose 0.7%. Contracts for the Nasdaq-100 (NQ=F) edged up 1%.Markets steadied after investors stepped in to buy the dip in chip and other AI stocks, following a turbulent month for tech that saw the sector (XLK) shed nearly 10%. Nvidia (NVDA) shares rose as recently reinstated CEO Jensen Huang heads to Washington, D.C., to testify before lawmakers on national security concerns and chip exports. Huang's first hearing takes place Tuesday behind closed doors with the House Foreign Affairs Committee, followed by a public hearing on Thursday.The scrutiny on Huang and the broader AI ecosystem could shake the AI trade while the economy continues to hum along. On Tuesday, investors will get new economic readings from S&P Global and ISM as well as data on job openings and quits.On the earnings calendar, Marvell Technology (MRVL), Okta (OKTA), and MongoDB (MDB) report results after the closing bell.",
+  "fetchedAt": "2026-12-01T11:58:30.303Z",
+  "score": 90,
+  "sourceWeight": 82,
+  "tags": [
+    "AI",
+    "全球",
+    "金融"
+  ],
+  "rank": 26,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "Stock market today: Dow, S&P 500, Nasdaq futures edge higher as AI trade steadies",
+  "chineseSummary": "US stock futures crept higher in premarket trading on Tuesday ahead of economic data and Nvidia CEO Jensen Huang's questioning by lawmakers.",
+  "chineseContent": "US stock futures crept higher in premarket trading on Tuesday ahead of economic data and Nvidia CEO Jensen Huang's questioning by lawmakers.Futures on the Dow Jones Industrial Average (YM=F) edged higher by 0.2%, while those on the S&P 500 (ES=F) rose 0.7%. Contracts for the Nasdaq-100 (NQ=F) edged up 1%.Markets steadied after investors stepped in to buy the dip in chip and other AI stocks, following a turbulent month for tech that saw the sector (XLK) shed nearly 10%. Nvidia (NVDA) shares rose as recently reinstated CEO Jensen Huang heads to Washington, D.C., to testify before lawmakers on national security concerns and chip exports. Huang's first hearing takes place Tuesday behind closed doors with the House Foreign Affairs Committee, followed by a public hearing on Thursday.The scrutiny on Huang and the broader AI ecosystem could shake the AI trade while the economy continues to hum along. On Tuesday, investors will get new economic readings from S&P Global and ISM as well as data on job openings and quits.On the earnings calendar, Marvell Technology (MRVL), Okta (OKTA), and MongoDB (MDB) report results after the closing bell.",
+  "whyItMatters": "该条目已进入今日趋势池，后续可在翻译服务恢复后自动补全中文解读。",
+  "translationStatus": "fallback"
+}

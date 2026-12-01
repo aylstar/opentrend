@@ -1,0 +1,21 @@
+{
+  "id": "weibo-edb77e6b83",
+  "slug": "weibo-nba球迷主场",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 4,
+  "title": "NBA球迷主场",
+  "summary": "微博热榜第 4 位：NBA球迷主场。",
+  "url": "https://s.weibo.com/weibo?q=NBA%E7%90%83%E8%BF%B7%E4%B8%BB%E5%9C%BA",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-01T11:42:32.539Z",
+  "fetchedAt": "2026-12-01T11:59:07.810Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

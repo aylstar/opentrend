@@ -1,0 +1,21 @@
+{
+  "id": "weibo-caaeb4aec0",
+  "slug": "weibo-字节半年收入1200亿美元",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 12,
+  "title": "字节半年收入1200亿美元",
+  "summary": "微博热榜第 12 位：字节半年收入1200亿美元。",
+  "url": "https://s.weibo.com/weibo?q=%E5%AD%97%E8%8A%82%E5%8D%8A%E5%B9%B4%E6%94%B6%E5%85%A51200%E4%BA%BF%E7%BE%8E%E5%85%83",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-01T11:42:32.539Z",
+  "fetchedAt": "2026-12-01T11:59:07.810Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

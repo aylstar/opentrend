@@ -1,0 +1,21 @@
+{
+  "id": "weibo-afbe7784d6",
+  "slug": "weibo-和平精英全球总决赛",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 9,
+  "title": "和平精英全球总决赛",
+  "summary": "微博热榜第 9 位：和平精英全球总决赛。",
+  "url": "https://s.weibo.com/weibo?q=%E5%92%8C%E5%B9%B3%E7%B2%BE%E8%8B%B1%E5%85%A8%E7%90%83%E6%80%BB%E5%86%B3%E8%B5%9B",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-01T11:42:32.539Z",
+  "fetchedAt": "2026-12-01T11:59:07.810Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

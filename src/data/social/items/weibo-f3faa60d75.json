@@ -1,0 +1,21 @@
+{
+  "id": "weibo-f3faa60d75",
+  "slug": "weibo-中餐申遗成功",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 10,
+  "title": "中餐申遗成功",
+  "summary": "微博热榜第 10 位：中餐申遗成功。",
+  "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E9%A4%90%E7%94%B3%E9%81%97%E6%88%90%E5%8A%9F",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-01T11:42:32.539Z",
+  "fetchedAt": "2026-12-01T11:59:07.810Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}
