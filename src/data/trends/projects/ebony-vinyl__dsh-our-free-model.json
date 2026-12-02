@@ -8,12 +8,12 @@
   "language": "JavaScript",
   "githubUrl": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
   "docsUrl": "",
-  "stars": 91909,
-  "forks": 2612,
-  "openIssues": 175,
+  "stars": 92882,
+  "forks": 2644,
+  "openIssues": 130,
   "license": "NOASSERTION",
   "pushedAt": "2026-11-30T08:02:53Z",
-  "updatedAt": "2026-12-01T11:58:06Z",
+  "updatedAt": "2026-12-02T18:18:18Z",
   "createdAt": "2026-09-24T16:17:19Z",
   "archived": false,
   "trendWindows": [
@@ -26,14 +26,14 @@
   ],
   "recommendation": 2.3,
   "readmeExcerpt": "<div align=\"center\">\n  <img src=\"icon.svg\" alt=\"Our Free Model — DeepSeek Harness 免费模型插件\" width=\"120\">\n\n# dsh-our-free-model\n\n**简体中文** | [English](README_EN.md)\n\n  <img alt=\"许可证\" src=\"https://img.shields.io/badge/license-MIT-263146?style=flat-square\">\n  <img alt=\"零依赖\" src=\"https://img.shields.io/badge/dependencies-zero-4b6fff?style=flat-square\">\n  <img alt=\"无构建步骤\" src=\"https://img.shields.io/badge/build%20step-none-7da1de?style=flat-square\">\n  <img alt=\"适配内核\" src=\"https://img.shields.io/badge/dsh-0.1.5--0.2.2--rc.5-2f6f4f?style=flat-square\">\n  <img alt=\"状态\" src=\"https://img.shields.io/badge/status-beta-f0a441?style=flat-square\">\n  <br>\n  <a href=\"https://trendshift.io/repositories/261203\"><img alt=\"GITHUB TRENDING 第 1 名，日榜仓库\" src=\"docs/images/trendshift-daily-laurel-gold.svg\" width=\"250\" height=\"55\"></a>\n  <a href=\"https://trendshift.io/weekly?language=JavaScript\"><img alt=\"Trendshift JavaScript 周榜第 1 名（2026-10-05 至 2026-10-11，更新中）\" src=\"docs/images/trendshift-weekly-2026-10-11-first-gold.svg\" width=\"250\" height=\"55\"></a>\n  <br>\n  <sub>Trendshift JavaScript 周榜第 1 · 2026-10-05 至 2026-10-11 · 更新中，截至 2026-10-11</sub>\n\n</div>\n\n<div align=\"center\">\n\n> 在 dsh 里装上插件即可使用免费车道，无需登录、注册或填写 API Key。\n>\n> *Install the plugin in dsh to use the free lane without signing in, creating an\n> account, or entering an API key.*\n>\n> 模型清单跟随上游刷新，可用性由**你自己这台机器的网络出口**实测得出，\n> 思考强度下发的是真实预算而不是提示词，另附一个 OpenAI 兼容的本地转发端口。\n>\n> 纯插件挂载：不改内核、无构建步骤、零依赖。\n\n</div>\n\n---\n\n## 目录\n\n| 开始使用 | 功能 | 开发与社区 |\n| :--- | :--- | :--- |\n| [下载](#下载)<br />[这是什么](#这是什么)<br />[核心能力](#核心能力)<br />[快速开始](#快速开始)<br />[模型从哪里来](#模型从哪里来) | [界面](#界面)<br />[功能详解](docs/features.md)<br />[已知边界](#已知边界)<br />[网络与隐私](#网络与隐私) | [开发与贡献](#开发与贡献)<br />[贡献者](#贡献者)<br />[文档索引](docs/README.md)<br />[许可证](#许可证)<br />[致谢](docs/acknowledgements.md)<br />[Star 趋势](#star-趋势) |\n\n## 下载\n\n<div align=\"center\">\n\n### ⬇️ [**Windows 桌面版 + 插件安装包**](https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/latest)\n\n**插件版与桌面版的最新发行版，含校验和文件**\n\n<a href=\"https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/latest\"><img alt=\"最新发行版\" src=\"https://img.shields.io/github/v/release/Ebony-Vinyl/dsh-our-free-model?sort=semver&label=release&color=2f6f4f&style=for-the-badge\"></a> <a href=\"https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/latest\"><img alt=\"Windows 桌面版\" src=\"https://img.shields.io/github/v/release/Ebony-Vinyl/dsh-our-free-model?sort=semver&label=windows&color=4b6fff&style=for-the-badge\"></a> <a href=\"https://www.npmjs.com/package/@ebony-vinyl/dsh-our-free-model\"><img alt=\"npm\" src=\"https://img.shields.io/npm/v/@ebony-vinyl/dsh-our-free-model?label=npm&color=cb3837&style=for-the-badge\"></a>\n\n| 产物 | 说明 | 下载 |\n| :--- | :--- | :--- |\n| **Windows 桌面版** | `Our.Free.Model_<版本>_x64-setup.exe`，自带运行时，装完即用 | [下载](https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/latest) |\n| **插件安装包** | `dsh-our-free-model-<版本>.tgz`，装进已有的 dsh | [下载](https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/latest) |\n| **macOS 社区构建** | `Our.Free.Model",
-  "generatedAt": "2026-12-01T11:58:18.772Z",
+  "generatedAt": "2026-12-02T18:21:13.572Z",
   "analysis": {
     "oneLine": "dsh-our-free-model 是一个安全、隐私或 OSINT 方向工具，适合用于支持安全研究、身份线索核查或风险排查。",
     "problem": "安全和风控场景需要更快汇集公开线索、识别异常暴露或验证攻击面",
     "audience": "安全研究员、企业安全团队、风控人员、合规审查人员",
     "detailParagraphs": [
       "dsh-our-free-model 更准确地说是一个安全、隐私或 OSINT 方向工具，而不是一个只因为短期热度上榜的仓库。对国内用户来说，判断重点不应停留在 README 的自我描述，而要看它是否能解决一个真实、可复用、可持续维护的工作流问题：安全和风控场景需要更快汇集公开线索、识别异常暴露或验证攻击面。",
-      "如果把它放进实际使用场景，dsh-our-free-model 的价值主要来自支持安全研究、身份线索核查或风险排查。当前 Star 约 91,909，说明它已经具备一定社区关注度，但商业用户更需要继续验证三件事：是否能嵌入现有业务流程，是否能由团队基于 JavaScript 技术栈持续维护，以及是否能形成稳定交付而不是一次性 Demo。",
+      "如果把它放进实际使用场景，dsh-our-free-model 的价值主要来自支持安全研究、身份线索核查或风险排查。当前 Star 约 92,882，说明它已经具备一定社区关注度，但商业用户更需要继续验证三件事：是否能嵌入现有业务流程，是否能由团队基于 JavaScript 技术栈持续维护，以及是否能形成稳定交付而不是一次性 Demo。",
       "从商业化和私有化角度看，适合做成内部安全排查工具或咨询交付组件，但使用边界必须清晰，避免越权查询和隐私侵害。重点核对数据源合法性、调用频率限制、日志留存和敏感信息处理方式。当前最需要警惕的是：风险主要是合规、隐私和误报，需要配套人工复核机制。因此建议先用一个小范围真实任务做部署测试，再决定它适合作为内部工具、客户方案组件，还是仅作为趋势观察样本。"
     ],
     "scenarios": [

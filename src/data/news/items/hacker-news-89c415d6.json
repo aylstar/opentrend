@@ -1,0 +1,25 @@
+{
+  "source": "Hacker News",
+  "category": "ai-tech",
+  "originalTitle": "Objections to \"AI\"",
+  "summary": "413 points · 574 comments",
+  "content": "This is a living document of my personal objections to using (and consuming) \"AI\". Whenever I talk about \"AI\", I use quotation marks because it is simply the term currently in use by \"AI\" companies to market their product as something more than it is. The actual target of this document is the technology of Large Language Models.\n\nTo give a bit of context about myself, I have a B.Sc. in Computer Science with a minor in Philosophy. I took an elective on neural networks and built my own Markov chain bots for fun. I started programming when I was 12. I spent a decade building and leading Mastodon, prior to stepping down in 2025. I'm also a photographer, but over the years I have dabbled in painting, music, and writing.\n\nI divide my objections in three broad categories:",
+  "url": "https://eugenrochko.com/robots",
+  "publishedAt": "2026-12-02T14:34:39.000Z",
+  "points": 413,
+  "id": "hacker-news-89c415d6",
+  "slug": "hacker-news-89c415d6",
+  "fetchedAt": "2026-12-02T18:21:25.408Z",
+  "score": 77,
+  "sourceWeight": 86,
+  "tags": [
+    "科技"
+  ],
+  "rank": 12,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "对“AI”的反对",
+  "chineseSummary": "413 分 · 574 条评论",
+  "chineseContent": "这是我个人反对使用（和消费）“人工智能”的生动记录。每当我谈论“人工智能”时，我都会使用引号，因为它只是“人工智能”公司目前使用的术语，目的是推销其产品。本文档的实际目标是大型语言模型技术。\n\n为了介绍一下我自己，我拥有学士学位。计算机科学专业，辅修哲学。我选修了神经网络，并构建了自己的马尔可夫链机器人来娱乐。我从 12 岁开始编程。在 2025 年辞职之前，我花了十年时间构建和领导 Mastodon。我也是一名摄影师，但多年来我涉足绘画、音乐和写作。\n\n我将我的反对意见分为三大类：",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

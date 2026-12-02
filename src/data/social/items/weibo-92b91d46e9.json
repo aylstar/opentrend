@@ -1,0 +1,21 @@
+{
+  "id": "weibo-92b91d46e9",
+  "slug": "weibo-飞学",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 20,
+  "title": "飞学",
+  "summary": "微博热榜第 20 位：飞学。",
+  "url": "https://s.weibo.com/weibo?q=%E9%A3%9E%E5%AD%A6",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-02T18:02:38.875Z",
+  "fetchedAt": "2026-12-02T18:22:43.008Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

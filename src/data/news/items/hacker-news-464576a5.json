@@ -1,0 +1,25 @@
+{
+  "source": "Hacker News",
+  "category": "ai-tech",
+  "originalTitle": "Amazon Ergo: A fast, cost-effective open-weights model",
+  "summary": "1733 points · 669 comments",
+  "content": "AA score † (independently run public leaderboard)\n\nBars start at zero and end at 80. # is Ergo’s rank among the models shown. † Result from an independently run public leaderboard. Unmarked: our runs.\n\nFMR-Bench, pass@1, 0 to 100. Higher is better.\n\nErgo Open weights Closed, current generation Closed, previous generation\n\nHigher scores are better. The metric is under each benchmark name. Bold: best open-weights score in each row. Closed-weights models are shown for reference. † (gray italic): result from an independently run public leaderboard. Unmarked cells: our runs.\n\nErgo leads on speed and cost in this comparison\n\nAI SWE (FMR-Bench). Lower is better.\n\n50% faster and 10% lower cost vs Kimi K3.1 Pro\n\nA full game of chess against the computer\n\none prompt, 31 words · move generation matches the standard perft counts exactly · no human input\n\nErgo wrote the rules engine and the board: legal-move highlighting, castling, en passant, promotion, check, checkmate, stalemate, and the repetition, fifty-move, and insufficient-material draws, plus a scoresheet and a computer opponent at several levels.",
+  "url": "https://www.aboutamazon.com/amazon-ergo",
+  "publishedAt": "2026-12-01T17:52:30.000Z",
+  "points": 1733,
+  "id": "hacker-news-464576a5",
+  "slug": "hacker-news-464576a5",
+  "fetchedAt": "2026-12-02T18:21:25.407Z",
+  "score": 86,
+  "sourceWeight": 86,
+  "tags": [
+    "AI"
+  ],
+  "rank": 1,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "Amazon Ergo：快速、经济高效的开放权重模型",
+  "chineseSummary": "1733 分 · 669 条评论",
+  "chineseContent": "AA 分数 †（独立运行的公共排行榜）\n\n条形从 0 开始，到 80 结束。# 是 Ergo 在所示模型中的排名。 † 来自独立运行的公共排行榜的结果。未标记：我们的跑步。\n\nFMR-Bench，pass@1，0 到 100。越高越好。\n\nErgo 开放式重量 封闭式，当前一代 封闭式，上一代\n\n分数越高越好。该指标位于每个基准名称下方。粗体：每行的最佳自由重量得分。显示封闭权重模型以供参考。 †（灰色斜体）：来自独立运行的公共排行榜的结果。未标记的单元格：我们的运行。\n\n在此比较中，Ergo 在速度和成本方面领先\n\nAI SWE（FMR-工作台）。越低越好。\n\n与 Kimi K3.1 Pro 相比，速度提高 50%，成本降低 10%\n\n与电脑对弈的完整国际象棋游戏\n\n一个提示，31 个单词 · 移动生成符合标准 perft 计数准确 · 无需人工输入\n\n因此，他编写了规则引擎和棋盘：合法棋步突出显示、王位易位、过路棋、晋级、将棋、将死、僵局、重复、五十步棋、材料不足的平局，以及计分表和多个级别的计算机对手。",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

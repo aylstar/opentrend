@@ -1,0 +1,26 @@
+{
+  "source": "The Verge",
+  "category": "ai-tech",
+  "originalTitle": "Mastodon launches a big update with pop-out composer and a visual refresh",
+  "summary": "Mastodon is getting a big redesign as part of its 10th anniversary, including a new pop-out composer that appears as an overlay on your feed - much like X, Bluesky, and Threads. The composer, which previously lived in Mastodon's sidebar, now more clearly displays visibility, language, and quote settings in the 5.0 update, and allows […]",
+  "url": "https://www.theverge.com/tech/1048839/mastodon-redesign-5-update",
+  "publishedAt": "2026-12-02T17:42:27.000Z",
+  "id": "the-verge-a7d0b77b",
+  "slug": "the-verge-a7d0b77b",
+  "content": "Mastodon is getting a big redesign as part of its 10th anniversary, including a new pop-out composer that appears as an overlay on your feed — much like X, Bluesky, and Threads. The composer, which previously lived in Mastodon’s sidebar, now more clearly displays visibility, language, and quote settings in the 5.0 update, and allows you to minimize it in case you need to look at the thread you’re replying to. The update also includes plenty of visual changes, including a font swap from Roboto to Inter, new icons from Phosphor, plus the ability to customize your interface by choosing from five theme colors. Mastodon has updated spacing, sizing, and curvature throughout its user interface as well, while adding options to mute an account or follow a hashtag directly from posts in your feed. [Video: Mastodon's new composer] The decentralized social network has also renamed “lists” to “custom feeds” — a feature to create timelines consisting of posts from the users of your choice. You can now access these feeds directly from your sidebar, instead of finding them within an accordion menu. Mastodon now lets you collapse the sidebar as well. Additionally, Mastodon has changed the names of several other features, switching “private mentions” to “messages,” “bookmark” to “save post,” “favorite” to “like,” “trending” to “explore,” and “quiet public” to “public, hidden from search.” [Video: Mastodon custom feeds] Mastodon’s big 5.0 update has been in the works for months now, coming as part of efforts to make the X alternative easier to join and use. The platform has also streamlined workflows for moderators, and also launched a new interface for server admins. As part of its update, Mastodon has updated its default robots.txt file, which signals whether web crawlers can access a website, to block all major AI crawlers. Mastodon notes that server admins can provide their own robots.txt file as well.",
+  "fetchedAt": "2026-12-02T18:21:25.409Z",
+  "score": 72,
+  "sourceWeight": 80,
+  "tags": [
+    "科技",
+    "全球",
+    "产品"
+  ],
+  "rank": 18,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "Mastodon 推出了带有弹出式作曲家和视觉刷新的重大更新",
+  "chineseSummary": "作为其 10 周年纪念日的一部分，Mastodon 将进行重大重新设计，其中包括一个新的弹出式作曲家，它会以叠加形式出现在您的提要上 - 很像 X、Bluesky 和 ​​Threads。以前位于 Mastodon 侧边栏的作曲家现在在 5.0 更新中更清晰地显示可见性、语言和引用设置，并允许 [...]",
+  "chineseContent": "作为其 10 周年纪念日的一部分，Mastodon 将进行重大重新设计，其中包括一个新的弹出式作曲家，它会以叠加形式出现在您的提要上，就像 X、Bluesky 和 ​​Threads 一样。以前位于 Mastodon 侧边栏的作曲家现在在 5.0 更新中更清晰地显示可见性、语言和引用设置，并允许您将其最小化，以防您需要查看正在回复的线程。此次更新还包括大量的视觉变化，包括从 Roboto 到 Inter 的字体交换、Phosphor 的新图标，以及通过从五种主题颜色中进行选择来自定义界面的能力。 Mastodon 还更新了整个用户界面的间距、大小和曲率，同时添加了静音帐户或直接关注源中帖子中的主题标签的选项。 [视频：Mastodon 的新作曲家] 这个去中心化的社交网络还将“列表”更名为“自定义提要”——该功能可以创建由您选择的用户的帖子组成的时间线。现在，您可以直接从侧边栏访问这些提要，而无需在手风琴菜单中查找它们。 Mastodon 现在也可以让您折叠侧边栏。此外，Mastodon 还更改了其他几个功能的名称，将“私人提及”更改为“消息”，将“书签”更改为“保存帖子”，将“收藏夹”更改为“喜欢”，将“趋势”更改为“探索”，将“安静的公开”更改为“公开，搜索隐藏”。 [视频：Mastodon 自定义提要] Mastodon 的 5.0 重大更新已经进行了数月，旨在使 X 替代方案更易于加入和使用。该平台还简化了版主的工作流程，并为服务器管理员推出了新界面。作为更新的一部分，Mastodon 更新了其默认的 robots.txt 文件，该文件表明网络爬虫是否可以访问 w",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

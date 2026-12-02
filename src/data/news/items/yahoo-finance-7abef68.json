@@ -1,0 +1,27 @@
+{
+  "source": "Yahoo Finance",
+  "category": "finance",
+  "originalTitle": "Aftermath of Jensen Huang Testimony Stalls Tech-Stock Rebound",
+  "summary": "Tech stocks fell after lawmakers voiced dissatisfaction with Nvidia CEO Jensen Huang’s closed-doors testimony, underscoring the bipartisan political furor over the chip giant’s dealings with China.",
+  "url": "https://www.wsj.com/finance/stocks/nasdaq-futures-weaken-as-investors-parse-nvidia-ceos-testimony-7acfdcf5?.tsrc=rss",
+  "publishedAt": "2026-12-02T17:24:00.000Z",
+  "id": "yahoo-finance-7abef68",
+  "slug": "yahoo-finance-7abef68",
+  "content": "Tech stocks fell after lawmakers voiced dissatisfaction with Nvidia CEO Jensen Huang’s closed-doors testimony, underscoring the bipartisan political furor over the chip giant’s dealings with China.",
+  "fetchedAt": "2026-12-02T18:21:25.410Z",
+  "score": 90,
+  "sourceWeight": 82,
+  "tags": [
+    "AI",
+    "科技",
+    "全球",
+    "金融"
+  ],
+  "rank": 24,
+  "contentStatus": "fetch-failed",
+  "chineseTitle": "黄仁勋证词的后果阻碍了科技股的反弹",
+  "chineseSummary": "在立法者对英伟达首席执行官黄仁勋的闭门证词表示不满后，科技股下跌，凸显了两党对这家芯片巨头与中国打交道的政治愤怒。",
+  "chineseContent": "在立法者对英伟达首席执行官黄仁勋的闭门证词表示不满后，科技股下跌，凸显了两党对这家芯片巨头与中国打交道的政治愤怒。",
+  "whyItMatters": "这条信息属于财经市场信号，适合用于观察利率、汇率、股债商品、金融机构和宏观政策变化。",
+  "translationStatus": "translated"
+}

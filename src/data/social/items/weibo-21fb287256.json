@@ -1,0 +1,21 @@
+{
+  "id": "weibo-21fb287256",
+  "slug": "weibo-faker回应退役影响",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 17,
+  "title": "Faker回应退役影响",
+  "summary": "微博热榜第 17 位：Faker回应退役影响。",
+  "url": "https://s.weibo.com/weibo?q=Faker%E5%9B%9E%E5%BA%94%E9%80%80%E5%BD%B9%E5%BD%B1%E5%93%8D",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-02T18:02:38.875Z",
+  "fetchedAt": "2026-12-02T18:22:43.008Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

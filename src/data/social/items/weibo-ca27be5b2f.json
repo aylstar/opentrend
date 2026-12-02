@@ -1,0 +1,21 @@
+{
+  "id": "weibo-ca27be5b2f",
+  "slug": "weibo-任正非-特朗普",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 7,
+  "title": "任正非 特朗普",
+  "summary": "微博热榜第 7 位：任正非 特朗普。",
+  "url": "https://s.weibo.com/weibo?q=%E4%BB%BB%E6%AD%A3%E9%9D%9E%20%E7%89%B9%E6%9C%97%E6%99%AE",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-02T18:02:38.875Z",
+  "fetchedAt": "2026-12-02T18:22:43.008Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

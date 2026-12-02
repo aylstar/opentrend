@@ -1,0 +1,25 @@
+{
+  "source": "The Verge",
+  "category": "ai-tech",
+  "originalTitle": "Algoriddim djay Pro’s TrackSense takes the guesswork out of DJing",
+  "summary": "Algoriddim's djay Pro 6 adds a host of new AI-powered features that can do everything, even basically DJ for you. TrackSense analyzes all your songs, whether they're stored locally or streamed from Apple Music or Spotify, and can identify individual musical phrases, verses, choruses, drops, and more. All of this analysis runs locally, not in […]",
+  "url": "https://www.theverge.com/tech/1048649/algoriddim-djay-pro-6-tracksense-ai",
+  "publishedAt": "2026-12-02T15:40:16.000Z",
+  "id": "the-verge-474bc8e6",
+  "slug": "the-verge-474bc8e6",
+  "content": "Algoriddim’s djay Pro 6 adds a host of new AI-powered features that can do everything, even basically DJ for you. TrackSense analyzes all your songs, whether they’re stored locally or streamed from Apple Music or Spotify, and can identify individual musical phrases, verses, choruses, drops, and more. All of this analysis runs locally, not in the cloud. Magic Cue Points is one of the headlining features. It automatically identifies key moments in a track and places cue points for you, so you can jump back to a previous verse or ahead to the bridge without manually tagging them. You can fine-tune Magic Cue Points with custom rules or have it learn from your existing playlists. Even if you don’t use cue points, song structures are now shown and color-coded in the waveform so you can quickly see when the next chorus is coming up. [Media: https://youtu.be/LUudrAm_Me8] Live Edits and Track Slice allow you to take those cue points even further, creating new arrangements and remixes on the fly. Pre-Triggering lets you decide in advance which song section should come next, apply effects, and more, taking some of the guesswork out of timing. djay Pro 6 will make sure the next loop lines up perfectly or wait until the chorus starts to mute vocals. Phrase Sync lets you not just beatmatch, but line up specific musical phrases and time automatic transitions around them. The app’s Automix feature has also been rebuilt using TrackSense. Now it can automatically arrange playlists by “musical compatibility” and will identify Phrase Sync transitions that you can trigger. Automix 2.0 can even fully take over, choosing and mixing the next batch of songs, so you can take a bathroom break. Algoriddim’s djay Pro 6 is available for macOS and Windows in both a free, limited version and as a Pro subscription for $6.99 per month or $49.99 per year.",
+  "fetchedAt": "2026-12-02T18:21:25.410Z",
+  "score": 80,
+  "sourceWeight": 80,
+  "tags": [
+    "科技",
+    "全球"
+  ],
+  "rank": 3,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "Algoriddim djay Pro 的 TrackSense 消除了 DJ 中的猜测",
+  "chineseSummary": "Algoriddim 的 djay Pro 6 添加了一系列新的 AI 驱动功能，可以做任何事情，甚至可以为您做 DJ。 TrackSense 会分析您的所有歌曲，无论它们是本地存储还是从 Apple Music 或 Spotify 流式传输，并且可以识别单个音乐短语、主歌、副歌、副歌等。所有这些分析都在本地运行，而不是在 [...]",
+  "chineseContent": "Algoriddim 的 djay Pro 6 添加了一系列新的 AI 驱动功能，可以做任何事情，甚至可以为您做 DJ。 TrackSense 会分析您的所有歌曲，无论它们是本地存储还是从 Apple Music 或 Spotify 流式传输，并且可以识别单个音乐短语、主歌、副歌、副歌等。所有这些分析都在本地运行，而不是在云端运行。魔术提示点是头条新闻之一。它会自动识别曲目中的关键时刻并为您放置提示点，因此您可以跳回到上一节或跳到桥段，而无需手动标记它们。您可以使用自定义规则微调 Magic Cue Points，或者让它从现有的播放列表中学习。即使您不使用提示点，歌曲结构现在也会在波形中显示并用颜色编码，以便您可以快速看到下一个合唱何时出现。 [媒体：https://youtu.be/LUudrAm_Me8] 实时编辑和轨道切片可让您进一步利用这些提示点，即时创建新的编曲和混音。预触发可让您提前决定接下来应该播放哪首歌曲部分、应用效果等等，从而消除一些不合时宜的猜测。 djay Pro 6 将确保下一个循环完美排列或等到合唱开始静音。乐句同步不仅可以让您进行节拍匹配，还可以排列特定的音乐乐句并在它们周围自动进行时间转换。该应用程序的自动混音功能也使用 TrackSense 进行了重建。现在，它可以通过“音乐兼容性”自动排列播放列表，并识别您可以触发的乐句同步转换。 Automix 2.0 甚至可以完全接管，选择并混合下一批歌曲，这样您就可以上厕所休息一下了。 Algoriddim 的 djay Pro 6 适用于 macOS 和 Windows，有免费的有限版本和专业版",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

@@ -1,0 +1,25 @@
+{
+  "source": "Hacker News",
+  "category": "ai-tech",
+  "originalTitle": "The Bitter Lesson Ate Your AI Factory",
+  "summary": "295 points · 241 comments",
+  "content": "For every AI workflow we define, the next model makes it useless.\n\nWhat’s worse: most of us keep clinging to the outdated workflows for months after they’ve outlived their usefulness.\n\nRemember how everyone was excited about AI code completion? How about prompt engineering? Harness engineering? Spec-driven development? Loop engineering? Software factory? Dark factory? They are all dead because of the bitter lesson . To summarize it: no matter what \"domain knowledge\", \"harness\", or \"workflow\" you try to integrate above your AI model, it will be outshone by just a larger, smarter model. This happened in chess when the program that beat Kasparov in 1997 won with massive, deep search, not with the human understanding of chess that most researchers had spent years encoding. And it keeps happening to us today.\n\nThat’s why whenever somebody tries to build yet another factory or a really constraining skill, I roll my eyes since modern models perform worse with these tools. There are even benchmark runs showing that: Dan Luu tried 26 testing instructions and a few popular testing skills on agents implementing Zstd , and plain \"no additional instructions\" did well above average while the popular skills underperformed; Kun Chen measured that asking agents to do TDD makes them worse . On DeepSWE, near-bare mini-swe-agent did as well as or better than Claude Code and Codex CLI.\n\nEvery time I discuss outdated and over-engineered AI workflows, I find it useful to remember what problem the workflow is used to solve and what model made it unnecessary:\n\nNotice the orange curves: the workflows either became popular or kept being popular after they got (mostly) useless for frontier models. And the time period between the introduction of the workflow and its death keeps shrinking.\n\nThese days a naive and concise prompt into Claude Code with Opus 5.5 will perform significantly better than every AI factory because factories needlessly constrain Opus . A default Opus 5.5 can make much better decisions by going beyond the constraints and rules that factories commonly put on it since the written rules cannot foresee every situation and invariant.\n\nThe rate of change is so fast that most AI courses and books are outdated by the time they come out. So I advise all readers to instead focus on the short articles the labs publish when they release new models. Except for Gemini, of course: they are too far from the frontier to matter in this discussion.\n\nMany skills and guardrails are still relevant, of course. You still want customization about your flow but each new model requires less and less. So whenever you are trying out or building yet-another-really-modern-AI-workflow, think about the bitter lesson: your workflow is likely already outdated.\n\nI am fully aware that my logic only applies to people using frontier models. Of course, many of these workflows are still valid in the Qwen world, especially if you are aiming at using 27b-sized LLMs. My concern is strictly with the people trying to apply said workflows to frontier, which is still a lot of people.\n\nFollow me on X: @zmievsa . New posts also come via RSS .",
+  "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+  "publishedAt": "2026-12-02T11:52:13.000Z",
+  "points": 295,
+  "id": "hacker-news-3595489a",
+  "slug": "hacker-news-3595489a",
+  "fetchedAt": "2026-12-02T18:21:25.407Z",
+  "score": 76,
+  "sourceWeight": 86,
+  "tags": [
+    "AI"
+  ],
+  "rank": 13,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "惨痛的教训吞噬了你的 AI 工厂",
+  "chineseSummary": "295 分 · 241 条评论",
+  "chineseContent": "对于我们定义的每个人工智能工作流程，下一个模型都会使其变得毫无用处。\n\n更糟糕的是：我们大多数人在过时的工作流程已经不再有用之后的几个月里仍然坚持使用它们。\n\n还记得每个人对人工智能代码完成感到多么兴奋吗？即时工程怎么样？线束工程？规范驱动的开发？循环工程？软件工厂？黑暗工厂？他们都因惨痛的教训而死了。总结一下：无论你尝试在人工智能模型之上集成什么“领域知识”、“利用”或“工作流程”，它都会被更大、更智能的模型所掩盖。这种情况在国际象棋中就曾发生过，1997 年击败卡斯帕罗夫的程序凭借大规模、深入的搜索获胜，而不是凭借大多数研究人员花费数年时间编码的人类对国际象棋的理解。今天，这样的事不断发生在我们身上。\n\n这就是为什么每当有人试图建造另一座工厂或一项真正受到限制的技能时，我都会翻白眼，因为现代模型在使用这些工具时表现更差。甚至有基准测试表明：Dan Luu 在实现 Zstd 的代理上尝试了 26 条测试指令和一些流行的测试技能，简单的“无附加指令”的表现远高于平均水平，而流行的技能表现不佳； Kun Chen 发现，要求客服人员进行 TDD 会让他们的情况变得更糟。在 DeepSWE 上，近乎裸露的 mini-swe-agent 的表现与 Claude Code 和 Codex CLI 一样好，甚至更好。\n\n每次我讨论过时和过度设计的人工智能工作流程时，我发现记住该工作流程用于解决什么问题以及什么模型使其变得不必要是很有用的：\n\n请注意橙色曲线：工作流程要么变得流行，要么在对前沿模型（大部分）无用之后继续流行。而且工作流程引入和消亡之间的时间间隔不断缩短。\n\n如今，使用 Opus 5.5 进行 Claude Code 的天真而简洁的提示将比每个 AI 工厂表现得好得多，因为工厂不必要地限制了 Opus。默认的 Opus 5.5 可以超越工厂通常施加的限制和规则，做出更好的决策，因为书面规则无法预见每种情况和不变量。\n\n变化的速度如此之快，以至于大多数人工智能课程和书籍在问世时就已经过时了。因此，我建议所有读者转而关注实验室发布新模型时发布的短文。当然，双子座除外：他们离前沿太远，在这次讨论中不重要。\n\n当然，许多技能和护栏仍然相关。您仍然希望对流程进行定制，但每个新模型的需求越来越少。因此，每当您尝试或构建另一个真正现代的人工智能工作流程时，请考虑一下惨痛的教训：您的工作流程可能已经过时了。\n\n我完全清楚我的逻辑只适用于使用前沿模型的人。当然，其中许多工作流程在 Qwen 世界中仍然有效，特别是如果您的目标是使用 27b 大小的 LLM。我担心的是那些试图将上述工作流程应用到前沿的人，这仍然有很多人。\n\n在 X 上关注我：@zmievsa。新帖子也通过 RSS 发布。",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

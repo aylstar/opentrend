@@ -1,0 +1,21 @@
+{
+  "id": "weibo-5eaa4dcc91",
+  "slug": "weibo-沈晓明被查",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 19,
+  "title": "沈晓明被查",
+  "summary": "微博热榜第 19 位：沈晓明被查。",
+  "url": "https://s.weibo.com/weibo?q=%E6%B2%88%E6%99%93%E6%98%8E%E8%A2%AB%E6%9F%A5",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-02T18:02:38.875Z",
+  "fetchedAt": "2026-12-02T18:22:43.008Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

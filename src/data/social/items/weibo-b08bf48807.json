@@ -1,0 +1,21 @@
+{
+  "id": "weibo-b08bf48807",
+  "slug": "weibo-无痕",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 4,
+  "title": "无痕",
+  "summary": "微博热榜第 4 位：无痕。",
+  "url": "https://s.weibo.com/weibo?q=%E6%97%A0%E7%97%95",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-02T18:02:38.875Z",
+  "fetchedAt": "2026-12-02T18:22:43.008Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}
