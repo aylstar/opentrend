@@ -1,0 +1,25 @@
+{
+  "source": "Hacker News",
+  "category": "ai-tech",
+  "originalTitle": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model",
+  "summary": "356 points · 120 comments",
+  "content": "We present MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model with 2.74T total parameters, 66B active parameters per token, and a 1M-token context window. To con- tinue scaling model intelligence, we maximize compute efficiency through deep model–system co- design while expanding our usable compute capacity across a broader range of accelerators. Through hardware-aware model design, we push training and inference workloads to the hardware power wall, achieving high compute utilization. To mitigate HBM capacity constraints across diverse hardware, we introduce MiniMax Sparse Attention 2 (MSA2) alongside MFlashKV, enabling runtime KV caches to be offloaded directly to SSDs without compromising latency. Building on these foundations, we adopt a scale-out-then-scale-in strategy to scale the compute devoted to reinforcement learning (RL): we scale out across multiple clusters, collaborating with domain experts to train specialized models in paral- lel, and then scale in by consolidating their capabilities into a single unified model via multi-teacher on-policy distillation (MOPD). Evaluations show that M4 advances the intelligence frontier of open- weight models, demonstrating competitive performance on long-horizon coding and agentic tasks. At the same time, it delivers high inference efficiency—on the Ascend 950DT accelerator, M4 achieves higher throughput and lower latency than many smaller open-weight models running on GB300.\n\nFor model inquiries, email model@minimax.io .",
+  "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+  "publishedAt": "2026-12-03T15:52:34.000Z",
+  "points": 356,
+  "id": "hacker-news-c0cb64ec",
+  "slug": "hacker-news-c0cb64ec",
+  "fetchedAt": "2026-12-03T22:11:14.238Z",
+  "score": 76,
+  "sourceWeight": 86,
+  "tags": [
+    "AI"
+  ],
+  "rank": 6,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "MiniMax-M4，一种开放权重、原生多模态专家混合 (MoE) 模型",
+  "chineseSummary": "356 分 · 120 条评论",
+  "chineseContent": "我们提出了 MiniMax-M4，一种开放权重、原生多模态专家混合 (MoE) 模型，总参数为 2.74T，每个令牌有 66B 个活动参数，以及一个 1M 令牌上下文窗口。为了继续扩展模型智能，我们通过深度模型-系统协同设计来最大限度地提高计算效率，同时在更广泛的加速器范围内扩展我们的可用计算能力。通过硬件感知模型设计，我们将训练和推理工作负载推向硬件电源墙，实现高计算利用率。为了缓解不同硬件上的 HBM 容量限制，我们引入了 MiniMax Sparse Attention 2 (MSA2) 和 MFlashKV，使运行时 KV 缓存能够直接卸载到 SSD，而不会影响延迟。在此基础上，我们采用先扩展后缩减的策略来扩展强化学习（RL）专用的计算：我们跨多个集群进行扩展，与领域专家合作并行训练专门的模型，然后通过多教师策略蒸馏（MOPD）将它们的能力整合到单个统一模型中来进行扩展。评估表明，M4 推进了开放权重模型的智能前沿，展示了在长视野编码和代理任务上的竞争性能。同时，它还提供高推理效率——在 Ascend 950DT 加速器上，M4 比在 GB300 上运行的许多较小的开放权重模型实现了更高的吞吐量和更低的延迟。\n\n如需型号查询，请发送电子邮件至 model@minimax.io。",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

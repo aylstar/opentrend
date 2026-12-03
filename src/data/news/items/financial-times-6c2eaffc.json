@@ -1,0 +1,26 @@
+{
+  "source": "Financial Times",
+  "category": "finance",
+  "originalTitle": "OpenAI and Anthropic disclosures triggered US encryption warning",
+  "summary": "Discoveries signalled that the technology would come under threat from AI sooner than anticipated",
+  "url": "https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39?syn-25a6b1a6=1",
+  "publishedAt": "2026-12-03T20:07:32.000Z",
+  "id": "financial-times-6c2eaffc",
+  "slug": "financial-times-6c2eaffc",
+  "content": "Discoveries signalled that the technology would come under threat from AI sooner than anticipated",
+  "fetchedAt": "2026-12-03T22:11:14.244Z",
+  "score": 80,
+  "sourceWeight": 93,
+  "tags": [
+    "AI",
+    "科技",
+    "全球"
+  ],
+  "rank": 20,
+  "contentStatus": "fetch-failed",
+  "chineseTitle": "OpenAI 和 Anthropic 披露引发美国加密警告",
+  "chineseSummary": "发现表明该技术将比预期更早受到人工智能的威胁",
+  "chineseContent": "发现表明该技术将比预期更早受到人工智能的威胁",
+  "whyItMatters": "这条信息属于财经市场信号，适合用于观察利率、汇率、股债商品、金融机构和宏观政策变化。",
+  "translationStatus": "translated"
+}

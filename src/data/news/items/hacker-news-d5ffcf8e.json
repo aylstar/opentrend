@@ -1,0 +1,25 @@
+{
+  "source": "Hacker News",
+  "category": "ai-tech",
+  "originalTitle": "How Far Behind Are Open-Weight Models?",
+  "summary": "409 points · 334 comments",
+  "content": "With today’s cryptography announcements, I got curious about how far open-weight models are behind the proprietary frontier and wanted to back this up with some numbers.\n\nSo I plotted the open-weight lag from May 2024 to December 2026. The Artificial Analysis Intelligence Index is useful for comparing new releases, and the evaluations it uses change between versions. To compare models over time on a common scale, I used the Artificial Analysis Progress Index v1 .\n\nHow to read this chart below? For each major pen-weight model release listed there, it takes the day its weights became public and then looked back to the first day a (publicly available) proprietary model matched or exceeded its score. The difference between those dates is the lag at release. To give a concrete example using Kimi K3.1 Pro , the day it was released it was on par with Claude Fable 5.1, which was released 64 days ago.\n\nSeveral flagship open-weight releases were roughly 2 to 6 months behind at launch. Llama 3.1 405B was 71 days behind, DeepSeek-R1 was 130 days behind, Kimi K3 was 95 days behind, and Amazon Ergo was 175 days behind.\n\nOn December 3, 2026, Claude Fable 5.2 led the proprietary frontier with a score of 368. How far back do we have to go to find the scores of the open-weight leaders?\n\nThat puts the Chinese and US open-weight leaders about 3 months apart by this measure. Labs may have reached these scores earlier with private models.\n\n(Source: I originally posted this on LinkedIn .)",
+  "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+  "publishedAt": "2026-12-03T16:22:57.000Z",
+  "points": 409,
+  "id": "hacker-news-d5ffcf8e",
+  "slug": "hacker-news-d5ffcf8e",
+  "fetchedAt": "2026-12-03T22:11:14.238Z",
+  "score": 77,
+  "sourceWeight": 86,
+  "tags": [
+    "AI"
+  ],
+  "rank": 5,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "开放重量模型落后了多远？",
+  "chineseSummary": "409 分 · 334 条评论",
+  "chineseContent": "通过今天的密码学公告，我很好奇开放权重模型落后于专有前沿有多远，并希望用一些数字来支持这一点。\n\n因此，我绘制了从 2024 年 5 月到 2026 年 12 月的开放权重滞后。人工智能分析指数对于比较新版本非常有用，并且它使用的评估在版本之间发生变化。为了在通用范围内比较模型随时间的变化，我使用了人工分析进度指数 v1 。\n\n如何阅读下面这张图表？对于其中列出的每个主要笔重量模型版本，都需要其重量公开的那一天，然后回顾（公开可用的）专有模型匹配或超过其分数的第一天。这些日期之间的差异是发布时的滞后。举一个使用 Kimi K3.1 Pro 的具体例子，它的发布当天与 64 天前发布的 Claude Fable 5.1 持平。\n\n几个旗舰级开放量级版本在发布时大约落后了 2 到 6 个月。 Llama 3.1 405B 落后了 71 天，DeepSeek-R1 落后了 130 天，Kimi K3 落后了 95 天，Amazon Ergo 落后了 175 天。\n\n2026 年 12 月 3 日，Claude Fable 5.2 以 368 分领先专有前沿。我们要追溯到多久之前才能找到开放权重领先者的分数？\n\n按照这一标准，中国和美国的公开重量级领先者相差大约三个月。实验室可能已经通过私有模型更早地达到了这些分数。\n\n（来源：我最初在 LinkedIn 上发布了此内容。）",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "weibo-e80e3940b7",
+  "slug": "weibo-那威去世",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 12,
+  "title": "那威去世",
+  "summary": "微博热榜第 12 位：那威去世。",
+  "url": "https://s.weibo.com/weibo?q=%E9%82%A3%E5%A8%81%E5%8E%BB%E4%B8%96",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-03T22:02:34.395Z",
+  "fetchedAt": "2026-12-03T22:12:39.381Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

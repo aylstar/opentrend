@@ -1,0 +1,25 @@
+{
+  "source": "CNBC",
+  "category": "finance",
+  "originalTitle": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
+  "summary": "Gold rallied Thursday as bitcoin slid with investors weighing fresh warnings regarding security risks surrounding encryption systems.",
+  "url": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
+  "publishedAt": "2026-12-03T20:04:53.000Z",
+  "id": "cnbc-c6d54499",
+  "slug": "cnbc-c6d54499",
+  "content": "Gold futures jumped almost 3% to $3,785 an ounce on Thursday as bitcoin slid 13%, falling close to its lowest level since 2024. The moves came as investors weighed fresh warnings about the security of encryption systems that underpin cryptocurrencies.\n\nMajor U.S. tech companies backed a government call for organizations to move to post-quantum encryption standards. Microsoft, Anthropic and Cloudflare issued a call to adopt stronger encryption for protection against security risks from quantum computers.\n\n\"I attribute almost all of gold's move today to what's happening with quantum and bitcoin,\" said Jeff Weniger, chief investment strategist at Corgi Invest. \"Bitcoin is functioning as a pair trade with quantum. Gold is the old school haven in sessions like today, and the metal likes the quantum news.\"\n\nThe warnings from Microsoft, Anthropic and Cloudflare raise concern that advances in AI and quantum computing could threaten the cryptography used by digital assets. Officials said current AI advances do not pose an immediate, widespread threat, and experts say a practical attack on Bitcoin's encryption hasn't been demonstrated.\n\nYet, \"gold is acting as a safe haven ... [with] systematic traders shifting assets from bitcoin to gold,\" said William Osnato, head of commodity data research and analysis at Barchart. \"The drawdown in bitcoin is forcing money out and gold is benefiting.\"",
+  "fetchedAt": "2026-12-03T22:11:14.241Z",
+  "score": 90,
+  "sourceWeight": 88,
+  "tags": [
+    "财经",
+    "安全"
+  ],
+  "rank": 6,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "比特币因最新加密恐慌而下滑，金价上涨近 3%",
+  "chineseSummary": "由于投资者权衡有关加密系统安全风险的新警告，比特币下跌，金价周四上涨。",
+  "chineseContent": "周四，黄金期货上涨近 3%，至每盎司 3,785 美元，而比特币下跌 13%，接近 2024 年以来的最低水平。此举发生之际，投资者正在权衡有关支撑加密货币的加密系统安全性的新警告。\n\n美国主要科技公司支持政府呼吁组织转向后量子加密标准。微软、Anthropic 和 Cloudflare 呼吁采用更强大的加密技术，以防范量子计算机带来的安全风险。\n\nCorgi Invest 首席投资策略师 Jeff Weniger 表示：“我将今天黄金的几乎所有走势都归因于量子和比特币的变化。” “比特币正在与量子进行配对交易。在像今天这样的交易中，黄金是老派的避风港，而金属则喜欢量子新闻。”\n\n微软、Anthropic 和 Cloudflare 的警告引发了人们的担忧，即人工智能和量子计算的进步可能会威胁到数字资产使用的加密技术。官员们表示，当前人工智能的进步不会构成直接、广泛的威胁，专家表示，尚未证明对比特币加密的实际攻击。\n\n然而，“黄金正在充当避风港......系统性交易者将资产从比特币转向黄金，”Barchart 商品数据研究和分析主管 William Osnato 表示。 “比特币的下跌正在迫使资金流出，而黄金则受益。”",
+  "whyItMatters": "这条信息属于财经市场信号，适合用于观察利率、汇率、股债商品、金融机构和宏观政策变化。",
+  "translationStatus": "translated"
+}

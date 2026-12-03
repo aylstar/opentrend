@@ -1,0 +1,25 @@
+{
+  "source": "Hacker News",
+  "category": "ai-tech",
+  "originalTitle": "Post-quantum key exchange in Tailscale v1.106",
+  "summary": "205 points · 32 comments",
+  "content": "On Dec. 2, 2026, the National Security Agency (NSA) advised operators and vendors of US national security systems to accelerate their transition to post-quantum cryptography (PQC). The NSA stated that frontier AI labs privately disclosed “recent discoveries that impact the security of some cryptographic systems currently in use.” The release did not say which cryptography is affected.\n\nThe NSA’s statement builds on a general recommendation that has been in place for at least a decade: transition away from RSA and elliptic-curve cryptography and toward PQC, by the end of 2030.\n\nTailscale began executing a transition to PQC earlier this year, and it remains a top priority.\n\nHybrid handshakes, starting with v1.106\n\nThis week’s Tailscale client release ( v1.106 ) introduces the first step of that transition: a protocol change that protects our users’ traffic against “ harvest now, decrypt later ” attacks. We have worked with cryptographer Deirdre Connolly to review this protocol change.\n\nTwo devices that run version 1.106 or later automatically use a hybrid handshake when establishing a tunnel between them. In addition to the cryptographic operations done in standard WireGuard®, the handshake adds an ephemeral ML-KEM-768 key agreement step. This hybrid approach is similar to the strategy taken by major web browsers and service providers to provide PQC protection within the context of Transport Layer Security (TLS). The resulting encryption keys remain safe as long as either WireGuard or ML-KEM-768 is immune to cryptographic attack. If either device runs an earlier version, the connection falls back to the standard WireGuard handshake.\n\nThe goal is to protect past traffic from future attacks against WireGuard’s cryptography. Any attacker would have to break both WireGuard and ML-KEM-768 to recover keys from traffic recorded from updated Tailscale clients.\n\nThis is the first concrete step of our PQC transition, which will continue into the next year.",
+  "url": "https://tailscale.com/blog/pqc-key-exchange",
+  "publishedAt": "2026-12-03T18:29:02.000Z",
+  "points": 205,
+  "id": "hacker-news-8dcac330",
+  "slug": "hacker-news-8dcac330",
+  "fetchedAt": "2026-12-03T22:11:14.238Z",
+  "score": 75,
+  "sourceWeight": 86,
+  "tags": [
+    "科技"
+  ],
+  "rank": 7,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "Tailscale v1.106 中的后量子密钥交换",
+  "chineseSummary": "205 分 · 32 条评论",
+  "chineseContent": "2026 年 12 月 2 日，美国国家安全局 (NSA) 建议美国国家安全系统的运营商和供应商加快向后量子密码 (PQC) 的过渡。美国国家安全局表示，前沿人工智能实验室私下披露了“影响当前使用的某些加密系统安全性的最新发现”。该新闻稿没有说明哪些加密技术受到影响。\n\nNSA 的声明建立在一项已经实施了至少十年的一般性建议的基础上：到 2030 年底，从 RSA 和椭圆曲线加密技术过渡到 PQC。\n\nTailscale 今年早些时候开始执行向 PQC 的过渡，这仍然是重中之重。\n\n混合握手，从 v1.106 开始\n\n本周的 Tailscale 客户端版本 (v1.106) 介绍了这一转变的第一步：协议更改，保护我们用户的流量免受“立即收获，稍后解密”攻击。我们与密码学家迪尔德丽·康诺利 (Deirdre Connolly) 合作审查了这一协议变更。\n\n运行 1.106 或更高版本的两台设备在它们之间建立隧道时会自动使用混合握手。除了在标准 WireGuard® 中完成的加密操作之外，握手还添加了一个临时的 ML-KEM-768 密钥协商步骤。这种混合方法类似于主要 Web 浏览器和服务提供商在传输层安全 (TLS) 背景下提供 PQC 保护所采取的策略。只要 WireGuard 或 ML-KEM-768 不受加密攻击，生成的加密密钥就保持安全。如果任一设备运行早期版本，连接将回退到标准 WireGuard 握手。\n\n目标是保护过去的流量免受未来针对 WireGuard 加密技术的攻击。任何攻击者都必须破坏 WireGuard 和 ML-KEM-768，才能从更新的 Tailscale 客户端记录的流量中恢复密钥。\n\n这是我们 PQC 过渡的第一个具体步骤，该过渡将持续到明年。",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

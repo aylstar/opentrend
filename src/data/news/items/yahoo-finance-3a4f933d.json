@@ -1,0 +1,26 @@
+{
+  "source": "Yahoo Finance",
+  "category": "finance",
+  "originalTitle": "Update: Dow 7-Day Rally Ends as Nvidia Falls After CEO's Testimony",
+  "summary": "(Updates with market moves at the end of the day, and other changes, if any.) The Dow Jones Indus",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/dow-7-day-rally-ends-213817417.html?.tsrc=rss",
+  "publishedAt": "2026-12-03T21:38:17.000Z",
+  "id": "yahoo-finance-3a4f933d",
+  "slug": "yahoo-finance-3a4f933d",
+  "content": "(Updates with market moves at the end of the day, and other changes, if any.) The Dow Jones Indus",
+  "fetchedAt": "2026-12-03T22:11:14.240Z",
+  "score": 90,
+  "sourceWeight": 82,
+  "tags": [
+    "AI",
+    "全球",
+    "金融"
+  ],
+  "rank": 9,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "更新：首席执行官作证后，英伟达股价下跌，道指 7 天涨势结束",
+  "chineseSummary": "（收盘时更新市场走势以及其他变化（如果有）。） 道琼斯工业指数",
+  "chineseContent": "（收盘时更新市场走势以及其他变化（如果有）。） 道琼斯工业指数",
+  "whyItMatters": "这条信息属于财经市场信号，适合用于观察利率、汇率、股债商品、金融机构和宏观政策变化。",
+  "translationStatus": "translated"
+}
