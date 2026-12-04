@@ -1,0 +1,21 @@
+{
+  "id": "weibo-ac1105e5de",
+  "slug": "weibo-加油时不要让一次加满",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 6,
+  "title": "加油时不要让一次加满",
+  "summary": "微博热榜第 6 位：加油时不要让一次加满。",
+  "url": "https://s.weibo.com/weibo?q=%E5%8A%A0%E6%B2%B9%E6%97%B6%E4%B8%8D%E8%A6%81%E8%AE%A9%E4%B8%80%E6%AC%A1%E5%8A%A0%E6%BB%A1",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-04T11:22:40.719Z",
+  "fetchedAt": "2026-12-04T11:36:43.026Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

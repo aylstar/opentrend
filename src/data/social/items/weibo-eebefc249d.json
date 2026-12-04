@@ -1,0 +1,21 @@
+{
+  "id": "weibo-eebefc249d",
+  "slug": "weibo-两京十五日豆瓣分型",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 10,
+  "title": "两京十五日豆瓣分型",
+  "summary": "微博热榜第 10 位：两京十五日豆瓣分型。",
+  "url": "https://s.weibo.com/weibo?q=%E4%B8%A4%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5%E8%B1%86%E7%93%A3%E5%88%86%E5%9E%8B",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-04T11:22:40.719Z",
+  "fetchedAt": "2026-12-04T11:36:43.026Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

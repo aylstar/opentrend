@@ -1,0 +1,21 @@
+{
+  "id": "weibo-37da922dfc",
+  "slug": "weibo-fsd-推送",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 5,
+  "title": "FSD 推送",
+  "summary": "微博热榜第 5 位：FSD 推送。",
+  "url": "https://s.weibo.com/weibo?q=FSD%20%E6%8E%A8%E9%80%81",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-04T11:22:40.719Z",
+  "fetchedAt": "2026-12-04T11:36:43.026Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

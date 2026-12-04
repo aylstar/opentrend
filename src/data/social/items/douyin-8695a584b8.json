@@ -1,0 +1,21 @@
+{
+  "id": "douyin-8695a584b8",
+  "slug": "douyin-新闻联播",
+  "platform": "douyin",
+  "platformLabel": "抖音",
+  "rank": 5,
+  "title": "新闻联播",
+  "summary": "抖音热榜第 5 位：新闻联播。",
+  "url": "https://www.douyin.com/search/%E6%96%B0%E9%97%BB%E8%81%94%E6%92%AD?type=general",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-04T11:22:40.719Z",
+  "fetchedAt": "2026-12-04T11:36:43.600Z",
+  "tags": [
+    "抖音",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

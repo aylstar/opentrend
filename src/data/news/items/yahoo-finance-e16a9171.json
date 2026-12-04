@@ -1,0 +1,25 @@
+{
+  "source": "Yahoo Finance",
+  "category": "finance",
+  "originalTitle": "Stock market today: Dow, S&P 500, Nasdaq waver as OpenAI report revives AI fears, with jobs report on deck",
+  "summary": "Fears over artificial intelligence flared following an OpenAI (OPAI.PVT) report, while investors awaited November jobs data.",
+  "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html?.tsrc=rss",
+  "publishedAt": "2026-12-04T09:04:32.000Z",
+  "id": "yahoo-finance-e16a9171",
+  "slug": "yahoo-finance-e16a9171",
+  "content": "US stock futures took a leg lower on Friday morning as fears over artificial intelligence flared following an OpenAI (OPAI.PVT) report, while investors awaited November jobs data.Futures on the Dow Jones Industrial Average (YM=F) edged above the flatline, while those on the S&P 500 (ES=F) fell 0.6%. Contracts for the Nasdaq-100 (NQ=F) sank 1.8%.AI-related stocks came under pressure during the overnight session after the Wall Street Journal reported that OpenAI ended November with an annualized revenue run rate of $50 billion, which was roughly flat compared to two months ago and 20% lower than the company's internal guidance.AI chipmaking stocks Nvidia (NVDA), AMD (AMD), and Micron (MU) fell over 3% in premarket trading. Shares of rival AI lab Anthropic (ANT) also declined by 3%.Adding to the strain on tech stocks, Microsoft (MSFT) co-founder Bill Gates sent a letter to Congress stating that AI will soon become better than people at most tasks and urging lawmakers to prepare for significant changes. Gates's warning came after a shaky trading session on Thursday, following the US National Security Council's alert about AI exposing weaknesses in encryption.Meanwhile, the November jobs report was in focus ahead of its release at 8:30 a.m. ET. Economists expect the labor market grew slowly last month, with 90,000 jobs added and the unemployment rate holding steady at 4.1%.",
+  "fetchedAt": "2026-12-04T11:35:57.860Z",
+  "score": 90,
+  "sourceWeight": 82,
+  "tags": [
+    "AI",
+    "金融"
+  ],
+  "rank": 21,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "今日股市：道琼斯指数、标准普尔 500 指数、纳斯达克指数波动，OpenAI 报告重燃 AI 担忧，就业报告也出炉",
+  "chineseSummary": "OpenAI (OPAI.PVT) 报告发布后，人们对人工智能的担忧加剧，而投资者则在等待 11 月份的就业数据。",
+  "chineseContent": "由于 OpenAI (OPAI.PVT) 报告发布后，人们对人工智能的担忧加剧，美国股指期货周五上午走低，而投资者则在等待 11 月就业数据。道琼斯工业平均指数 (YM=F) 期货小幅突破平线，而标准普尔 500 指数 (ES=F) 期货下跌 0.6%。纳斯达克 100 指数 (NQ=F) 合约下跌 1.8%。《华尔街日报》报道 OpenAI 11 月底的年化收入运行率为 500 亿美元，与两个月前基本持平，比公司内部指引低 20%。人工智能相关股票隔夜承压。AI 芯片制造股英伟达 (NVDA)、AMD (AMD) 和美光 (MU) 在盘前交易中下跌超过 3%。竞争对手人工智能实验室 Anthropic (ANT) 的股价也下跌了 3%。 微软 (MSFT) 联合创始人比尔·盖茨致信国会，表示人工智能很快将在大多数任务上变得比人类更好，并敦促立法者为重大变革做好准备，这加剧了科技股的压力。继美国国家安全委员会就人工智能暴露加密漏洞发出警报后，盖茨在周四交易时段出现不稳定之后发出了警告。与此同时，11 月就业报告在美国东部时间上午 8:30 发布之前成为焦点。经济学家预计上个月劳动力市场增长缓慢，新增就业岗位9万个，失业率稳定在4.1%。",
+  "whyItMatters": "这条信息属于财经市场信号，适合用于观察利率、汇率、股债商品、金融机构和宏观政策变化。",
+  "translationStatus": "translated"
+}

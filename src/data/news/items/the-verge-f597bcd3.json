@@ -1,0 +1,24 @@
+{
+  "source": "The Verge",
+  "category": "ai-tech",
+  "originalTitle": "Googlebooks now let you remap Caps Lock",
+  "summary": "Google has addressed a notable gripe on Googlebook devices: you can now have a dedicated Caps Lock key again instead of relying on Shift keys or shortcuts. The December 2026 Googlebook update adds the ability to remap the Quick Insert button, which replaced the usual Caps Lock key and instead required you to hold the […]",
+  "url": "https://www.theverge.com/tech/1050286/googlebook-caps-lock-quick-insert-key-remapping",
+  "publishedAt": "2026-12-04T11:02:49.000Z",
+  "id": "the-verge-f597bcd3",
+  "slug": "the-verge-f597bcd3",
+  "content": "Google has addressed a notable gripe on Googlebook devices: you can now have a dedicated Caps Lock key again instead of relying on Shift keys or shortcuts. The December 2026 Googlebook update adds the ability to remap the Quick Insert button, which replaced the usual Caps Lock key and instead required you to hold the function key and tap Quick Insert to access Caps Lock functionality. This is a nuisance for anyone who prefers having a direct Caps Lock button, but Google previously didn’t support the ability to remap Quick Insert. Now you can do so, alongside the G key, by adjusting the “Modifier keys” option in settings. This new capability is rolling out alongside other Googlebook features, including a collapsible desktop switcher on the taskbar that allows you to drag any app window directly from one desktop card to another in Overview, and experimental GPU acceleration that aims to help graphical Linux apps run more smoothly. You can find a summary of all the new features on Google’s support blog, or check out Android community manager Mishaal Rahman’s Reddit post for a more detailed overview of everything in the December 2026 Googlebook update.",
+  "fetchedAt": "2026-12-04T11:35:57.859Z",
+  "score": 72,
+  "sourceWeight": 80,
+  "tags": [
+    "全球"
+  ],
+  "rank": 17,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "Googlebooks 现在允许您重新映射 Caps Lock",
+  "chineseSummary": "Google 解决了 Googlebook 设备上的一个显着问题：您现在可以再次使用专用的 Caps Lock 键，而不必依赖 Shift 键或快捷键。 2026 年 12 月的 Googlebook 更新添加了重新映射“快速插入”按钮的功能，该按钮取代了通常的 Caps Lock 键，而是要求您按住 [...]",
+  "chineseContent": "Google 解决了 Googlebook 设备上的一个显着问题：您现在可以再次使用专用的 Caps Lock 键，而不必依赖 Shift 键或快捷键。 2026 年 12 月的 Googlebook 更新添加了重新映射“快速插入”按钮的功能，该按钮取代了通常的大写锁定键，而是要求您按住功能键并点击“快速插入”才能访问大写锁定功能。对于任何喜欢直接使用大写锁定按钮的人来说，这都是一个麻烦，但 Google 以前不支持重新映射快速插入的功能。现在，您可以通过调整设置中的“修饰键”选项，与 G 键一起执行此操作。这项新功能与 Googlebook 的其他功能一起推出，包括任务栏上的可折叠桌面切换器，允许您将任何应用程序窗口直接从一张桌面卡拖到另一张桌面卡上，以及旨在帮助图形 Linux 应用程序更流畅运行的实验性 GPU 加速。您可以在 Google 支持博客上找到所有新功能的摘要，或者查看 Android 社​​区经理 Mishaal Rahman 的 Reddit 帖子，了解 2026 年 12 月 Googlebook 更新中所有内容的更详细概述。",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

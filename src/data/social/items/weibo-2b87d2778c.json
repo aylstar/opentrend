@@ -1,0 +1,21 @@
+{
+  "id": "weibo-2b87d2778c",
+  "slug": "weibo-良法善治",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 3,
+  "title": "良法善治",
+  "summary": "微博热榜第 3 位：良法善治。",
+  "url": "https://s.weibo.com/weibo?q=%E8%89%AF%E6%B3%95%E5%96%84%E6%B2%BB",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-04T11:22:40.719Z",
+  "fetchedAt": "2026-12-04T11:36:43.026Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

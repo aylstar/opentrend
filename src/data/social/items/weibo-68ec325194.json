@@ -1,0 +1,21 @@
+{
+  "id": "weibo-68ec325194",
+  "slug": "weibo-无畏回应休息",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 17,
+  "title": "无畏回应休息",
+  "summary": "微博热榜第 17 位：无畏回应休息。",
+  "url": "https://s.weibo.com/weibo?q=%E6%97%A0%E7%95%8F%E5%9B%9E%E5%BA%94%E4%BC%91%E6%81%AF",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-04T11:22:40.719Z",
+  "fetchedAt": "2026-12-04T11:36:43.026Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

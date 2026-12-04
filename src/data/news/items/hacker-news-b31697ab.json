@@ -1,0 +1,26 @@
+{
+  "source": "Hacker News",
+  "category": "ai-tech",
+  "originalTitle": "I quit big tech to build with AI",
+  "summary": "630 points · 302 comments",
+  "content": "Author here. I’m a career mechanical/product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent deterministic solver handles all the math and goal-seeking. Across 1,000+ sessions, ~300k LOC, and a test suite ~75% the size of the product, the most surprising part was Week 2: newer frontier models obsoleted most of my 5-month, 89-step stateless pipeline, letting me refactor down to 15 steps and delete ~100k LOC while making the engine stronger across new domains. Happy to answer technical questions on preventing architectural drift across 1,000+ agent sessions, solver/LLM boundaries, or the 89→15 step rebuild.",
+  "url": "https://drawsolve.com/blog/building-with-ai",
+  "publishedAt": "2026-12-04T00:55:48.000Z",
+  "points": 630,
+  "id": "hacker-news-b31697ab",
+  "slug": "hacker-news-b31697ab",
+  "fetchedAt": "2026-12-04T11:35:57.856Z",
+  "score": 80,
+  "sourceWeight": 86,
+  "tags": [
+    "AI",
+    "科技"
+  ],
+  "rank": 7,
+  "contentStatus": "source-fulltext",
+  "chineseTitle": "我放弃了大型科技，转而使用 AI 进行构建",
+  "chineseSummary": "630 分 · 302 条评论",
+  "chineseContent": "作者在此。我是一名职业机械/产品设计工程师（在硬件领域工作了 23 年，第一次真正构建软件），于 4 月份离开 Big Tech，用编码代理单独构建第一原理工程物理引擎（法学硕士制定符号残差方程 R(x) = 0），并由一个独立的确定性求解器处理所有数学和目标寻求。在 1,000 多个会话、约 300k LOC 和约产品大小 75% 的测试套件中，最令人惊讶的部分是第 2 周：较新的前沿模型废弃了我的大部分 5 个月、89 步无状态管道，让我可以重构到 15 个步骤并删除约 100k LOC，同时使引擎在新领域中变得更强大。很高兴回答有关防止跨 1,000 多个代理会话、求解器/LLM 边界或 89→15 步骤重建的架构漂移的技术问题。",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}
