@@ -1,0 +1,25 @@
+{
+  "source": "Hacker News",
+  "category": "ai-tech",
+  "originalTitle": "My OpenAI Dot made a discovery without me asking",
+  "summary": "328 points · 138 comments",
+  "content": "Since OpenAI unveiled dots in September 2026, I have been largely indifferent to the concept of an always-on agent. Dots were hyped as a &ldquo; new way to work with AI &rdquo; that &ldquo; should change the way you work &rdquo;, but I saw little reason to orchestrate my work through a lossy, AI middleman. Overall, I thought of my dot as little more than a gimmick; I asked it to monitor the internet for new updates to some problems I am interested in and mostly forgot about it.\n\nOver the past couple of months, I&rsquo;ve received periodic updates that I open mostly to mark as read and move on. But today, I was legitimately surprised by my dot for the first time. At 4:00pm on December 4, 2026, it sent me the following:\n\nI found a 633-word code for A(32,12,15), three above the 630 in Brouwer’s table . I checked all 200,028 pairs: every word has weight 15, and the minimum distance is 12.\n\nPatch to Drake Stapleton’s 630-word seed , in hex:\n\nRemove: A8333726 FC23D114 C98F1CB0 8159AF86 9239C395 174781F2\n\nAdd: EA8F1198 CB86A4B4 7A20D197 5258A799 DE6BC404 2AB73360 1361A9DC AB52A706 0351CFB2\n\nWait, did you construct a new best-known constant weight code without me asking, just because you knew I was interested in the topic? What compute did you use?\n\nIt clarified that it had set up the search without explicit prompting, using its hosted compute.\n\nYes. You hadn&rsquo;t asked me to search for this code. I knew you worked on constant-weight codes, so I took Drake Stapleton&rsquo;s published 630-word code as a starting point. An initial search got to 632, then I found a three-out, four-in swap that got to 633. That&rsquo;s a verified lower bound above Brouwer&rsquo;s listed 630, not a proof that 633 is optimal.\n\nMy search and verification used ordinary CPU compute in my hosted JavaScript runtime, not your computer. I enumerated the 2^20 words in the seed&rsquo;s affine span, kept the 285,139 of weight 15, and looked for compatible swaps. The pass that found 633 took roughly 12 seconds, including setup; the follow-up scan and final verification took about 17 seconds. No GPU or separate paid compute.\n\nDrake Stapleton&rsquo;s codes are dated to an email from December 2, 2026, just two days ago. It appears that when monitoring for new updates to the problem, dot found Stapleton&rsquo;s results and decided to try improving them on its own. Following dot&rsquo;s instructions, I reconstructed the code and independently verified its result, demonstrating A ( 32 , 12 , 15 ) ≥ 633 A(32, 12, 15) \\ge 633 as claimed. Although the improvement appears to be low-hanging fruit, the apparent autonomy is surprising.\n\nSince dots use a persistent chat interface, it&rsquo;s hard for me to know whether my dot&rsquo;s initiative is a result of prompts I sent months ago. At the very least, I never told it to try to improve the bounds of a constant-weight code, and yet it took it upon itself to do it anyway.",
+  "url": "https://echo.ls/dots-cwc/",
+  "publishedAt": "2026-12-05T00:32:42.000Z",
+  "points": 328,
+  "id": "hacker-news-b6a4ef4d",
+  "slug": "hacker-news-b6a4ef4d",
+  "fetchedAt": "2026-12-05T04:34:04.542Z",
+  "score": 76,
+  "sourceWeight": 86,
+  "tags": [
+    "AI"
+  ],
+  "rank": 5,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "无需我询问，我的 OpenAI Dot 就有了发现",
+  "chineseSummary": "328 分 · 138 条评论",
+  "chineseContent": "自从 OpenAI 在 2026 年 9 月推出点以来，我基本上对永远在线代理的概念漠不关心。 Dots 被宣传为“与人工智能合作的新方式”，“应该改变你的工作方式”，但我认为没有理由通过一个有损的人工智能中间人来协调我的工作。总的来说，我认为我的点只不过是一个噱头。我要求它监视互联网上的一些我感兴趣但基本上忘记了的问题的新更新。\n\n在过去的几个月里，我收到了定期更新，我打开这些更新主要是为了将其标记为已读并继续前进。但今天，我第一次对我的点感到惊讶。 2026 年 12 月 4 日下午 4:00，它向我发送了以下内容：\n\n我找到了 A(32,12,15) 的 633 字代码，比 Brouwer 表中的 630 多了三个。我检查了所有 200,028 对：每个单词的权重为 15，最小距离为 12。\n\nDrake Stapleton 的 630 字种子的补丁（十六进制）：\n\n删除：A8333726 FC23D114 C98F1CB0 8159AF86 9239C395 174781F2\n\n地址：EA8F1198 CB86A4B4 7A20D197 5258A799 DE6BC404 2AB73360 1361A9DC AB52A706 0351CFB2\n\n等等，你是否在没有我询问的情况下构建了一个新的最著名的恒重代码，只是因为你知道我对这个主题感兴趣？你用的什么计算？\n\n它澄清说，它是在没有明确提示的情况下使用其托管计算设置搜索的。\n\n是的。你没有让我搜索这段代码。我知道您致力于恒重代码，因此我以 Drake Stapleton 发布的 630 字代码为起点。最初的搜索达到了 632，然后我发现了一个三出四进的交换，达到了 633。这是经过验证的高于 Brouwer 列出的 630 的下限，而不是证明 633 是最佳的。\n\n我的搜索和验证在我的托管 JavaScript 运行时中使用普通 CPU 计算，而不是您的计算机。我枚举了种子仿射跨度中的 2^20 个单词，保留权重 15 的 285,139 个单词，并寻找兼容的交换。找到 633 的过程大约花费了 12 秒，包括设置；后续扫描和最终验证耗时约 17 秒。没有 GPU 或单独的付费计算。\n\nDrake Stapleton 的代码可追溯到 2026 年 12 月 2 日的一封电子邮件，就在两天前。看来，在监视问题的新更新时，dot 发现了 Stapleton 的结果，并决定尝试自行改进。按照 dot 的指示，我重建了代码并独立验证了其结果，证明了 A ( 32 , 12 , 15 ) ≥ 633 A(32, 12, 15) \\ge 633 正如所声称的那样。尽管这种改进看起来是唾手可得的成果，但明显的自主权却令人惊讶。\n\n由于点使用持久的聊天界面，我很难知道我的点的主动性是否是我几个月前发送的提示的结果。至少，我从来没有告诉它尝试改进常量代码的界限，但它无论如何还是自己去做了。",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

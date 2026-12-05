@@ -1,0 +1,21 @@
+{
+  "id": "weibo-a400b450ac",
+  "slug": "weibo-亿起奔赴鸿蒙星光",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 4,
+  "title": "亿起奔赴鸿蒙星光",
+  "summary": "微博热榜第 4 位：亿起奔赴鸿蒙星光。",
+  "url": "https://s.weibo.com/weibo?q=%E4%BA%BF%E8%B5%B7%E5%A5%94%E8%B5%B4%E9%B8%BF%E8%92%99%E6%98%9F%E5%85%89",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-05T04:12:34.925Z",
+  "fetchedAt": "2026-12-05T04:35:14.843Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "weibo-a4523606ed",
+  "slug": "weibo-腾讯向员工致歉",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 19,
+  "title": "腾讯向员工致歉",
+  "summary": "微博热榜第 19 位：腾讯向员工致歉。",
+  "url": "https://s.weibo.com/weibo?q=%E8%85%BE%E8%AE%AF%E5%90%91%E5%91%98%E5%B7%A5%E8%87%B4%E6%AD%89",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-05T04:12:34.925Z",
+  "fetchedAt": "2026-12-05T04:35:14.843Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

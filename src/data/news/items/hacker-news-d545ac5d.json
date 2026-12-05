@@ -1,0 +1,25 @@
+{
+  "source": "Hacker News",
+  "category": "ai-tech",
+  "originalTitle": "Claude still falls for old jailbreak exploits",
+  "summary": "330 points · 187 comments",
+  "content": "The AI giant appears unresponsive to reports of existing vulnerabilities in its chatbot\n\nDavid Kuszmar is a lead AI researcher at media research lab Gazzetta and an independent cybersecurity researcher.\n\nIn Times Square, Anthropic ads loomed large on the day of its initial public offering in November.",
+  "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+  "publishedAt": "2026-12-04T18:03:19.000Z",
+  "points": 330,
+  "id": "hacker-news-d545ac5d",
+  "slug": "hacker-news-d545ac5d",
+  "fetchedAt": "2026-12-05T04:34:04.542Z",
+  "score": 76,
+  "sourceWeight": 86,
+  "tags": [
+    "科技"
+  ],
+  "rank": 6,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "克劳德仍然沉迷于旧的越狱漏洞",
+  "chineseSummary": "330 分 · 187 条评论",
+  "chineseContent": "这家人工智能巨头似乎对其聊天机器人中存在漏洞的报告没有反应\n\nDavid Kuszmar 是媒体研究实验室 Gazzetta 的首席人工智能研究员，也是一名独立网络安全研究员。\n\n在时代广场，Anthropic 广告在 11 月份首次公开募股当天就显得格外醒目。",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

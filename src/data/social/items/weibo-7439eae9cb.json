@@ -1,0 +1,21 @@
+{
+  "id": "weibo-7439eae9cb",
+  "slug": "weibo-体坛",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 6,
+  "title": "体坛",
+  "summary": "微博热榜第 6 位：体坛。",
+  "url": "https://s.weibo.com/weibo?q=%E4%BD%93%E5%9D%9B",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-05T04:12:34.925Z",
+  "fetchedAt": "2026-12-05T04:35:14.843Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

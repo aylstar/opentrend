@@ -1,0 +1,25 @@
+{
+  "source": "The Verge",
+  "category": "ai-tech",
+  "originalTitle": "Sonos adds iPhone home screen widgets to its iOS app",
+  "summary": "After adding support for iOS' Live Activities in August, an update to the Sonos iPhone app earlier this week introduced three home screen widgets providing quick access to playback controls and favorites without having to completely open the app. The Recently Played widget starts playing music you've recently enjoyed with a single tap, while Sonos […]",
+  "url": "https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets",
+  "publishedAt": "2026-12-04T16:00:12.000Z",
+  "id": "the-verge-405a198d",
+  "slug": "the-verge-405a198d",
+  "content": "After adding support for iOS’ Live Activities in August, an update to the Sonos iPhone app earlier this week introduced three home screen widgets providing quick access to playback controls and favorites without having to completely open the app. The Recently Played widget starts playing music you’ve recently enjoyed with a single tap, while Sonos Favorites plays tracks at the top of your Sonos Favorites list. Both widgets will start playing in your most recently used room by default, but you can also pin a specific room in your home where you’d prefer it to play, and choose to include grouped rooms. The Presets widget triggers what’s at the top of your Sonos Presets list in the room each preset specifies. All three of the new Sonos widgets are available in three different sizes, although the Presets widget will claim a little more home screen real estate than the two Quick Play widgets require. According to an announcement on the Sonos Community site, the recent update also adds a Lock Screen launcher so you can replace iOS’ default flashlight or camera shortcuts and open the Sonos app with a single tap.",
+  "fetchedAt": "2026-12-05T04:34:04.545Z",
+  "score": 72,
+  "sourceWeight": 80,
+  "tags": [
+    "科技",
+    "全球"
+  ],
+  "rank": 19,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "Sonos 将 iPhone 主屏幕小部件添加到其 iOS 应用程序中",
+  "chineseSummary": "在 8 月份增加了对 iOS 实时活动的支持后，本周早些时候 Sonos iPhone 应用程序的更新引入了三个主屏幕小部件，无需完全打开应用程序即可快速访问播放控件和收藏夹。最近播放的小部件只需轻按一下即可开始播放您最近喜欢的音乐，而 Sonos [...]",
+  "chineseContent": "在 8 月份增加了对 iOS 直播活动的支持后，本周早些时候 Sonos iPhone 应用程序的更新引入了三个主屏幕小部件，无需完全打开应用程序即可快速访问播放控件和收藏夹。单击“最近播放”小组件即可开始播放您最近喜欢的音乐，而 Sonos 收藏夹则播放 Sonos 收藏夹列表顶部的曲目。默认情况下，这两个小部件都会在您最近使用的房间中开始播放，但您也可以将家中您希望播放的特定房间固定在其中，并选择包括分组房间。预设小部件会触发每个预设指定的房间中 Sonos 预设列表顶部的内容。所有三个新的 Sonos 小部件都提供三种不同的尺寸，尽管预设小部件将比两个快速播放小部件所需的主屏幕空间多一些。根据 Sonos 社区网站上的公告，最近的更新还添加了锁屏启动器，这样您就可以替换 iOS 的默认手电筒或相机快捷方式，并只需点击一下即可打开 Sonos 应用程序。",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

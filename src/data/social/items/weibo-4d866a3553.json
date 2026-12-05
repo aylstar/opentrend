@@ -1,0 +1,21 @@
+{
+  "id": "weibo-4d866a3553",
+  "slug": "weibo-vogue编辑-傲慢",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 15,
+  "title": "VOGUE编辑 傲慢",
+  "summary": "微博热榜第 15 位：VOGUE编辑 傲慢。",
+  "url": "https://s.weibo.com/weibo?q=VOGUE%E7%BC%96%E8%BE%91%20%E5%82%B2%E6%85%A2",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-05T04:12:34.925Z",
+  "fetchedAt": "2026-12-05T04:35:14.843Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}
