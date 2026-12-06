@@ -1,0 +1,21 @@
+{
+  "id": "weibo-05ace653d1",
+  "slug": "weibo-山东省考",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 2,
+  "title": "山东省考",
+  "summary": "微博热榜第 2 位：山东省考。",
+  "url": "https://s.weibo.com/weibo?q=%E5%B1%B1%E4%B8%9C%E7%9C%81%E8%80%83",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-06T03:52:34.704Z",
+  "fetchedAt": "2026-12-06T04:07:55.016Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "weibo-df3d83b417",
+  "slug": "weibo-省考",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 1,
+  "title": "省考",
+  "summary": "微博热榜第 1 位：省考。",
+  "url": "https://s.weibo.com/weibo?q=%E7%9C%81%E8%80%83",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-06T03:52:34.704Z",
+  "fetchedAt": "2026-12-06T04:07:55.016Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

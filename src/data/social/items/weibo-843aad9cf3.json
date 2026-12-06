@@ -1,0 +1,21 @@
+{
+  "id": "weibo-843aad9cf3",
+  "slug": "weibo-上海马拉松",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 10,
+  "title": "上海马拉松",
+  "summary": "微博热榜第 10 位：上海马拉松。",
+  "url": "https://s.weibo.com/weibo?q=%E4%B8%8A%E6%B5%B7%E9%A9%AC%E6%8B%89%E6%9D%BE",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-06T03:52:34.704Z",
+  "fetchedAt": "2026-12-06T04:07:55.016Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

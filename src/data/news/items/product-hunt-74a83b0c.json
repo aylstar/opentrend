@@ -8,17 +8,17 @@
   "id": "product-hunt-74a83b0c",
   "slug": "product-hunt-74a83b0c",
   "content": "Speech-to-text for 65 languages at $0.10 per audio hour Discussion | Link",
-  "fetchedAt": "2026-12-05T04:34:04.543Z",
+  "fetchedAt": "2026-12-06T04:07:09.979Z",
   "score": 73,
   "sourceWeight": 84,
   "tags": [
     "全球"
   ],
-  "rank": 10,
+  "rank": 8,
   "contentStatus": "fetch-failed",
-  "chineseTitle": "五月转录 2.5",
-  "chineseSummary": "65 种语言的语音转文本服务，每音频小时 0.10 美元关联",
-  "chineseContent": "65 种语言的语音转文本服务，每音频小时 0.10 美元关联",
-  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
-  "translationStatus": "translated"
+  "chineseTitle": "MAI Transcribe 2.5",
+  "chineseSummary": "Speech-to-text for 65 languages at $0.10 per audio hour Discussion | Link",
+  "chineseContent": "Speech-to-text for 65 languages at $0.10 per audio hour Discussion | Link",
+  "whyItMatters": "该条目已进入今日趋势池，后续可在翻译服务恢复后自动补全中文解读。",
+  "translationStatus": "fallback"
 }

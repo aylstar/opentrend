@@ -1,0 +1,25 @@
+{
+  "source": "Hacker News",
+  "category": "ai-tech",
+  "originalTitle": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+  "summary": "580 points · 291 comments",
+  "content": "https://www.undeadly.org/cgi?action=article;sid=202612051219... https://web.archive.org/web/20261205154533/https://www.undea...",
+  "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+  "publishedAt": "2026-12-05T12:51:07.000Z",
+  "points": 580,
+  "id": "hacker-news-b339419b",
+  "slug": "hacker-news-b339419b",
+  "fetchedAt": "2026-12-06T04:07:09.977Z",
+  "score": 79,
+  "sourceWeight": 86,
+  "tags": [
+    "金融"
+  ],
+  "rank": 2,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+  "chineseSummary": "580 points · 291 comments",
+  "chineseContent": "https://www.undeadly.org/cgi?action=article;sid=202612051219... https://web.archive.org/web/20261205154533/https://www.undea...",
+  "whyItMatters": "该条目已进入今日趋势池，后续可在翻译服务恢复后自动补全中文解读。",
+  "translationStatus": "fallback"
+}

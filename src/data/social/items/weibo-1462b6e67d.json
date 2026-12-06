@@ -1,0 +1,21 @@
+{
+  "id": "weibo-1462b6e67d",
+  "slug": "weibo-中国深空探测新突破",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 3,
+  "title": "中国深空探测新突破",
+  "summary": "微博热榜第 3 位：中国深空探测新突破。",
+  "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E6%B7%B1%E7%A9%BA%E6%8E%A2%E6%B5%8B%E6%96%B0%E7%AA%81%E7%A0%B4",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-06T03:52:34.704Z",
+  "fetchedAt": "2026-12-06T04:07:55.016Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

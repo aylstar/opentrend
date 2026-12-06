@@ -1007,3 +1007,7 @@
 {"type":"source_ok","at":"2026-12-05T04:35:14.842Z","platform":"weibo","source":"UAPI Hotboard","url":"https://uapis.cn/api/v1/misc/hotboard?type=weibo","count":20}
 {"type":"source_ok","at":"2026-12-05T04:35:15.067Z","platform":"douyin","source":"UAPI Hotboard","url":"https://uapis.cn/api/v1/misc/hotboard?type=douyin","count":20}
 {"type":"social_report_generated","at":"2026-12-05T04:35:15.074Z","date":"2026-12-05","stats":{"totalItems":60,"xiaohongshuItems":20,"douyinItems":20,"weiboItems":20},"sources":["60s API Rednote","UAPI Hotboard"]}
+{"type":"source_ok","at":"2026-12-06T04:07:54.417Z","platform":"douyin","source":"UAPI Hotboard","url":"https://uapis.cn/api/v1/misc/hotboard?type=douyin","count":20}
+{"type":"source_ok","at":"2026-12-06T04:07:54.802Z","platform":"xiaohongshu","source":"60s API Rednote","url":"https://60s.viki.moe/v2/rednote","count":20}
+{"type":"source_ok","at":"2026-12-06T04:07:55.016Z","platform":"weibo","source":"UAPI Hotboard","url":"https://uapis.cn/api/v1/misc/hotboard?type=weibo","count":20}
+{"type":"social_report_generated","at":"2026-12-06T04:07:55.024Z","date":"2026-12-06","stats":{"totalItems":60,"xiaohongshuItems":20,"douyinItems":20,"weiboItems":20},"sources":["60s API Rednote","UAPI Hotboard"]}
