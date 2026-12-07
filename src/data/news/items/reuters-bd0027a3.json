@@ -1,14 +1,14 @@
 {
   "source": "Reuters",
   "category": "finance",
-  "originalTitle": "Wall St Week Ahead: Fed interest rate outlook set to test US stocks' fragile rebound",
-  "summary": "Wall St Week Ahead: Fed interest rate outlook set to test US stocks' fragile rebound &nbsp;&nbsp; Reuters",
+  "originalTitle": "Wall St Week Ahead Fed interest rate outlook set to test US stocks' fragile rebound",
+  "summary": "Wall St Week Ahead Fed interest rate outlook set to test US stocks' fragile rebound &nbsp;&nbsp; Reuters",
   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMHNFaXh0S0JlOFJXZkVGbnIxeDd4T2pJMmpocnhjLW9hcU5ELVBrWWtLMV93WlY5TjFITmxHSTh1THdCT0c4anFNUGsxMVBNOFkzaHh3MTdjWGdLcm1hcS11N3Jmb2U3QlBROUQtc2ZkaGtLMGVlWDBwdUsydF92ZTNGbldMeHFhYVdGVjVsSmxxcTNUTUFrSkUxQnRqUGplN3B2Y0xEN1VqaUw1c1ZxNUVhNUZkMDFvU2dwTGpubkkwSE9KaVhSMU5JNA?oc=5",
   "publishedAt": "2026-12-04T10:02:00.000Z",
   "id": "reuters-bd0027a3",
   "slug": "reuters-bd0027a3",
-  "content": "Wall St Week Ahead: Fed interest rate outlook set to test US stocks' fragile rebound &nbsp;&nbsp; Reuters",
-  "fetchedAt": "2026-12-06T04:07:09.991Z",
+  "content": "Wall St Week Ahead Fed interest rate outlook set to test US stocks' fragile rebound &nbsp;&nbsp; Reuters",
+  "fetchedAt": "2026-12-07T04:23:04.505Z",
   "score": 84,
   "sourceWeight": 94,
   "tags": [
@@ -16,11 +16,11 @@
     "金融",
     "财经"
   ],
-  "rank": 22,
+  "rank": 26,
   "contentStatus": "article-extracted",
-  "chineseTitle": "Wall St Week Ahead: Fed interest rate outlook set to test US stocks' fragile rebound",
-  "chineseSummary": "Wall St Week Ahead: Fed interest rate outlook set to test US stocks' fragile rebound &nbsp;&nbsp; Reuters",
-  "chineseContent": "Wall St Week Ahead: Fed interest rate outlook set to test US stocks' fragile rebound &nbsp;&nbsp; Reuters",
-  "whyItMatters": "该条目已进入今日趋势池，后续可在翻译服务恢复后自动补全中文解读。",
-  "translationStatus": "fallback"
+  "chineseTitle": "华尔街未来一周美联储利率前景将考验美国股市脆弱的反弹",
+  "chineseSummary": "华尔街未来一周美联储利率前景将考验美国股市的脆弱反弹 路透",
+  "chineseContent": "华尔街未来一周美联储利率前景将考验美国股市的脆弱反弹 路透",
+  "whyItMatters": "这条信息属于财经市场信号，适合用于观察利率、汇率、股债商品、金融机构和宏观政策变化。",
+  "translationStatus": "translated"
 }

@@ -1,0 +1,21 @@
+{
+  "id": "weibo-b41f884dc0",
+  "slug": "weibo-比特币",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 5,
+  "title": "比特币",
+  "summary": "微博热榜第 5 位：比特币。",
+  "url": "https://s.weibo.com/weibo?q=%E6%AF%94%E7%89%B9%E5%B8%81",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-07T04:12:34.250Z",
+  "fetchedAt": "2026-12-07T04:23:48.996Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

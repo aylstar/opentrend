@@ -1,0 +1,25 @@
+{
+  "source": "Hacker News",
+  "category": "ai-tech",
+  "originalTitle": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+  "summary": "537 points · 318 comments",
+  "content": "Secretary of Commerce Howard Lutnick stonewalled his own department’s investigators enough that they contacted the FBI.\n\nCBS News reports that Lutnick and other senior commerce officials last year repeatedly interfered in the department’s internal investigations into exports of Nvidia chips to China, with one former official telling the news outlet that “cases died inside Commerce.”\n\n“We were not empowered to pursue the enforcement of the law to its fullest extent,” the official said. In response, CBS’s sources said the investigators took the unusual step of sending their work to the FBI, with some leads even resulting in cases where Nvidia chips worth billions of dollars were allegedly being smuggled overseas.\n\nThe Bureau of Industry and Security within the Commerce Department is tasked with making sure sensitive technology is not exported to U.S. enemies, and has the ability to bring administration cases and make criminal referrals. But according to CBS’s sources, Lutnick and Undersecretary Jeffrey Kessler, the head of BIS, held up inquiries into foreign entities suspected of selling chips to China.\n\nEven when cases were opened, they reportedly “just went away, and nothing happened,” said an unnamed Commerce employee. Investigations into the company Megaspeed, whose chief executive, Alice Huang, was having an extramarital affair with Nvidia CEO Jensen Huang, were discouraged. Megaspeed ended up buying $13 billion worth of Nvidia servers.\n\nIn all, “there were 50 or 60 investigations” of Nvidia’s chips going to other companies, one source told the network, but those investigations were “macheted down” after meetings were held with Jensen Huang and Nvidia’s chief counsel, Tim Teter. According to a CBS source, Teter spoke to Kessler several times a day.\n\nA spokesperson for Lutnick denied allegations that he interfered in cases, telling CBS that they are “completely false.”\n\nHuang denied violating any chip export controls in his testimony to the Senate Banking Committee Thursday but implicated himself several times about lying to his own company and continuing his affair with Megaspeed’s CEO even after learning it was smuggling chips to China and possibly violating U.S. law. If he had the secretary of commerce covering for him, it would explain at least in part why he has escaped any accountability.",
+  "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+  "publishedAt": "2026-12-06T20:21:36.000Z",
+  "points": 537,
+  "id": "hacker-news-33421310",
+  "slug": "hacker-news-33421310",
+  "fetchedAt": "2026-12-07T04:23:04.495Z",
+  "score": 79,
+  "sourceWeight": 86,
+  "tags": [
+    "AI"
+  ],
+  "rank": 3,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "卢特尼克过多地干预 Nvidia 的调查，以至于他的副手去了联邦调查局 (FBI)",
+  "chineseSummary": "537 分 · 318 条评论",
+  "chineseContent": "商务部长霍华德·卢特尼克对本部门的调查人员进行了足够的阻挠，以至于他们联系了联邦调查局。\n\n哥伦比亚广播公司新闻报道称，卢特尼克和其他高级商务官员去年多次干预商务部对英伟达芯片向中国出口的内部调查，一位前官员告诉新闻媒体，“案件在商务部内部死亡”。\n\n这位官员表示：“我们无权最大限度地执行法律。”作为回应，哥伦比亚广播公司的消息人士称，调查人员采取了不同寻常的步骤，将他们的工作成果发送给联邦调查局，一些线索甚至导致了价值数十亿美元的英伟达芯片涉嫌走私海外的案件。\n\n商务部工业与安全局的任务是确保敏感技术不出口给美国的敌人，并有能力提起行政案件并进行刑事移交。但据哥伦比亚广播公司的消息来源称，卢特尼克和国际清算银行负责人、副部长杰弗里·凯斯勒推迟了对涉嫌向中国出售芯片的外国实体的调查。\n\n一位不愿透露姓名的商务部员工表示，即使立案，他们也“就消失了，什么也没发生”。对 Megaspeed 公司的调查未能成功，该公司的首席执行官 Alice Huang 与 Nvidia 首席执行官 Jensen Huang 有婚外情。 Megaspeed 最终购买了价值 130 亿美元的 Nvidia 服务器。\n\n一位消息人士告诉网络，总共对英伟达向其他公司提供的芯片进行了“50或60项调查”，但在与黄仁勋和英伟达首席法律顾问蒂姆·泰特举行会议后，这些调查被“削减”。据哥伦比亚广播公司消息人士透露，泰特每天与凯斯勒交谈几次。\n\n卢特尼克的发言人否认了有关他干预案件的指控，并告诉哥伦比亚广播公司，这些指控“完全错误”。\n\n黄在周四向参议院银行委员会作证时否认违反了任何芯片出口管制，但多次暗示自己对自己的公司撒谎，并在得知 Megaspeed 向中国走私芯片并可能违反美国法律后仍继续与该公司首席执行官发生关系。如果他有商务部长替他掩护，这至少可以部分解释为什么他逃脱了任何责任。",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

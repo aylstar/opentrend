@@ -1,0 +1,21 @@
+{
+  "id": "weibo-2fc9d7dbf2",
+  "slug": "weibo-吃播-假吃",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 16,
+  "title": "吃播 假吃",
+  "summary": "微博热榜第 16 位：吃播 假吃。",
+  "url": "https://s.weibo.com/weibo?q=%E5%90%83%E6%92%AD%20%E5%81%87%E5%90%83",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-07T04:12:34.250Z",
+  "fetchedAt": "2026-12-07T04:23:48.997Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "weibo-3d4b3ce0d2",
+  "slug": "weibo-大雪",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 8,
+  "title": "大雪",
+  "summary": "微博热榜第 8 位：大雪。",
+  "url": "https://s.weibo.com/weibo?q=%E5%A4%A7%E9%9B%AA",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-07T04:12:34.250Z",
+  "fetchedAt": "2026-12-07T04:23:48.996Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

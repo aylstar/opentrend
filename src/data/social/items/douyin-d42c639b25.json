@@ -1,0 +1,21 @@
+{
+  "id": "douyin-d42c639b25",
+  "slug": "douyin-今日大雪",
+  "platform": "douyin",
+  "platformLabel": "抖音",
+  "rank": 1,
+  "title": "今日大雪",
+  "summary": "抖音热榜第 1 位：今日大雪。",
+  "url": "https://www.douyin.com/search/%E4%BB%8A%E6%97%A5%E5%A4%A7%E9%9B%AA?type=general",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-07T04:12:34.250Z",
+  "fetchedAt": "2026-12-07T04:23:48.981Z",
+  "tags": [
+    "抖音",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

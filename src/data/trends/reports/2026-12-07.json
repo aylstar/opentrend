@@ -1,0 +1,91 @@
+{
+  "slug": "2026-12-07",
+  "date": "2026-12-07",
+  "title": "2026年12月07日 GitHub 趋势项目报告",
+  "description": "汇总 GitHub 周榜和月榜项目，面向国内用户提供中文解读、部署判断和商业价值筛选。",
+  "generatedAt": "2026-12-07T04:22:53.659Z",
+  "stats": {
+    "totalProjects": 17,
+    "weeklyProjects": 10,
+    "monthlyProjects": 10,
+    "averageRecommendation": 2.4
+  },
+  "sections": {
+    "recommended": [
+      "zhouxiaoka__autoclip",
+      "backnotprop__plannotator",
+      "voltagent__awesome-design-md"
+    ],
+    "weekly": [
+      "anthropics__formal-math",
+      "voltagent__awesome-design-md",
+      "p-e-w__heretic",
+      "mvanhorn__last30days-skill",
+      "zhouxiaoka__autoclip",
+      "stablyai__orca",
+      "thesysdev__openui",
+      "elementalsouls__claude-bughunter",
+      "kunkundi__crossdesk",
+      "cathrynlavery__diagram-design"
+    ],
+    "monthly": [
+      "p-e-w__heretic",
+      "mvanhorn__last30days-skill",
+      "elementalsouls__claude-bughunter",
+      "backnotprop__plannotator",
+      "google-labs-code__stitch-skills",
+      "anthropics__skills",
+      "hkuds__cli-anything",
+      "pingdotgg__t3code",
+      "kajisho5__ffmpeg-skill",
+      "tradermonty__claude-trading-skills"
+    ],
+    "commercial": [
+      "anthropics__formal-math",
+      "voltagent__awesome-design-md",
+      "mvanhorn__last30days-skill",
+      "zhouxiaoka__autoclip",
+      "stablyai__orca",
+      "thesysdev__openui"
+    ],
+    "deployable": [
+      "anthropics__formal-math",
+      "voltagent__awesome-design-md",
+      "p-e-w__heretic",
+      "mvanhorn__last30days-skill",
+      "zhouxiaoka__autoclip",
+      "stablyai__orca"
+    ],
+    "risky": [
+      "anthropics__formal-math",
+      "voltagent__awesome-design-md",
+      "p-e-w__heretic",
+      "mvanhorn__last30days-skill",
+      "zhouxiaoka__autoclip",
+      "stablyai__orca"
+    ]
+  },
+  "summary": {
+    "overview": "本期共纳入 17 个项目，其中周趋势 10 个、月趋势 10 个。筛选重点不是热度本身，而是项目是否具备明确场景、可部署性、商业复用价值和持续跟踪意义。",
+    "conclusion": "建议先把高推荐项目作为选型观察池，再对部署成本、许可协议、数据安全和国内网络依赖进行人工复核。对商业用户而言，真正有价值的是把热门项目转化为可验证的内部效率工具、客户解决方案或学习样本。"
+  },
+  "projectSlugs": [
+    "anthropics__formal-math",
+    "voltagent__awesome-design-md",
+    "p-e-w__heretic",
+    "mvanhorn__last30days-skill",
+    "zhouxiaoka__autoclip",
+    "stablyai__orca",
+    "thesysdev__openui",
+    "elementalsouls__claude-bughunter",
+    "kunkundi__crossdesk",
+    "cathrynlavery__diagram-design",
+    "backnotprop__plannotator",
+    "google-labs-code__stitch-skills",
+    "anthropics__skills",
+    "hkuds__cli-anything",
+    "pingdotgg__t3code",
+    "kajisho5__ffmpeg-skill",
+    "tradermonty__claude-trading-skills"
+  ]
+}

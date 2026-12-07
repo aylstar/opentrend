@@ -1,0 +1,27 @@
+{
+  "source": "Financial Times",
+  "category": "finance",
+  "originalTitle": "StanChart suffers digital outage while upgrading security systems",
+  "summary": "Bank suspended internet and mobile banking in countries across Asia and Africa",
+  "url": "https://www.ft.com/content/2b2fa36c-8213-40f1-bda6-bd3b86f4af33?syn-25a6b1a6=1",
+  "publishedAt": "2026-12-06T15:39:40.000Z",
+  "id": "financial-times-617c30bb",
+  "slug": "financial-times-617c30bb",
+  "content": "Bank suspended internet and mobile banking in countries across Asia and Africa",
+  "fetchedAt": "2026-12-07T04:23:04.502Z",
+  "score": 90,
+  "sourceWeight": 93,
+  "tags": [
+    "科技",
+    "全球",
+    "金融",
+    "安全"
+  ],
+  "rank": 6,
+  "contentStatus": "fetch-failed",
+  "chineseTitle": "渣打银行在升级安全系统时遭遇数字中断",
+  "chineseSummary": "银行暂停亚洲和非洲国家的互联网和手机银行业务",
+  "chineseContent": "银行暂停亚洲和非洲国家的互联网和手机银行业务",
+  "whyItMatters": "这条信息属于财经市场信号，适合用于观察利率、汇率、股债商品、金融机构和宏观政策变化。",
+  "translationStatus": "translated"
+}

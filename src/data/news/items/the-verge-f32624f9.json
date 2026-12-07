@@ -1,0 +1,27 @@
+{
+  "source": "The Verge",
+  "category": "ai-tech",
+  "originalTitle": "YouTube is demonetizing AI music",
+  "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, […]",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+  "publishedAt": "2026-12-06T16:21:15.000Z",
+  "id": "the-verge-f32624f9",
+  "slug": "the-verge-f32624f9",
+  "content": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It’s also launching a new likeness detection tool for flagging AI imitators that steal artists’ voices. YouTube already had likeness detection for videos, but now it will cover singing voices too. In a blog post announcing the move, Universal Music Group’s Chief Digital Officer Michael Nash, said that “YouTube is taking a very meaningful step by excluding fully AI-generated tracks from subscription payouts. Its new tool will also help artists who opt in flag deceptive imitations of their singing voices for removal.” This decision to exclude AI music from subscription payouts comes as the backlash to AI music from the industry, artists, and listeners continues to grow. Tidal initially demonetized AI music only to ban it outright just a few months later.",
+  "fetchedAt": "2026-12-07T04:23:04.497Z",
+  "score": 72,
+  "sourceWeight": 80,
+  "tags": [
+    "AI",
+    "科技",
+    "全球",
+    "金融"
+  ],
+  "rank": 13,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "YouTube 正在取消 AI 音乐的货币化",
+  "chineseSummary": "YouTube 正在其平台上取消人工智能生成的音乐的货币化。在此之前，Tidal 和 Deezer 等其他流媒体平台已采取措施，从其版税池中删除大部分完全由人工智能生成的音乐。它还推出了一种新的相似性检测工具，用于标记窃取艺术家声音的人工智能模仿者。 YouTube 已经有了视频相似度检测功能，[...]",
+  "chineseContent": "YouTube 正在其平台上取消人工智能生成的音乐的货币化。在此之前，Tidal 和 Deezer 等其他流媒体平台已采取措施，从其版税池中删除大部分完全由人工智能生成的音乐。它还推出了一种新的相似性检测工具，用于标记窃取艺术家声音的人工智能模仿者。 YouTube 已经提供了视频相似度检测功能，但现在它也将涵盖歌声。环球音乐集团首席数字官迈克尔·纳什 (Michael Nash) 在宣布此举的博客文章中表示，“YouTube 正在采取非常有意义的一步，将完全由人工智能生成的曲目排除在订阅费用之外。它的新工具还将帮助选择标记对其歌声的欺骗性模仿并将其删除的艺术家。”这一将人工智能音乐排除在订阅支出之外的决定是在行业、艺术家和听众对人工智能音乐的强烈反对持续增长之际做出的。 Tidal 最初取消了人工智能音乐的货币化，但几个月后又彻底禁止了它。",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

@@ -8,7 +8,7 @@
   "id": "product-hunt-e5bfee77",
   "slug": "product-hunt-e5bfee77",
   "content": "Meeting memory for you, your team and your AI agents Discussion | Link",
-  "fetchedAt": "2026-12-06T04:07:09.978Z",
+  "fetchedAt": "2026-12-07T04:23:04.496Z",
   "score": 69,
   "sourceWeight": 84,
   "tags": [
@@ -17,9 +17,9 @@
   ],
   "rank": 18,
   "contentStatus": "fetch-failed",
-  "chineseTitle": "Notion Notetaker",
-  "chineseSummary": "Meeting memory for you, your team and your AI agents Discussion | Link",
-  "chineseContent": "Meeting memory for you, your team and your AI agents Discussion | Link",
-  "whyItMatters": "该条目已进入今日趋势池，后续可在翻译服务恢复后自动补全中文解读。",
-  "translationStatus": "fallback"
+  "chineseTitle": "概念笔记员",
+  "chineseSummary": "为您、您的团队和您的 AI 代理提供会议记忆 讨论 |关联",
+  "chineseContent": "为您、您的团队和您的 AI 代理提供会议记忆 讨论 |关联",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
 }
