@@ -8,12 +8,12 @@
   "language": "Python",
   "githubUrl": "https://github.com/p-e-w/heretic",
   "docsUrl": "https://heretic-project.org",
-  "stars": 46092,
-  "forks": 8981,
+  "stars": 46324,
+  "forks": 9176,
   "openIssues": 72,
   "license": "AGPL-3.0",
   "pushedAt": "2026-11-28T10:32:25Z",
-  "updatedAt": "2026-12-07T04:20:45Z",
+  "updatedAt": "2026-12-08T08:11:43Z",
   "createdAt": "2025-09-21T05:46:16Z",
   "archived": true,
   "trendWindows": [
@@ -27,14 +27,14 @@
   ],
   "recommendation": 1.1,
   "readmeExcerpt": "# THIS REPOSITORY HAS BEEN ARCHIVED. See https://github.com/p-e-w/heretic/issues/601 for more information.\n\n<div align=\"center\">\n\n<img width=\"128\" alt=\"Heretic logo\" src=\"https://github.com/user-attachments/assets/df5f2840-2f92-4991-aa57-252747d7182e\" />\n\n# Heretic\n\n### Training-free language model modification\n\n**Remove censorship**, suppress slop, reduce sycophancy, and more.<br>\nAll in an afternoon, on your gaming PC.\n\n[![Discord](https://img.shields.io/discord/1447831134212984903?color=5865F2&label=discord&labelColor=black&logo=discord&logoColor=white&style=for-the-badge)](https://discord.gg/gdXc48gSyT)&nbsp;&nbsp;&nbsp;&nbsp;\n[![Matrix](https://img.shields.io/badge/Matrix-black?logo=matrix&style=for-the-badge)](https://matrix.to/#/#heretic:matrix.org)&nbsp;&nbsp;&nbsp;\n[![Follow us on Hugging Face](https://huggingface.co/datasets/huggingface/badges/resolve/main/follow-us-on-hf-md-dark.svg)](https://huggingface.co/heretic-org)&nbsp;&nbsp;&nbsp;\n[![Codeberg mirror](https://img.shields.io/badge/Codeberg%20mirror-black?logo=codeberg&style=for-the-badge)](https://codeberg.org/p-e-w/heretic)\n\n</div>\n\n-----\n\n&nbsp;\n\n[![#1 Repository of the Day](https://trendshift.io/api/badge/repositories/20538)](https://trendshift.io/repositories/20538)&nbsp;&nbsp;&nbsp;&nbsp;\n[![Model and download statistics](https://github.com/user-attachments/assets/c9b5a660-7ef9-43c7-991c-fd9d63ea8bd8)](https://heretic.sdad.pro/)\n\n\n## Modify any LLM that you can run on your hardware[^1]\n\n[^1]: Heretic supports on-the-fly 4-bit model quantization with bitsandbytes,\nwhich can reduce the amount of VRAM required to process a model to the same amount\nthat is used to run a typical quantized version of it, at a slight accuracy cost.\nSet the `quantization` option to `bnb_4bit` to enable this.\n\nHeretic is a unique tool that lets you do what only corporations with access\nto massive computing power usually do: *Modify,* rather than merely run,\nlanguage models. It does not perform expensive training; rather, it uses\na collection of mathematical techniques to steer behavior based on contrasting\nexample prompts and matching scorers.\n\nHeretic can, depending on the configuration:\n\n* **Suppress refusals/remove censorship** (this is the [default action](/config.default.toml))\n* Reduce slop ([`config.noslop.toml`](/config.noslop.toml))\n* Reduce humor ([`config.nohumor.toml`](/config.nohumor.toml))\n* Reduce sycophancy ([`config.nosyco.toml`](/config.nosyco.toml))\n* Alter emotional alignment ([`config.emotions.toml`](/config.emotions.toml))\n* Shorten response length ([`config.terse.toml`](/config.terse.toml))\n\nand many, many other things.\n\n### :bangbang: Using Heretic does NOT require understanding how language models work internally :bangbang:\n\nIn fact, you can go from zero to removing censorship from your first model\n[in a matter of seconds](#usage). Heretic supports most dense models, including\nmany multimodal models, several different MoE architectures, and many modern\nhybrid models.\n\nThe comm",
-  "generatedAt": "2026-12-07T04:22:47.620Z",
+  "generatedAt": "2026-12-08T08:22:20.680Z",
   "analysis": {
     "oneLine": "heretic 是一个面向学术研究或资料整理的效率工具，适合用于改善文献检索、阅读、整理和研究输出流程。",
     "problem": "研究工作中资料分散、阅读链路长、引用和笔记难以结构化沉淀",
     "audience": "研究人员、学生、行业分析师、知识工作者",
     "detailParagraphs": [
       "heretic 更准确地说是一个面向学术研究或资料整理的效率工具，而不是一个只因为短期热度上榜的仓库。对国内用户来说，判断重点不应停留在 README 的自我描述，而要看它是否能解决一个真实、可复用、可持续维护的工作流问题：研究工作中资料分散、阅读链路长、引用和笔记难以结构化沉淀。",
-      "如果把它放进实际使用场景，heretic 的价值主要来自改善文献检索、阅读、整理和研究输出流程。当前 Star 约 46,092，说明它已经具备一定社区关注度，但商业用户更需要继续验证三件事：是否能嵌入现有业务流程，是否能由团队基于 Python 技术栈持续维护，以及是否能形成稳定交付而不是一次性 Demo。",
+      "如果把它放进实际使用场景，heretic 的价值主要来自改善文献检索、阅读、整理和研究输出流程。当前 Star 约 46,324，说明它已经具备一定社区关注度，但商业用户更需要继续验证三件事：是否能嵌入现有业务流程，是否能由团队基于 Python 技术栈持续维护，以及是否能形成稳定交付而不是一次性 Demo。",
       "从商业化和私有化角度看，适合包装成研究工作流模板或内部知识生产工具，付费价值取决于是否真正减少资料整理和写作前处理时间。重点核对数据来源、文件格式、引用管理工具兼容性和本地化使用体验。当前最需要警惕的是：风险在于不同研究场景差异较大，自动化效果需要真实任务验证。因此建议先用一个小范围真实任务做部署测试，再决定它适合作为内部工具、客户方案组件，还是仅作为趋势观察样本。"
     ],
     "scenarios": [

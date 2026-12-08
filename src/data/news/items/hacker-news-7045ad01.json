@@ -1,0 +1,25 @@
+{
+  "source": "Hacker News",
+  "category": "ai-tech",
+  "originalTitle": "Ask HN: Is AI \"Skill\" Irrelevant?",
+  "summary": "318 points · 281 comments",
+  "content": "Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opinion that AI skill is irrelevant, or doesn't really even exist. I think the user's domain knowledge and the model's ability almost fully determine the quality of the work. With the caveat of it being possible to be totally incompetent with AI tools (failing to provide basic context for example). But wikis, graph dbs, project management frameworks, skills etc. don't really tip the scales in terms of final output. This is not to say workflows don't matter at all but they are kind of personal in terms of how people like to work, tasks they need to repeat a lot, etc. and they are not really able to push output quality past what you get from user domain knowledge and model ability.",
+  "url": "https://news.ycombinator.com/item?id=50796504",
+  "publishedAt": "2026-12-07T15:39:06.000Z",
+  "points": 318,
+  "id": "hacker-news-7045ad01",
+  "slug": "hacker-news-7045ad01",
+  "fetchedAt": "2026-12-08T08:22:39.869Z",
+  "score": 76,
+  "sourceWeight": 86,
+  "tags": [
+    "AI"
+  ],
+  "rank": 11,
+  "contentStatus": "source-fulltext",
+  "chineseTitle": "问 HN：AI“技能”无关紧要吗？",
+  "chineseSummary": "318 分 · 281 条评论",
+  "chineseContent": "上个月在工作中，我们举行了一些分享会，人们谈论了他们用于不同目的的人工智能工作流程。我越来越认为人工智能技能是无关紧要的，或者根本不存在。我认为用户的领域知识和模型的能力几乎完全决定了工作的质量。需要注意的是，人工智能工具可能完全不胜任（例如未能提供基本上下文）。但维基、图形数据库、项目管理框架、技能等并没有真正改变最终输出的规模。这并不是说工作流程根本不重要，但它们在人们喜欢的工作方式、需要经常重复的任务等方面是个人化的，并且它们实际上无法将输出质量推向超越从用户领域知识和模型能力中获得的水平。",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

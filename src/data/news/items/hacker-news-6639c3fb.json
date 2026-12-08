@@ -1,0 +1,25 @@
+{
+  "source": "Hacker News",
+  "category": "ai-tech",
+  "originalTitle": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+  "summary": "206 points · 100 comments",
+  "content": "a couple days after grh an anonymous-for-now colleague and i obtained the following heavily heavily using Claude. 1. abc (over number fields, uniform, optimal to first order, Szpiro, …) 2. effective Roth (subspace, …) 3. effective Mordell (Shafarevich, …) 4. Vojta (Bombieri-Lang, …) 5. effective Zi…",
+  "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+  "publishedAt": "2026-12-07T23:34:06.000Z",
+  "points": 206,
+  "id": "hacker-news-6639c3fb",
+  "slug": "hacker-news-6639c3fb",
+  "fetchedAt": "2026-12-08T08:22:39.869Z",
+  "score": 75,
+  "sourceWeight": 86,
+  "tags": [
+    "科技"
+  ],
+  "rank": 12,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "Alpöge 声称证明了 ABC、Vojta 和其他主要数论猜想",
+  "chineseSummary": "206 分 · 100 条评论",
+  "chineseContent": "几天后，我和一位现在匿名的同事大量使用克劳德获得了以下信息。 1. abc（数域、均匀、一阶最优、Szpiro，...） 2. 有效 Roth（子空间，...） 3. 有效 Mordell（Shafarevich，...） 4. Vojta（Bombieri-Lang，...） 5. 有效 Zi...",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}
