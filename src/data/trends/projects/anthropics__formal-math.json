@@ -8,12 +8,12 @@
   "language": "Lean",
   "githubUrl": "https://github.com/anthropics/formal-math",
   "docsUrl": "",
-  "stars": 2256,
-  "forks": 285,
-  "openIssues": 40,
+  "stars": 2338,
+  "forks": 291,
+  "openIssues": 41,
   "license": "Apache-2.0",
   "pushedAt": "2026-12-02T18:17:04Z",
-  "updatedAt": "2026-12-08T08:16:53Z",
+  "updatedAt": "2026-12-09T07:42:33Z",
   "createdAt": "2026-08-06T23:56:11Z",
   "archived": false,
   "trendWindows": [
@@ -25,14 +25,14 @@
   ],
   "recommendation": 2.3,
   "readmeExcerpt": "# formal-math\n\nMachine-checked Lean 4 formalizations published by Anthropic. Each subdirectory is a self-contained Lake project with its own toolchain pin, README and build instructions; build from inside the subdirectory. Projects follow the layout of the [Palomar](https://palomar-registry.org/) submission template (`Challenge.lean` / `Solution.lean` / `comparator.json` / `formalization.yaml` at the project root) and are submitted to Palomar with the subdirectory as the selected project; the licence file Palomar reads is this repository's root `LICENSE`.\n\n| Project | Statement | Lean / Mathlib |\n|---|---|---|\n| [`zeta23/`](zeta23/) | More than two thirds of the zeros of the Riemann zeta function are simple and on the critical line (Alpöge–Furman, arXiv:2608.13637) | `leanprover/lean4:v4.33.0-rc2` / Mathlib `v4.33.0-rc2` |\n| [`3sum-apsp/`](3sum-apsp/) | Programs of a word RAM solve 3SUM in O(n^1.9992) steps and the (min,+)-product and APSP in O(n^2.99942) steps, on integers of polynomial size; also bounds for Exact Triangle and Zero-Weight k-Clique, and further results of the paper, item by item (Alman–Vassilevska Williams, arXiv:2610.06783) | `leanprover/lean4:v4.33.1` / Mathlib `v4.33.1` |\n| [`eth/`](eth/) | One deterministic Turing machine counts the satisfying assignments of every k-CNF with m ≥ 2 clauses on n ≥ 4 variables, each of which occurs, in 2^O(min{k^2 n log log n/√log n, km/√log m}) steps, which refutes the Exponential Time Hypothesis (Claude, [paper](eth/paper.pdf) in the folder) | `leanprover/lean4:v4.33.1` / Mathlib `v4.33.1` |\n| [`vp-vnp/`](vp-vnp/) | For every field, circuits for the Hamiltonian cycle polynomial, and for the permanent outside characteristic 2, need more than m^(c (log m)^(1/3)) gates for all large m, also for approximating circuits; so VP ≠ VNP and VNP is not contained in the closure of VP (Claude, [paper](vp-vnp/paper.pdf) in the folder) | `leanprover/lean4:v4.33.1` / Mathlib `0df444a` |\n| [`lattices/`](lattices/) | The main theorems of four papers on lattice problems and lattice-based cryptography, among them galactic quasi-polynomial quantum algorithms for integral and module lattices, stated for programs of a quantum word RAM (Claude, [papers](lattices/papers/) in the folder) | `leanprover/lean4:v4.34.1` / Mathlib `d13f23b7` |\n| [`isp-hilbert-spaces/`](isp-hilbert-spaces/) | There is a bounded operator on ℓ² whose only closed invariant subspaces are {0} and ℓ², so the invariant subspace problem on separable complex Hilbert space has a negative answer (Claude, [paper](isp-hilbert-spaces/paper.pdf) in the folder) | `leanprover/lean4:v4.34.1` / Mathlib `v4.34.1` |\n\n`lattices/` is not submitted to Palomar for now. It has no `formalization.yaml`, and CI verifies it only in a manual run (`workflow_dispatch`, projects = `lattices`), at tool pins of its own ([`.github/pins/lattices.env`](.github/pins/lattices.env)).\n\n## CI\n\nPull requests and pushes to `main` run [`.github/workflows/lean-projects.yml`](.github/workf",
-  "generatedAt": "2026-12-08T08:22:18.117Z",
+  "generatedAt": "2026-12-09T07:46:07.271Z",
   "analysis": {
     "oneLine": "formal-math 是一个面向学术研究或资料整理的效率工具，适合用于改善文献检索、阅读、整理和研究输出流程。",
     "problem": "研究工作中资料分散、阅读链路长、引用和笔记难以结构化沉淀",
     "audience": "研究人员、学生、行业分析师、知识工作者",
     "detailParagraphs": [
       "formal-math 更准确地说是一个面向学术研究或资料整理的效率工具，而不是一个只因为短期热度上榜的仓库。对国内用户来说，判断重点不应停留在 README 的自我描述，而要看它是否能解决一个真实、可复用、可持续维护的工作流问题：研究工作中资料分散、阅读链路长、引用和笔记难以结构化沉淀。",
-      "如果把它放进实际使用场景，formal-math 的价值主要来自改善文献检索、阅读、整理和研究输出流程。当前 Star 约 2,256，说明它已经具备一定社区关注度，但商业用户更需要继续验证三件事：是否能嵌入现有业务流程，是否能由团队基于 Lean 技术栈持续维护，以及是否能形成稳定交付而不是一次性 Demo。",
+      "如果把它放进实际使用场景，formal-math 的价值主要来自改善文献检索、阅读、整理和研究输出流程。当前 Star 约 2,338，说明它已经具备一定社区关注度，但商业用户更需要继续验证三件事：是否能嵌入现有业务流程，是否能由团队基于 Lean 技术栈持续维护，以及是否能形成稳定交付而不是一次性 Demo。",
       "从商业化和私有化角度看，适合包装成研究工作流模板或内部知识生产工具，付费价值取决于是否真正减少资料整理和写作前处理时间。重点核对数据来源、文件格式、引用管理工具兼容性和本地化使用体验。当前最需要警惕的是：风险在于不同研究场景差异较大，自动化效果需要真实任务验证。因此建议先用一个小范围真实任务做部署测试，再决定它适合作为内部工具、客户方案组件，还是仅作为趋势观察样本。"
     ],
     "scenarios": [

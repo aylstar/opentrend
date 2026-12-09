@@ -1,0 +1,26 @@
+{
+  "source": "Hacker News",
+  "category": "ai-tech",
+  "originalTitle": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+  "summary": "156 points · 96 comments",
+  "content": "We have expanded our cyber safeguards and are updating our Usage Policy to address the accelerating mathematical capabilities of advanced models. Both changes focus on preventing the advancement of methods to break widely used cryptography deployed in real-world systems.\n\nStarting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on.\n\nThe expanded safeguards are live on Claude Opus 5.5, Fable 5.2, and Mythos 5.2, and are expected to affect less than 0.006% of sessions on Opus.\n\nThese new safeguards cover research aimed at finding new ways to break widely used cryptography, such as attacks on today's standard algorithms, their post-quantum replacements, or the design of secure communication protocols. User requests impacted by these safeguards will soon show under a \"cryptanalysis\" category, and the safeguards apply to all customers, including those in the Cyber Verification Program .\n\nThe changes aren't intended to restrict adding encryption to an app, developing non-cryptographic quantum algorithms, or finding bugs in cryptography code. Customers should still be able to fix flaws such as outdated cipher suites or weak random seeds, and update code to follow current best practices. The safeguards may block some non-violative work, including the design of new cryptography and math research that overlaps with it, like number theory and computational complexity theory. They may also flag permitted work by mistake, and we'll keep refining our safeguards to reduce these false positives. To report one, use /feedback in Claude Code.",
+  "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+  "publishedAt": "2026-12-08T17:19:39.000Z",
+  "points": 156,
+  "id": "hacker-news-49ae0f4e",
+  "slug": "hacker-news-49ae0f4e",
+  "fetchedAt": "2026-12-09T07:46:26.056Z",
+  "score": 82,
+  "sourceWeight": 86,
+  "tags": [
+    "全球",
+    "安全"
+  ],
+  "rank": 1,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "我们的使用政策和密码分析网络防护措施的更新",
+  "chineseSummary": "156 分 · 96 条评论",
+  "chineseContent": "我们已经扩大了网络保护措施，并正在更新我们的使用政策，以解决先进模型数学能力不断加速的问题。这两项变化的重点是防止破坏现实世界系统中广泛使用的加密技术的方法的进步。\n\n从今天开始，我们的使用政策将禁止使用克劳德开发新颖或改进的方法来破解广泛使用的密码学，或解决其安全性所依赖的数学问题。\n\n扩大的保护措施已在 Claude Opus 5.5、Fable 5.2 和 Mythos 5.2 上生效，预计影响 Opus 上不到 0.006% 的会话。\n\n这些新的保护措施涵盖旨在寻找破解广泛使用的密码学的新方法的研究，例如对当今标准算法的攻击、其后量子替代品或安全通信协议的设计。受这些保护措施影响的用户请求很快将显示在“密码分析”类别下，并且这些保护措施适用于所有客户，包括网络验证计划中的客户。\n\n这些变化并不是为了限制向应用程序添加加密、开发非加密量子算法或查找加密代码中的错误。客户仍然应该能够修复过时的密码套件或弱随机种子等缺陷，并更新代码以遵循当前的最佳实践。这些保护措施可能会阻止一些非违规工作，包括新密码学的设计和与其重叠的数学研究，例如数论和计算复杂性理论。他们还可能错误地标记允许的工作，我们将不断完善我们的保障措施以减少这些误报。要报告这一情况，请在 Claude Code 中使用 /feedback。",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

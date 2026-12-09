@@ -1,0 +1,27 @@
+{
+  "source": "The Verge",
+  "category": "ai-tech",
+  "originalTitle": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+  "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw, […]",
+  "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+  "publishedAt": "2026-12-08T19:40:46.000Z",
+  "id": "the-verge-9a1941e7",
+  "slug": "the-verge-9a1941e7",
+  "content": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia’s powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan “Wally” Liaw, accused of funneling chips to China in violation of US export laws. Federal prosecutors allege Shuwei “Sam” Shao helped Megaspeed procure servers with Nvidia GPUs while coordinating their shipments to China. Megaspeed is the Singapore-based company at the center of Nvidia CEO Jensen Huang’s recent scandal. Huang resigned as CEO last month following reports of affairs with Nvidia employees and former Megaspeed executive Alice Huang, who is suspected of being a Chinese spy. Nvidia’s board reinstated Huang after finding that his return “poses no national security risk.” Last week, Huang was hauled before Congress, where lawmakers grilled him on chip smuggling allegations and his affairs. While Huang admitted that chip smuggling to China was a possibility, he said, “It is my belief that Megaspeed had not diverted chips to China.” Today, the NYT reported that executives at Megaspeed were in contact with China’s top spy agency. The DOJ claims Shao conspired with Liaw and Super Micro employee Ruei-Tsang “Steven” Chang — who were indicted in March — to divert Nvidia’s chips to China. Ting-Wei “Willy” Sun, a contractor with ties to Super Micro, was also indicted in March and has since pleaded guilty. “As alleged in the superseding indictment, Shuwei ‘Sam’ Shao worked on behalf of Megaspeed, alongside the co-founder of a major U.S. server manufacturer and one of its sales managers, to procure and divert massive quantities of U.S. technology to China,” Jamie McDonald, the US attorney for the Southern District of New York, said in the press release, adding that the defendants diverted the chips to Megaspeed and its customers in China, including “those with ties to the Chinese military.”",
+  "fetchedAt": "2026-12-09T07:46:26.059Z",
+  "score": 82,
+  "sourceWeight": 80,
+  "tags": [
+    "AI",
+    "科技",
+    "全球",
+    "金融"
+  ],
+  "rank": 3,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "美国司法部将 Megaspeed 与涉嫌走私 Nvidia 芯片联系起来",
+  "chineseSummary": "据美联社和纽约时报早些时候报道，美国司法部声称一名中国科技高管代表 Megaspeed 将 Nvidia 强大的人工智能芯片转移到中国。今天启封的更新起诉书以针对其他个人的联邦案件为基础，其中包括超微联合创始人 Yih-Shyan“Wally”Liaw，[...]",
+  "chineseContent": "据美联社和纽约时报早些时候报道，美国司法部声称一名中国科技高管代表 Megaspeed 将 Nvidia 强大的人工智能芯片转移到中国。今天启封的最新起诉书以针对其他个人的联邦案件为基础，其中包括超微联合创始人 Yih-Shyan “Wally” Liaw，他被指控违反美国出口法向中国输送芯片。联邦检察官指控 Shuwei “Sam” Shao 帮助 Megaspeed 采购配备 Nvidia GPU 的服务器，同时协调其向中国的发货。 Megaspeed 是一家总部位于新加坡的公司，是 Nvidia 首席执行官黄仁勋最近丑闻的焦点。上个月，黄先生辞去了首席执行官一职，此前有报道称，黄先生与英伟达员工以及涉嫌中国间谍的前 Megaspeed 高管爱丽丝黄 (Alice Huang) 有染。英伟达董事会在发现黄的回归“不构成国家安全风险”后恢复了他的职位。上周，黄仁勋被带到国会，议员们就芯片走私指控及其事务对他进行了质问。虽然黄承认芯片走私到中国的可能性是存在的，但他表示，“我相信 Megaspeed 没有将芯片转移到中国。”今天，《纽约时报》报道称，Megaspeed 的高管正在与中国最高间谍机构保持联系。美国司法部声称，邵与 Liaw 和超微员工 Ruei-Tsang “Steven” Chang（三月份被起诉）合谋将 Nvidia 的芯片转移到中国。与超微有联系的承包商 Ting-Wei“Willy”Sun 也于 3 月被起诉，现已认罪。 “正如替代起诉书中所指控的那样，Shuwei ‘Sam’ Shao 代表 Megaspeed 与美国一家主要服务器制造商的联合创始人及其一名销售经理合作，采购和转移大量美国技术。",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

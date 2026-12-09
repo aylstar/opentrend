@@ -1,0 +1,25 @@
+{
+  "source": "Hacker News",
+  "category": "ai-tech",
+  "originalTitle": "Cloudflare CLI (cf) 1.0 is now generally available",
+  "summary": "159 points · 47 comments",
+  "content": "Cloudflare CLI (cf) 1.0 is now generally available\n\nCloudflare CLI ( cf ) 1.0 is now generally available. cf is the recommended default CLI for all Cloudflare projects, both new and existing.\n\nIf you already have a recent release candidate installed, you can update in place with cf self-update .\n\nThe cf CLI lets you and your agent use Cloudflare's entire platform. It provides more than 2,900 commands, each generated directly from the Cloudflare API schema , through one consistent CLI.\n\nEvery API command writes structured JSON to standard output and sends prompts, progress, and pagination metadata to standard error, so commands work the same way interactively, in shell pipelines, and with coding agents . Every API command also supports --dry-run to preview requests before sending them.\n\nNeither you nor your agent needs to memorize thousands of commands or switch to a browser to look up flags:\n\nMoving from wrangler.jsonc or wrangler.toml to cloudflare.config.ts is the biggest change in your repository — and the biggest win:\n\ncf connects project creation, local development, builds, and deploys without requiring existing projects to rewrite their build pipeline on day one:\n\nMigrating from Wrangler takes one command. Preview the changes first, then run the migration in your project directory:\n\ncf migrate converts your Wrangler configuration file into cloudflare.config.ts , keeps your Worker name, bindings, resource IDs, routes, and triggers, runs project setup when it detects a framework, and lists any remaining steps to finish by hand. For the full guide, refer to Migrate a Wrangler project .\n\nPaste this prompt to migrate a project and handle follow-up items such as package.json scripts and TODO comments:\n\nAlongside cf 1.0, Cloudflare has launched new Cloudflare API documentation . The updated API reference loads faster and documents the corresponding cf CLI command alongside every API endpoint.\n\nIf you are upgrading from 1.0.0-rc.1 or an earlier release candidate, review these breaking changes:\n\nIf you are upgrading from an earlier beta, cf 1.0 requires the latest versions of the Node.js LTS releases or the latest active release of Node.js, @cloudflare/vite-plugin 2.0 or later for Vite-based projects, and Wrangler 4.163.0 or later for projects that build with Wrangler. For the complete list of renames and changes, refer to the Cloudflare CLI release notes ↗︎ .\n\nTo install cf , sign in, and run your first command, refer to the Cloudflare CLI documentation .\n\nTo report bugs or share feedback, run cf feedback send or open an issue in the cf repository ↗︎ . For every change in each release, refer to the Cloudflare CLI release notes ↗︎ .",
+  "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+  "publishedAt": "2026-12-08T20:39:37.000Z",
+  "points": 159,
+  "id": "hacker-news-f116f70a",
+  "slug": "hacker-news-f116f70a",
+  "fetchedAt": "2026-12-09T07:46:26.056Z",
+  "score": 74,
+  "sourceWeight": 86,
+  "tags": [
+    "科技"
+  ],
+  "rank": 5,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "Cloudflare CLI (cf) 1.0 现已全面发布",
+  "chineseSummary": "159 分 · 47 条评论",
+  "chineseContent": "Cloudflare CLI (cf) 1.0 现已全面发布\n\nCloudflare CLI (cf) 1.0 现已全面发布。 cf 是所有 Cloudflare 项目（无论是新项目还是现有项目）的建议默认 CLI。\n\n如果您已经安装了最新的候选版本，则可以使用 cf self-update 进行就地更新。\n\ncf CLI 允许您和您的代理使用 Cloudflare 的整个平台。它提供了超过 2,900 个命令，每个命令都通过一个一致的 CLI 直接从 Cloudflare API 架构生成。\n\nEvery API command writes structured JSON to standard output and sends prompts, progress, and pagination metadata to standard error, so commands work the same way interactively, in shell pipelines, and with coding agents .每个 API 命令还支持 --dry-run 在发送请求之前预览请求。\n\n您和您的代理都不需要记住数千条命令或切换到浏览器来查找标志：\n\n从 wrangler.jsonc 或 wrangler.toml 迁移到 cloudflare.config.ts 是存储库中最大的变化 - 也是最大的胜利：\n\ncf 连接项目创建、本地开发、构建和部署，无需现有项目在第一天重写其构建管道：\n\n从 Wrangler 迁移只需一个命令。首先预览更改，然后在项目目录中运行迁移：\n\ncf migrate converts your Wrangler configuration file into cloudflare.config.ts , keeps your Worker name, bindings, resource IDs, routes, and triggers, runs project setup when it detects a framework, and lists any remaining steps to finish by hand.有关完整指南，请参阅迁移 Wrangler 项目。\n\n粘贴此提示以迁移项目并处理后续项目，例如 package.json 脚本和 TODO 注释：\n\n除了 cf 1.0 之外，Cloudflare 还推出了新的 Cloudflare API 文档。更新后的 API 参考加载速度更快，并记录了相应的 cf CLI 命令以及每个 API 端点。\n\n如果您要从 1.0.0-rc.1 或更早的候选版本升级，请查看这些重大更改：\n\n如果您要从早期 Beta 版升级，cf 1.0 需要最新版本的 Node.js LTS 版本或 Node.js 的最新活跃版本、@cloudflare/vite-plugin 2.0 或更高版本（对于基于 Vite 的项目）以及 Wrangler 4.163.0 或更高版本（对于使用 Wrangler 构建的项目）。有关重命名和更改的完整列表，请参阅 Cloudflare CLI 发行说明 ↗︎ 。\n\n要安装 cf 、登录并运行第一个命令，请参阅 Cloudflare CLI 文档 。\n\n要报告错误或分享反馈，请运行 cf Feedback send 或在 cf 存储库中打开问题 ↗︎ 。对于每个版本中的每项更改，请参阅 Cloudflare CLI 发行说明 ↗︎ 。",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

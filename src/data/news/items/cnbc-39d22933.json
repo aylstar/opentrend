@@ -1,0 +1,27 @@
+{
+  "source": "CNBC",
+  "category": "finance",
+  "originalTitle": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+  "summary": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
+  "url": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+  "publishedAt": "2026-12-09T06:03:11.000Z",
+  "id": "cnbc-39d22933",
+  "slug": "cnbc-39d22933",
+  "content": "JPMorgan Chase CEO Jamie Dimon and Goldman Sachs CEO David Solomon are among executives set to attend a White House roundtable on artificial intelligence and critical-infrastructure security Wednesday, according to a U.S. administration official.\n\nThe meeting is intended to deepen coordination between the government and private-sector leaders responsible for critical infrastructure, as well as to identify ways to strengthen protections for essential U.S. systems, the official said.\n\nThe meeting has been planned for weeks, said the official, who asked not to be named as the details had not yet been formally announced.\n\nThe roundtable will be convened by President Donald Trump 's Super Intelligence Task Force and co-chaired by Director of National Intelligence Jay Clayton and Office of Personnel Management Director Scott Kupor. Vice President J.D. Vance is also expected to attend.\n\nDimon and Solomon are set to join IBM CEO Arvind Krishna, FedEx CEO Raj Subramaniam, Prologis CEO Dan Letter, Southern Company CEO Chris Womack, California Water Service Group CEO Martin Kropelnicki and Eastman Chemical CEO Mark Costa.\n\nAlso expected to attend are Ben Flatgard, chairman of the Alliance for Critical Infrastructure, and Rebeca Romero Rainey, president and CEO of the Independent Community Bankers of America.\n\nThe meeting was first reported by Politico.\n\nU.S. officials have grown increasingly concerned that advances in AI could give attackers more powerful tools to target critical infrastructure, including banking, healthcare and energy systems.\n\nAnthropic said last week that unreleased versions of Claude helped identify theoretical weaknesses in some cryptographic systems, though the company and OpenAI said the findings posed no immediate threat to the public and did not affect NIST's post-quantum standards.\n\nThe National Security Agency subsequently urged operators of national-security systems to accelerate their transition to post-quantum cryptography, warning that recent advances in AI research, alongside the longer-term threat from quantum computing, could put some existing cryptographic systems at risk.\n\nSeveral major technology companies, including Amazon , Apple , Google , Microsoft , OpenAI and Anthropic, also called for organizations to accelerate adoption of post-quantum standards.\n\nReuters later reported that the NSA was considering restrictions on AI-powered cryptography research by AI companies. Meanwhile, Anthropic and OpenAI said they were speeding up the migration of their own systems to post-quantum standards.\n\nAI tools have separately been linked to a rise in hacking activity. A Reuters survey of 16 cyber incident-response, technology and insurance firms found many reported increases of 30% to 100% in breaches in October, compared with the same period a year earlier or other periods in 2026.\n\n— CNBC's Lora Kolodny and Megan Cassella contributed to this report.",
+  "fetchedAt": "2026-12-09T07:46:26.061Z",
+  "score": 90,
+  "sourceWeight": 88,
+  "tags": [
+    "AI",
+    "全球",
+    "财经",
+    "安全"
+  ],
+  "rank": 20,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "杰米·戴蒙 (Jamie Dimon) 和大卫·所罗门 (David Solomon) 将出席白宫 AI 安全会议",
+  "chineseSummary": "摩根大通、高盛和 IBM 的首席执行官将与 JD Vance 和 Jay Clayton 一起参加白宫人工智能安全圆桌会议。",
+  "chineseContent": "据美国政府官员称，摩根大通首席执行官杰米·戴蒙和高盛首席执行官大卫·所罗门等高​​管将于周三参加白宫人工智能和关键基础设施安全圆桌会议。\n\n这位官员表示，这次会议旨在深化政府和负责关键基础设施的私营部门领导人之间的协调，并确定加强对美国重要系统的保护的方法。\n\n这位官员表示，这次会议已经计划了数周。由于细节尚未正式公布，该官员要求不透露姓名。\n\n该圆桌会议将由唐纳德·特朗普总统的超级情报工作组召集，由国家情报总监杰伊·克莱顿和人事管理办公室主任斯科特·库珀共同主持。副总统 J.D. Vance 预计也将出席。\n\n戴蒙和所罗门将加入 IBM 首席执行官 Arvind Krishna、联邦快递首席执行官 Raj Subramaniam、Prologis 首席执行官 Dan Letter、南方公司首席执行官 Chris Womack、加州水务集团首席执行官 Martin Kropelnicki 和伊士曼化学首席执行官 Mark Costa 的行列。\n\n预计出席的还有关键基础设施联盟主席本·弗拉特加德 (Ben Flatgard) 和美国独立社区银行家总裁兼首席执行官丽贝卡·罗梅罗·雷尼 (Rebeca Romero Rainey)。\n\nPolitico 最先报道了这次会议。\n\n美国官员越来越担心人工智能的进步可能会给攻击者提供更强大的工具来攻击关键基础设施，包括银行、医疗保健和能源系统。\n\nAnthropic 上周表示，未发布的 Claude 版本有助于识别某些密码系统中的理论弱点，不过该公司和 OpenAI 表示，这些发现不会对公众构成直接威胁，也不会影响 NIST 的后量子标准。\n\n美国国家安全局随后敦促国家安全系统运营商加快向后量子密码学的过渡，并警告说，人工智能研究的最新进展以及量子计算的长期威胁可能会使一些现有的密码系统面临风险。\n\n包括亚马逊、苹果、谷歌、微软、OpenAI 和 Anthropic 在内的几家主要科技公司也呼吁组织加速采用后量子标准。\n\n路透社后来报道称，美国国家安全局正在考虑限制人工智能公司的人工智能密码学研究。与此同时，Anthropic 和 OpenAI 表示，他们正在加速将自己的系统迁移到后量子标准。\n\n人工智能工具分别与黑客活动的增加有关。路透社对 16 家网络事件响应、技术和保险公司进行的调查发现，与去年同期或 2026 年其他时期相比，许多公司报告 10 月份的违规行为增加了 30% 至 100%。\n\n— CNBC 的 Lora Kolodny 和 Megan Cassella 对本报告做出了贡献。",
+  "whyItMatters": "这条信息属于财经市场信号，适合用于观察利率、汇率、股债商品、金融机构和宏观政策变化。",
+  "translationStatus": "translated"
+}

@@ -1,0 +1,25 @@
+{
+  "source": "The Verge",
+  "category": "ai-tech",
+  "originalTitle": "A data center trade group set new standards for companies",
+  "summary": "The Data Center Coalition released a set of six standards it will hold members accountable to, yet another move the industry is taking in response to the fury data centers have sparked in communities across the US. The coalition includes Amazon Web Services, Google, Microsoft, Meta, Anthropic, OpenAI, CoreWeave and other companies that have now […]",
+  "url": "https://www.theverge.com/news/1052007/data-center-coalition-standards",
+  "publishedAt": "2026-12-08T18:46:52.000Z",
+  "id": "the-verge-9d3b8e95",
+  "slug": "the-verge-9d3b8e95",
+  "content": "The Data Center Coalition released a set of six standards it will hold members accountable to, yet another move the industry is taking in response to the fury data centers have sparked in communities across the US. The coalition includes Amazon Web Services, Google, Microsoft, Meta, Anthropic, OpenAI, CoreWeave and other companies that have now committed to limiting the impact their data centers have on energy and water systems, in part by being more transparent about their operations. “It’s in recognition of hearing from not just lawmakers at every level of government, but local communities as well,” Dan Diorio, the coalition’s executive vice president for state and government affairs, tells Wired Spikes in demand from new hyperscale data centers can put stress on power grids and local water systems. Electricity bills have risen as utilities try to build new infrastructure to meet that demand. The Data Center Coalition says its members will “build, bring, or buy” its own power to keep costs from shifting to other consumers. It also says the companies will pay for water infrastructure serving their facilities, on top of disclosing annual water use. They also pledged to no longer sign any non-disclosure agreements with elected officials. The companies say they’ll “minimize” noise, traffic, and bright lights that have become common complaints around data centers. And they’ve pledged to hire locally. “These aren’t just priorities. They are necessities. Trust is earned, not given.” the coalition says on its website.",
+  "fetchedAt": "2026-12-09T07:46:26.060Z",
+  "score": 72,
+  "sourceWeight": 80,
+  "tags": [
+    "AI",
+    "全球"
+  ],
+  "rank": 20,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "数据中心贸易集团为公司制定新标准",
+  "chineseSummary": "数据中心联盟发布了一套六项标准，要求成员承担责任，这是该行业为应对数据中心在美国各地社区引发的愤怒而采取的又一举措。该联盟包括 Amazon Web Services、Google、Microsoft、Meta、Anthropic、OpenAI、CoreWeave 和其他公司，这些公司现已 [...]",
+  "chineseContent": "数据中心联盟发布了一套六项标准，要求成员承担责任，这是该行业为应对数据中心在美国各地社区引发的愤怒而采取的又一举措。该联盟包括亚马逊网络服务、谷歌、微软、Meta、Anthropic、OpenAI、CoreWeave 和其他公司，这些公司现已承诺限制其数据中心对能源和水系统的影响，部分方法是提高其运营透明度。该联盟负责州和政府事务的执行副总裁丹·迪奥里奥（Dan Diorio）告诉《连线》杂志，新建超大规模数据中心的需求可能会给电网和当地供水系统带来压力，“这是对各级政府立法者和当地社区意见的认可。”随着公用事业公司试图建设新的基础设施来满足电费需求，电费上涨。数据中心联盟表示，其成员将“建造、自带或购买”自己的电力，以防止成本转移给其他消费者。它还表示，除了披露年度用水量外，这些公司还将支付为其设施提供服务的水利基础设施的费用。他们还承诺不再与民选官员签署任何保密协议。两家公司表示，他们将“最大限度地减少”噪音、交通和明亮的灯光，这些已成为数据中心周围常见的抱怨。他们还承诺在当地招聘。 “这些不仅仅是优先事项。它们是必需品。信任是赢得的，而不是给予的。”该联盟在其网站上表示。",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}
