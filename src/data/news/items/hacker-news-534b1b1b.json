@@ -1,0 +1,26 @@
+{
+  "source": "Hacker News",
+  "category": "ai-tech",
+  "originalTitle": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+  "summary": "585 points · 228 comments",
+  "content": "Maybe threats, tariffs, and capricious policies aren't great for business\n\nLibreOffice, a well-regarded FOSS productivity suite, has seen its popularity and donations surge as digital sovereignty gains momentum.\n\n\"The slow but steady growth in downloads and donations, which had been ongoing for years, experienced a surge that was in some ways unexpected, yet in others entirely consistent with the rising interest in open-source software, open standards and digital sovereignty sparked by the global geopolitical landscape,\" said Italo Vignoli, a founding member of The Document Foundation and the LibreOffice project, in a blog post .\n\n\"Forty years of mistakes – which left total control over the Western world’s digital infrastructure in the hands of a few US-based companies – have all come to light at once, leading an ever-wider audience to realize that those wrong choices could be rectified by moving in the very direction we have been consistently advocating for almost thirty years.\"\n\nVignoli said that downloads of LibreOffice, which were close to 4 million per month in July and August, reached 4.5 million in September, 5.5 million in October, and nearly 6 million in November.\n\nThat amounts to quarter-on-quarter growth of more than 45 percent if you compare the June-August quarter to September-November.\n\nShortly after Trump's second administration took over in 2025, Europeans recognized that dependence on US technology companies could pose problems. That summer, Eurocrats announced an International Digital Strategy to address data sovereignty concerns.\n\nSince then, US sabre rattling, tariff threats, political bluster, and military action have accelerated efforts by Europe and other international buyers of American technology services to look for reliable, local alternatives.\n\nIn June 2026, the European Commission adopted a Tech Sovereignty package containing specific legislative proposals to promote some measure of EU technical autonomy. And as if to highlight Europe's need to stand on its own digital platform, the US government later that month insisted on applying export controls to Anthropic's Mythos and Fable models.\n\nAgainst this backdrop, it's perhaps not surprising that demand for LibreOffice is surging. The productivity software has been adopted by the Austrian Armed Forces (ÖBH), the German state of Schleswig-Holstein, MIMO (France’s inter-ministerial working group on free software), and government agencies in Spain and Italy, among others.\n\nThe challenge for LibreOffice remains the same as it has ever been: the fractious nature of the FOSS community and its tendency to stab itself with forks . ®",
+  "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+  "publishedAt": "2026-12-09T19:55:07.000Z",
+  "points": 585,
+  "id": "hacker-news-534b1b1b",
+  "slug": "hacker-news-534b1b1b",
+  "fetchedAt": "2026-12-10T11:22:38.683Z",
+  "score": 79,
+  "sourceWeight": 86,
+  "tags": [
+    "科技",
+    "全球"
+  ],
+  "rank": 8,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "随着欧洲对美国技术越来越警惕，LibreOffice 下载量和捐赠量激增",
+  "chineseSummary": "585 分 · 228 条评论",
+  "chineseContent": "也许威胁、关税和反复无常的政策对企业不利\n\nLibreOffice 是一款备受推崇的 FOSS 生产力套件，随着数字主权的发展势头，其受欢迎程度和捐赠量激增。\n\n文件基金会和 LibreOffice 项目的创始成员伊塔洛·维尼奥利 (Italo Vignoli) 在博客文章中表示：“下载量和捐赠量持续了数年缓慢但稳定的增长，但在某些方面却出乎意料，但在另一些方面则完全符合全球地缘政治格局引发的对开源软件、开放标准和数字主权日益增长的兴趣。”\n\n“四十年来的错误——导致西方世界的数字基础设施完全控制在少数美国公司手中——一下子就曝光了，让越来越多的受众意识到，通过朝着我们近三十年来一直倡导的方向前进，可以纠正这些错误的选择。”\n\nVignoli 表示，LibreOffice 7 月和 8 月的每月下载量接近 400 万次，9 月达到 450 万次，10 月达到 550 万次，11 月接近 600 万次。\n\n如果将 6 月至 8 月季度与 9 月至 11 月进行比较，这相当于季度环比增长超过 45%。\n\n特朗普第二届政府于 2025 年上任后不久，欧洲人就认识到对美国科技公司的依赖可能会带来问题。那年夏天，欧盟官员宣布了一项国际数字战略，以解决数据主权问题。\n\n此后，美国的武力威胁、关税威胁、政治恐吓和军事行动加速了欧洲和其他美国技术服务的国际买家寻找可靠的本地替代方案的努力。\n\n2026 年 6 月，欧盟委员会通过了一项技术主权一揽子计划，其中包含具体的立法提案，以促进欧盟技术自主的某种措施。似乎是为了强调欧洲需要建立自己的数字平台，美国政府当月晚些时候坚持对 Anthropic 的神话和寓言模型实施出口管制。\n\n在此背景下，LibreOffice 的需求激增也就不足为奇了。该生产力软件已被奥地利武装部队 (ÖBH)、德国石勒苏益格-荷尔斯泰因州、MIMO（法国自由软件部际工作组）以及西班牙和意大利的政府机构等采用。\n\nLibreOffice 面临的挑战与以往一样：自由和开源软件社区的暴躁本质及其用分叉刺伤自己的倾向。 ®",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

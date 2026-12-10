@@ -1,0 +1,27 @@
+{
+  "source": "The Verge",
+  "category": "ai-tech",
+  "originalTitle": "Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs",
+  "summary": "Nvidia is finally releasing its new latency-reducing technology, Reflex 2, almost two years after first announcing it. While more than 200 games already support the original Reflex tech, which reduces latency in multiplayer and single-player games, Reflex 2 is only launching in The Finals today. Nvidia isn't saying what took so long to get Reflex […]",
+  "url": "https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals",
+  "publishedAt": "2026-12-10T10:00:00.000Z",
+  "id": "the-verge-321c9201",
+  "slug": "the-verge-321c9201",
+  "content": "Nvidia is finally releasing its new latency-reducing technology, Reflex 2, almost two years after first announcing it. While more than 200 games already support the original Reflex tech, which reduces latency in multiplayer and single-player games, Reflex 2 is only launching in The Finals today. Nvidia isn’t saying what took so long to get Reflex 2 out to the public, but the GPU maker is expanding the technology to all RTX GPUs and RTX Spark devices. Reflex 2 was originally supposed to debut exclusively on RTX 50-series GPUs before expanding to other RTX hardware. [Image: How Frame Warp works on RTX GPUs. https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/slide-3-nvidia-reflex-2-frame-warp.jpg?quality=90&strip=all] Reflex 2 expands upon Nvidia’s Reflex technology by using something called Frame Warp, a method that calculates the camera position of the next frame based on the latest mouse or controller input. “Frame Warp samples the new camera position from the CPU, and warps the frame just rendered by the GPU to this newer camera position,” explains Nvidia. “The warp is conducted as late as possible, just before the rendered frame is sent to the display, ensuring the most recent mouse input is reflected on screen.” Nvidia has created a “latency-optimized predictive rendering algorithm,” to offset against small holes that are created when there’s a change in camera position in a game scene. This algorithm “uses camera, color and depth data from prior frames to in-paint these holes accurately,” so that players see the rendered frame without any holes. The updated camera perspective reduces latency for any mouse movements or actions that move the in-game camera. “This helps players aim better, track enemies more precisely, and hit more shots,” says Nvidia. [Media: https://www.youtube.com/watch?v=zpDxo2m6Sko] Nvidia has measured the latency improvements in The Finals with an RTX 5070 and AMD’s Ryzen 7 9800X3D CPU. While there is 50ms of latency without Reflex enabled and 26ms with the original tech turned on, Reflex 2 reduces this to just 13ms. That’s an overall latency reduction of 74 percent. Nvidia says Reflex 2 can even help when a game is CPU-bound, unlike the original Reflex. While Reflex 2 is good at reducing latency when compared with DLSS, unfortunately it’s not compatible with Frame Generation. That might be something Nvidia manages to enable at a later date, and I’m hoping we’ll also see a lot more games take advantage of Reflex 2 soon. Nvidia is publicly releasing a Reflex 2 SDK, and the company had previously promised that Valorant would incorporate the technology, though there’s no word on when.",
+  "fetchedAt": "2026-12-10T11:22:38.684Z",
+  "score": 72,
+  "sourceWeight": 80,
+  "tags": [
+    "AI",
+    "科技",
+    "全球",
+    "产品"
+  ],
+  "rank": 17,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "Nvidia 最终发布了 Reflex 2，以减少所有 GeForce RTX GPU 上的延迟",
+  "chineseSummary": "距离首次发布近两年，Nvidia 终于发布了新的降低延迟技术 Reflex 2。虽然已有超过 200 款游戏支持原始 Reflex 技术，该技术可减少多人游戏和单人游戏中的延迟，但 Reflex 2 仅在今天的总决赛中推出。 Nvidia 并没有说明为什么花了这么长时间才获得 Reflex [...]",
+  "chineseContent": "距离首次发布近两年，Nvidia 终于发布了新的降低延迟技术 Reflex 2。虽然已有超过 200 款游戏支持原始 Reflex 技术，该技术可减少多人游戏和单人游戏中的延迟，但 Reflex 2 仅在今天的总决赛中推出。 Nvidia 并未透露为何花了这么长时间才将 Reflex 2 推向公众，但这家 GPU 制造商正在将该技术扩展到所有 RTX GPU 和 RTX Spark 设备。 Reflex 2 最初预计仅在 RTX 50 系列 GPU 上首次亮相，然后扩展到其他 RTX 硬件。 [图片：帧扭曲如何在 RTX GPU 上工作。 https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/slide-3-nvidia-reflex-2-frame-warp.jpg?quality=90&strip=all] Reflex 2 通过使用称为 Frame Warp 的技术扩展了 Nvidia 的 Reflex 技术，这是一种根据最新的鼠标或控制器输入计算下一帧的相机位置的方法。 “帧扭曲从 CPU 采样新的相机位置，并将 GPU 刚刚渲染的帧扭曲到这个新的相机位置，”Nvidia 解释道。 “扭曲尽可能晚地在渲染帧发送到显示器之前进行，以确保最新的鼠标输入反映在屏幕上。” Nvidia 创建了一种“延迟优化的预测渲染算法”，以抵消游戏场景中摄像机位置发生变化时产生的小孔。该算法“使用先前帧中的相机、颜色和深度数据来准确地修复这些孔”，以便玩家看到没有任何孔的渲染帧。更新的相机视角减少了任何鼠标移动或移动游戏内相机的操作的延迟。 Nvidia 表示：“这可以帮助玩家更好地瞄准、更精确地跟踪敌人并击出更多的子弹。” [米",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

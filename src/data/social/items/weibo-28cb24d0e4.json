@@ -1,0 +1,21 @@
+{
+  "id": "weibo-28cb24d0e4",
+  "slug": "weibo-小米18今日发布",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 4,
+  "title": "小米18今日发布",
+  "summary": "微博热榜第 4 位：小米18今日发布。",
+  "url": "https://s.weibo.com/weibo?q=%E5%B0%8F%E7%B1%B318%E4%BB%8A%E6%97%A5%E5%8F%91%E5%B8%83",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-10T10:56:56.330Z",
+  "fetchedAt": "2026-12-10T11:24:30.890Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

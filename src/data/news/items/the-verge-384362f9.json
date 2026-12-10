@@ -1,0 +1,25 @@
+{
+  "source": "The Verge",
+  "category": "ai-tech",
+  "originalTitle": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+  "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The […]",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+  "publishedAt": "2026-12-09T23:19:04.000Z",
+  "id": "the-verge-384362f9",
+  "slug": "the-verge-384362f9",
+  "content": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that “show persistent and concerning interest in violence,” including automated in-chat warnings, ending conversations, and pausing users’ account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as “indicating a potential risk of harm to others.” The news arrives a day after reports of updated filings in lawsuits against OpenAI concerning the Tumbler Ridge mass shooting in Canada that killed eight people and injured at least 25. Families of the victims have accused OpenAI of failing to refer the suspected shooter’s account to law enforcement in order to protect plans for its IPO. The amended complaint unsealed this week details thousands of messages between ChatGPT and the eventual suspected shooter, 18-year-old Jesse Van Rootselaar, writing out scenarios about proposed attacks. As the Wall Street Journal reports, she apparently evaded its refusals by pressing the regenerate button to run her prompts again, sometimes using a different model. Rootselaar’s account was eventually banned, and the complaint says that when she logged back in on another account, the bot provided advice on how to evade detection for violent content. OpenAI is quoted by the Associated Press as saying it “rejected her prompts more than 1,800 times and sent her 500 messages urging her to seek professional help.” Along with the AI model’s refusals and account access restrictions, if concerning requests continue over multiple conversations, they now say the new responses will help address situations “where a person appears to be fixated on violence.” > “When a conversation raises concerns about the safety of others, ChatGPT may end the exchange and display a message explaining why. The conversation is then no longer accessible to the user. The message also encourages the person to reach out to a crisis support service, a professional, or someone they trust. For teens, it will suggest reaching out to a parent, guardian, counselor, teacher, or another trusted adult.” The new in-chat interventions were developed with help from Moonshot, an organization that has worked to address online safety issues like people at risk of being recruited for terrorism. According to OpenAI, “Moonshot helped identify the right moments for early intervention and shaped the design of the notices people see when a conversation ends or an account is paused. For teens, the guidance includes encouragement to reach out to a trusted adult.”",
+  "fetchedAt": "2026-12-10T11:22:38.684Z",
+  "score": 72,
+  "sourceWeight": 80,
+  "tags": [
+    "AI",
+    "全球"
+  ],
+  "rank": 19,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "OpenAI 表示 ChatGPT 针对涉及他人“暴力风险”的对话采取了新的干预措施",
+  "chineseSummary": "OpenAI 详细介绍了 ChatGPT 中的新保障措施，以干预“表现出持续且令人担忧的暴力兴趣”的对话，包括自动聊天警告、结束对话和暂停用户帐户访问。它声称，在测试中，启用了保护功能的帐户发送的被视为“表明对他人存在潜在伤害风险”的消息减少了 43%。这 […]",
+  "chineseContent": "OpenAI 详细介绍了 ChatGPT 中的新保障措施，以干预“对暴力表现出持续和令人担忧的兴趣”的对话，包括自动聊天警告、结束对话和暂停用户的帐户访问。它声称，在测试中，启用了保护功能的帐户发送的被视为“表明对他人存在潜在伤害风险”的消息减少了 43%。这一消息发布的前一天，有报道称，针对 OpenAI 的加拿大 Tumbler Ridge 大规模枪击事件更新了诉讼文件，该枪击事件造成 8 人死亡、至少 25 人受伤。受害者家属指责 OpenAI 未能将嫌疑枪手的账户提交给执法部门，以保护其 IPO 计划。本周公布的修改后的投诉详细介绍了 ChatGPT 和最终嫌疑人、18 岁的 Jesse Van Rootselaar 之间的数千条消息，其中列出了有关拟议袭击的场景。据《华尔街日报》报道，她显然通过按下“重新生成”按钮再次运行提示来逃避拒绝，有时甚至使用不同的模型。 Rootselaar 的帐户最终被禁止，投诉称，当她重新登录另一个帐户时，该机器人提供了有关如何逃避暴力内容检测的建议。美联社援引 OpenAI 的话说，该公司“拒绝了她 1800 多次提示，并向她发送了 500 条消息，敦促她寻求专业帮助。”除了人工智能模型的拒绝和帐户访问限制之外，如果有关请求在多个对话中持续存在，他们现在表示，新的响应将有助于解决“一个人似乎专注于暴力”的情况。 >“当对话引发对其他人安全的担忧时，ChatGPT 可能会结束交流并显示一条消息",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

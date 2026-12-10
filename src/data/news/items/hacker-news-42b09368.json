@@ -1,0 +1,25 @@
+{
+  "source": "Hacker News",
+  "category": "ai-tech",
+  "originalTitle": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+  "summary": "243 points · 138 comments",
+  "content": "One foundation model for EEG, MEG, iEEG, fMRI and fNIRS\n\nOne model for every device: recordings of the human brain from EEG, MEG, iEEG, fMRI and fNIRS (pretraining hours per device) are cut into tokens that one model reads, then adapted to the 74 tasks of NeuralBench, grouped by domain. Benchmark: mean over each device's tasks of each model's score relative to the best model of the task, Universal Brain Model (black) against every other model (colour), and its rank.\n\nTutorials · Installation · Quickstart · NeuralBench · Pretraining · Citation\n\nNote: the released checkpoints (v0.1) were trained on a subset of the pretraining studies. Updated checkpoints and the large model are coming soon.\n\nNotebooks that run on a CPU in a few minutes, with Universal Brain Model Tiny:\n\nPython 3.12 or later; this installs the neuroai packages 0.5.0, and the weights download from the Hugging Face Hub on first use, with no login. To change the code: pip install -e \".[dev]\" in a clone, then pytest universal_brain .\n\ndevice is \"eeg\" , \"meg\" , \"ieeg\" , \"fnirs\" or \"fmri\" , and the model a released size, \"xtiny\" , \"tiny\" , \"small\" or \"base\" ( revision= pins a Hub revision), or the path of a local checkpoint: a downloaded release or one of your pretraining runs.\n\nx (windows, channels, samples) and, except for fMRI, channel_positions ; for iEEG and fNIRS, regions and types, where known, go in channel_regions and channel_types .\n\n--checkpoint hf://facebook/universal-brain-small selects another size.\n\nThe configs in universal_brain/configs/ list the datasets of the released checkpoints, and universal_brain/launch.py runs them on Slurm:\n\nA dataset whose study class is not installed is skipped (the public ones come with NeuralFetch ), and NeuralBench's test data are held out of pretraining.\n\nFolders and Slurm placement come from environment variables ( universal_brain/config_utils.py ):\n\nIf you use Universal Brain Model, its code or its weights, please cite:\n\nCode: MIT . Weights: CC BY-NC 4.0 (non-commercial use).",
+  "url": "https://github.com/facebookresearch/universal-brain",
+  "publishedAt": "2026-12-10T02:39:35.000Z",
+  "points": 243,
+  "id": "hacker-news-42b09368",
+  "slug": "hacker-news-42b09368",
+  "fetchedAt": "2026-12-10T11:22:38.682Z",
+  "score": 75,
+  "sourceWeight": 86,
+  "tags": [
+    "AI"
+  ],
+  "rank": 15,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "Meta 的通用大脑模型：一个编码器可用于五个大脑设备，113,000 小时",
+  "chineseSummary": "243 分 · 138 条评论",
+  "chineseContent": "EEG、MEG、iEEG、fMRI 和 fNIRS 的一种基础模型\n\n每种设备都有一个模型：来自 EEG、MEG、iEEG、fMRI 和 fNIRS（每台设备的预训练时间）的人脑记录被切割成一个模型读取的标记，然后适应 NeuralBench 的 74 项任务（按领域分组）。基准：每个设备的任务中每个模型相对于任务最佳模型的得分的平均值，通用大脑模型（黑色）相对于所有其他模型（颜色）及其排名。\n\n教程·安装·快速入门·NeuralBench·预训练·引文\n\n注意：发布的检查点（v0.1）是在预训练研究的子集上进行训练的。更新的检查点和大型模型即将推出。\n\n带有通用大脑模型 Tiny 的笔记本电脑只需几分钟即可在 CPU 上运行：\n\nPython 3.12 或更高版本；这将安装 Neuroai 软件包 0.5.0，并在首次使用时从 Hugging Face Hub 下载权重，无需登录。要更改代码： pip install -e \".[dev]\" 在克隆中，然后 pytest universal_brain 。\n\n设备是 \"eeg\" 、 \"meg\" 、 \"ieeg\" 、 \"fnirs\" 或 \"fmri\" ，模型是发布的大小、 \"xtiny\" 、 \"tiny\" 、 \"small\" 或 \"base\" （版本 = 固定集线器版本），或本地检查点的路径：下载的版本或预训练运行之一。\n\nx（窗口、通道、样本）以及（fMRI 除外）channel_positions ；对于 iEEG 和 fNIRS，区域和类型（如果已知）放入channel_regions和channel_types中。\n\n--checkpoint hf://facebook/universal-brain-small 选择另一个尺寸。\n\nuniversal_brain/configs/ 中的配置列出了已发布检查点的数据集，universal_brain/launch.py​​ 在 Slurm 上运行它们：\n\n未安装学习类的数据集将被跳过（公共数据集带有 NeuralFetch ），并且 NeuralBench 的测试数据不进行预训练。\n\n文件夹和 Slurm 放置来自环境变量 (universal_brain/config_utils.py)：\n\n如果您使用通用大脑模型，其代码或权重，请引用：\n\n代码：麻省理工学院。权重：CC BY-NC 4.0（非商业用途）。",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}
