@@ -1,0 +1,24 @@
+{
+  "source": "BBC",
+  "category": "global",
+  "originalTitle": "Researcher tells BBC why he wanted to expose security flaws in immigration systems",
+  "summary": "Cyber-security analyst Eaton Zveare spoke to the BBC's Today programme to explain what he says he uncovered.",
+  "url": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss",
+  "publishedAt": "2026-12-11T09:45:23.000Z",
+  "id": "bbc-bde12412",
+  "slug": "bbc-bde12412",
+  "content": "A US security researcher has released photos online which appear show redacted passports belonging to high-profile figures, including the Duke and Duchess of Sussex.\n\nEaton Zveare told the BBC he had exploited flaws in six countries' immigration systems to access the details of millions of people, adding these weaknesses had now been fixed.\n\nHe also said that, in some circumstances, he would have been able to approve and deny visa applications.\n\nZveare said he decided to publish the redacted information \"because it would show how the impact is not theoretical\".\n\nAsked if he received any payment, Zveare said: \"The countries never gave me any type of reward, except mostly 'thank yous'\".",
+  "fetchedAt": "2026-12-11T12:10:33.801Z",
+  "score": 77,
+  "sourceWeight": 90,
+  "tags": [
+    "安全"
+  ],
+  "rank": 15,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "研究人员告诉 BBC 为什么他想揭露移民系统的安全缺陷",
+  "chineseSummary": "网络安全分析师 Eaton Zveare 在 BBC 的 Today 节目中解释了他所说的发现。",
+  "chineseContent": "一名美国安全研究人员在网上发布了照片，这些照片似乎显示了属于苏塞克斯公爵和公爵夫人等知名人物的经过编辑的护照。\n\n伊顿·兹维尔告诉英国广播公司，他利用了六个国家移民系统的缺陷来获取数百万人的详细信息，并补充说这些缺陷现已得到修复。\n\n他还表示，在某些情况下，他能够批准和拒绝签证申请。\n\n兹维雷表示，他决定公布经过编辑的信息，“因为这将表明影响并非理论上的”。\n\n当被问及他是否收到任何付款时，兹维亚尔说：“这些国家从未给过我任何类型的奖励，除了大多数‘谢谢’”。",
+  "whyItMatters": "这条信息属于全球新闻信号，适合用于观察外部环境、政策变化、地缘风险和市场情绪。",
+  "translationStatus": "translated"
+}

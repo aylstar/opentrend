@@ -1,0 +1,21 @@
+{
+  "id": "douyin-e5c81dfa3d",
+  "slug": "douyin-ag对阵vit",
+  "platform": "douyin",
+  "platformLabel": "抖音",
+  "rank": 5,
+  "title": "AG对阵VIT",
+  "summary": "抖音热榜第 5 位：AG对阵VIT。",
+  "url": "https://www.douyin.com/search/AG%E5%AF%B9%E9%98%B5VIT?type=general",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-11T11:37:25.723Z",
+  "fetchedAt": "2026-12-11T12:12:28.988Z",
+  "tags": [
+    "抖音",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

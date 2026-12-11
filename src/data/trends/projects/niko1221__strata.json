@@ -8,12 +8,12 @@
   "language": "C++",
   "githubUrl": "https://github.com/Niko1221/Strata",
   "docsUrl": "https://github.com/Niko1221/Strata/releases/latest/download/install.sh",
-  "stars": 59386,
-  "forks": 6862,
-  "openIssues": 2226,
+  "stars": 60259,
+  "forks": 6954,
+  "openIssues": 2358,
   "license": "MIT",
   "pushedAt": "2026-12-10T04:19:13Z",
-  "updatedAt": "2026-12-10T11:21:58Z",
+  "updatedAt": "2026-12-11T12:07:44Z",
   "createdAt": "2026-09-24T16:40:20Z",
   "archived": false,
   "trendWindows": [
@@ -28,14 +28,14 @@
   ],
   "recommendation": 2.7,
   "readmeExcerpt": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"app/host/public/brand/strata-lockup-dark.svg\">\n    <img src=\"app/host/public/brand/strata-lockup-light.svg\" alt=\"Strata\" width=\"340\">\n  </picture>\n</p>\n\n<h3 align=\"center\">Run powerful AI on your own computer.</h3>\n<p align=\"center\">Chat, code and work with images, locally.</p>\n\n<p align=\"center\">\n  <a href=\"#models\">Models</a> · <a href=\"#install\"><b>Install</b></a> ·\n  <a href=\"#hardware\">Hardware</a> · <a href=\"#tools\">Tools</a> ·\n  <a href=\"#help\">Help</a> · <a href=\"#support-strata\">Support</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/Niko1221/Strata/releases/latest\"><img src=\"https://img.shields.io/github/v/release/Niko1221/Strata?label=download&color=0ab887\" alt=\"Download Strata\"></a>\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/github/license/Niko1221/Strata\" alt=\"MIT license\"></a>\n  <a href=\"https://github.com/sponsors/Niko1221\"><img src=\"https://img.shields.io/badge/Sponsor-EA4AAA?logo=githubsponsors&logoColor=fff\" alt=\"Sponsor Strata on GitHub Sponsors\"></a>\n  <a href=\"https://buymeacoffee.com/strataengine\"><img src=\"https://img.shields.io/badge/Buy_me_a_coffee-FFDD00?logo=buymeacoffee&logoColor=000\" alt=\"Support Strata on Buy Me a Coffee\"></a>\n</p>\n\n<p align=\"center\"><sub><b>English</b> · <a href=\"docs/lang/README.zh-CN.md\">简体中文</a> · <a href=\"docs/lang/README.ja.md\">日本語</a> · <a href=\"docs/lang/README.de.md\">Deutsch</a> · <a href=\"docs/lang/README.fr.md\">Français</a> · <a href=\"docs/lang/README.es.md\">Español</a> · <a href=\"docs/lang/README.pt-BR.md\">Português</a> · <a href=\"docs/lang/README.pl.md\">Polski</a></sub></p>\n\n**Free, open source, and yours to run.** Use Strata on your desktop or with your favorite coding tools. No account needed.\n\n## Models\n\nWe recommend **ISTA-DASLab first**, then **Unsloth** and other providers, where a compatible model fits.\n\n<details>\n<summary><img src=\"docs/media/models/qwen.svg\" width=\"22\" alt=\"\" align=\"middle\"> &nbsp;<b>Qwen4-35B-A3B</b></summary>\n\n| Pack | Size | Made for |\n| --- | --- | --- |\n| **Strata Compact** | 11.49 GB | 12 GiB graphics card |\n| **Strata Balanced** | 22.64 GB | 24 GiB graphics card |\n| **Strata Ultra** | 28.08 GB | 32 GiB graphics card |\n\n**Unsloth:** UD-Q4_K_XL, UD-IQ4_XS, UD-IQ3_XXS.\n\nEvery pack starts on a 6 GiB graphics card or a Mac with 16 GiB, and runs faster with more memory.\n\n[Strata packs on Hugging Face](https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata)\n\n</details>\n\n<details>\n<summary><img src=\"docs/media/models/qwen.svg\" width=\"22\" alt=\"\" align=\"middle\"> &nbsp;<b>Qwen3.8-Flash-Next</b></summary>\n\n| Provider | Choices |\n| --- | --- |\n| **ISTA-DASLab · recommended** | Q2\\_0, IQ2\\_XS, IQ3\\_XXS, IQ3\\_S. [Coder: IQ1\\_M](docs/MODELS.md#coder) for coding. |\n| **Unsloth** | UD-IQ4\\_XS, UD-Q4\\_K\\_XL, UD-Q5\\_K\\_XL, UD-Q6\\_K\\_XL, Q8\\_0 |\n| **Gyro · agentionai** | [Gyro-S, Gyro-M](https://huggingface.co/agentionai/Qwen3.8-Flash-Next-Gyro-GGUF). Lower memory u",
-  "generatedAt": "2026-12-10T11:22:18.093Z",
+  "generatedAt": "2026-12-11T12:10:14.412Z",
   "analysis": {
     "oneLine": "Strata 是一个面向 AI Agent 的记忆管理组件，适合用于为智能体应用提供上下文记忆、长期状态和可复用会话能力。",
     "problem": "多数 Agent Demo 只能完成单轮任务，缺少可控、可追踪、可迁移的长期记忆层",
     "audience": "AI 应用开发者、Agent 工作流团队、需要构建长期上下文能力的小型产品团队",
     "detailParagraphs": [
       "Strata 更准确地说是一个面向 AI Agent 的记忆管理组件，而不是一个只因为短期热度上榜的仓库。对国内用户来说，判断重点不应停留在 README 的自我描述，而要看它是否能解决一个真实、可复用、可持续维护的工作流问题：多数 Agent Demo 只能完成单轮任务，缺少可控、可追踪、可迁移的长期记忆层。",
-      "如果把它放进实际使用场景，Strata 的价值主要来自为智能体应用提供上下文记忆、长期状态和可复用会话能力。当前 Star 约 59,386，说明它已经具备一定社区关注度，但商业用户更需要继续验证三件事：是否能嵌入现有业务流程，是否能由团队基于 C++ 技术栈持续维护，以及是否能形成稳定交付而不是一次性 Demo。",
+      "如果把它放进实际使用场景，Strata 的价值主要来自为智能体应用提供上下文记忆、长期状态和可复用会话能力。当前 Star 约 60,259，说明它已经具备一定社区关注度，但商业用户更需要继续验证三件事：是否能嵌入现有业务流程，是否能由团队基于 C++ 技术栈持续维护，以及是否能形成稳定交付而不是一次性 Demo。",
       "从商业化和私有化角度看，如果接口清晰、存储可控，它可以成为 Agent 产品中的基础组件，而不是终端应用；商业复用重点在稳定性、可观测性和与现有数据系统的集成。需要核对数据库、向量存储、鉴权、清理策略和数据隔离能力，尤其要关注企业客户对隐私和审计的要求。当前最需要警惕的是：风险在于记忆质量难评估、数据越权风险高、不同模型和工作流下效果波动较大。因此建议先用一个小范围真实任务做部署测试，再决定它适合作为内部工具、客户方案组件，还是仅作为趋势观察样本。"
     ],
     "scenarios": [

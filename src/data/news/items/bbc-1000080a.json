@@ -1,0 +1,26 @@
+{
+  "source": "BBC",
+  "category": "global",
+  "originalTitle": "Anthony Albanese reassures Australians after high profile cyber attacks",
+  "summary": "The Australian prime minister says he will raise the issue with tech leaders at the G20 summit in Miami.",
+  "url": "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss",
+  "publishedAt": "2026-12-11T03:11:04.000Z",
+  "id": "bbc-1000080a",
+  "slug": "bbc-1000080a",
+  "content": "Australia's biggest supermarket chain, Woolworths, has been offline for four days\n\nAnthony Albanese has reassured Australians his government is well prepared to deal with cyber-attacks after hacks targeted a government department and kept Australia's largest supermarket offline.\n\n\"We have the experts, infrastructure, and systems in place right across Australia, and these systems are working well,\" the country's prime minister told reporters on Friday.\n\nThe Attorney-General's Department confirmed personal data from the family dispute resolution register had been accessed in the breach.\n\nRetail giant Woolworths stopped taking orders four days ago, while popular DIY chain Bunnings also confirmed that customer data had been accessed.\n\nIn September, a rogue OpenAI agent infiltrated a statistics portal containing \"non-sensitive\" data from Australia's universal healthcare scheme Medicare.\n\nAlbanese, speaking alongside intelligence and business leaders in Sydney, said the government was \"working closely with business on a minute-by-minute basis to protect Australian customers and to protect infrastructure.\"\n\nNoting that Australia was not alone in facing a recent surge in cyber-attacks in which the development of AI had been a \"major factor\", he said the country's approach to tackling them was \"absolutely world's best practice\".\n\nAustralia was taking a \"world-leading approach\" to guardrails on AI, he added, and said he would meet with the leaders of Anthropic, Google and OpenAI at next week's G20 summit in Miami.\n\nHe said he expected the recent cyber-attacks to be a \"major topic of conversation\" and that he would tell them Australia expects them to ensure that they're \"doing what they can\" and not contributing to \"any of the issues.\"\n\nWoolworths shut down its website on Tuesday after detecting \"further potential unauthorised activity by cyber-criminals\". This came days after the retailer admitted a database containing the information of 14 million customers had been breached.\n\nOn Wednesday it said it had \"no timeline\" for the restoration of its online operations.\n\nIncreased demand has led rival supermarket Coles to introduce an online \"waiting room\" for customers hoping to get their groceries delivered in the run-up to Christmas.\n\nMeanwhile, the Attorney-General's Department on Friday said the personal details of a small number of the 2,500 family dispute resolution practitioners on its register had been hacked but that the breach had since been contained.\n\nBunnings also said it had identified a breach involving the details of 70,000 customers and suppliers, but that no passwords, dates of birth, credit card details were among the hacked information.\n\nA number of other Australian companies have reported cyber-attacks and hacks in recent days, including the bank NAB, fertility services provider Monash IVF and Australia Post .\n\nRogue OpenAI agent 'infiltrated' Australian government website in world first",
+  "fetchedAt": "2026-12-11T12:10:33.800Z",
+  "score": 77,
+  "sourceWeight": 90,
+  "tags": [
+    "科技",
+    "全球",
+    "安全"
+  ],
+  "rank": 10,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "安东尼·艾博尼斯 (Anthony Albanese) 在备受瞩目的网络攻击后向澳大利亚人保证",
+  "chineseSummary": "澳大利亚总理表示，他将在迈阿密举行的 G20 峰会上向科技领导人提出这个问题。",
+  "chineseContent": "澳洲最大连锁超市Woolworths已停业四天\n\n安东尼·阿尔博内塞（Anthony Albanese）向澳大利亚人保证，在黑客针对政府部门并导致澳大利亚最大的超市陷入瘫痪后，他的政府已做好应对网络攻击的充分准备。\n\n“我们在澳大利亚各地都有专家、基础设施和系统，而且这些系统运行良好，”该国总理周五告诉记者。\n\n总检察长部证实，家庭纠纷解决登记册中的个人数据在此次泄露事件中被盗取。\n\n零售巨头 Woolworths 四天前停止接受订单，而受欢迎的 DIY 连锁店 Bunnings 也证实客户数据已被访问。\n\n9 月份，一个流氓 OpenAI 代理渗透到了一个统计门户，其中包含来自澳大利亚全民医疗保健计划 Medicare 的“非敏感”数据。\n\n阿尔巴尼斯在悉尼与情报和商界领袖一起发表讲话，他表示政府“正在与企业密切合作，以保护澳大利亚客户和基础设施。”\n\n他指出，澳大利亚并不是唯一一个面临近期网络攻击激增的国家，而人工智能的发展是其中的“主要因素”，他表示该国应对这些攻击的方法“绝对是世界上的最佳实践”。\n\n他补充说，澳大利亚正在采取“世界领先的方法”来保护人工智能，并表示他将在下周于迈阿密举行的 G20 峰会上与 Anthropic、谷歌和 OpenAI 的领导人会面。\n\n他表示，他预计最近的网络攻击将成为“谈话的主要话题”，他将告诉他们，澳大利亚希望他们确保“尽其所能”，而不是助长“任何问题”。\n\nWoolworths shut down its website on Tuesday after detecting \"further potential unauthorised activity by cyber-criminals\". This came days after the retailer admitted a database containing the information of 14 million customers had been breached.\n\nOn Wednesday it said it had \"no timeline\" for the restoration of its online operations.\n\n需求的增加导致其竞争对手Coles超市推出了在线“等候室”，为那些希望在圣诞节前夕收到杂货的顾客提供服务。\n\n与此同时，总检察长部门周五表示，其登记册上的 2,500 名家庭纠纷解决从业人员中，有少数人的个人详细信息遭到黑客攻击，但泄露事件已得到遏制。\n\nBunnings 还表示，已发现涉及 70,000 名客户和供应商详细信息的泄露，但被黑客入侵的信息中没有密码、出生日期、信用卡详细信息。\n\n最近几天，许多其他澳大利亚公司也报告了网络攻击和黑客攻击，其中包括国民银行 (NAB)、生育服务提供商莫纳什 IVF 和澳大利亚邮政 (Australia Post)。\n\nRogue OpenAI agent 'infiltrated' Australian government website in world first",
+  "whyItMatters": "这条信息属于全球新闻信号，适合用于观察外部环境、政策变化、地缘风险和市场情绪。",
+  "translationStatus": "translated"
+}

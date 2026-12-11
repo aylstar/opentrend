@@ -8,12 +8,12 @@
   "language": "Go",
   "githubUrl": "https://github.com/BaaRai/ARTEX",
   "docsUrl": "https://raw.githubusercontent.com/BaaRai/ARTEX/main/docker-compose.ghcr.yml",
-  "stars": 36032,
-  "forks": 13049,
+  "stars": 37451,
+  "forks": 13547,
   "openIssues": 211,
   "license": "AGPL-3.0",
-  "pushedAt": "2026-12-09T23:47:48Z",
-  "updatedAt": "2026-12-10T11:21:20Z",
+  "pushedAt": "2026-12-11T12:06:17Z",
+  "updatedAt": "2026-12-11T12:09:27Z",
   "createdAt": "2026-10-08T21:14:39Z",
   "archived": false,
   "trendWindows": [
@@ -32,14 +32,14 @@
   ],
   "recommendation": 3,
   "readmeExcerpt": "<div align=\"center\">\n\n<img src=\"web/public/logo.svg\" width=\"84\" alt=\"ARTEX logo\" />\n\n# ARTEX\n\n**Autonomous penetration testing that keeps its receipts.**\n\n\nSelf-hosted multi-agent offensive security. A planner explores, workers run real tools,\nand every finding stays bound to the assets and HTTP traffic that prove it.\n\n[![Release](https://badgen.net/github/release/BaaRai/ARTEX?label=release&color=6b34db)](https://github.com/BaaRai/ARTEX/releases)\n[![License](https://img.shields.io/github/license/BaaRai/ARTEX?color=6b34db)](LICENSE)\n[![X](web/public/x-badge.svg)](https://x.com/racem_m3lm)\n[![CI](https://github.com/BaaRai/ARTEX/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/BaaRai/ARTEX/actions/workflows/ci.yml)\n[![Go](https://img.shields.io/github/go-mod/go-version/BaaRai/ARTEX?color=6b34db)](go.mod)\n[![Discord](https://img.shields.io/badge/Discord-join%20the%20server-5865F2?logo=discord&logoColor=white)](https://discord.gg/VKyvMTcgXh)\n\n[Quick start](#quick-start) · [Install guide](INSTALL.md) · [Screenshots](#screenshots) · [How it works](#how-it-works) · [Installation](#installation) · [Configuration](#configuration) · [Security](SECURITY.md)\n\n[![Join us on Discord](https://img.shields.io/badge/JOIN%20US%20ON-DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/VKyvMTcgXh) [![Follow me on X](web/public/x-badge-big.svg)](https://x.com/racem_m3lm)\n\n</div>\n\n---\n\nARTEX is a self-hosted, LLM-driven penetration testing platform. It is not a chat wrapper around\na scanner: a planner splits a goal into intents, workers execute them with real tools, and the\nresults are written back into **two linked graphs**: one for what you know about the target, one\nfor how the test is progressing. Every finding can carry the captured request and response that\njustify it, and every autonomous action passes through scope rules, approval gates and budgets.\n\n- **It explores, it doesn't chat.** Goal decomposition, intent dispatch, worker execution and\n  write-back form a closed loop that keeps advancing until the goal is proven.\n- **Two graphs, one audit trail.** The shared asset graph says *what exists*; the per-task\n  exploration graph says *what was tried, what it produced, and why*. Anchors link the two.\n- **Findings with evidence.** A recording MITM proxy and a browser extension capture real traffic;\n  findings, evidence quotes and retests are tied to the exact request/response.\n- **Autonomy with brakes.** Human-in-the-loop approvals, argv-prefix rules, scope/deny gates,\n  token and turn budgets, a target noise governor, and prompt-injection framing on tool output.\n- **Self-hosted and model-agnostic.** One Go binary with the Next.js UI embedded, PostgreSQL,\n  your own Anthropic/OpenAI-compatible endpoint, or a local Ollama.\n\n---\n\n> **Installing ARTEX for the first time?** [INSTALL.md](INSTALL.md) has the three-command Docker\n> setup, the first login with the setup token, and fixes for the most common installation er",
-  "generatedAt": "2026-12-10T11:22:20.965Z",
+  "generatedAt": "2026-12-11T12:10:18.151Z",
   "analysis": {
     "oneLine": "ARTEX 是一个面向 AI Agent 的记忆管理组件，适合用于为智能体应用提供上下文记忆、长期状态和可复用会话能力。",
     "problem": "多数 Agent Demo 只能完成单轮任务，缺少可控、可追踪、可迁移的长期记忆层",
     "audience": "AI 应用开发者、Agent 工作流团队、需要构建长期上下文能力的小型产品团队",
     "detailParagraphs": [
       "ARTEX 更准确地说是一个面向 AI Agent 的记忆管理组件，而不是一个只因为短期热度上榜的仓库。对国内用户来说，判断重点不应停留在 README 的自我描述，而要看它是否能解决一个真实、可复用、可持续维护的工作流问题：多数 Agent Demo 只能完成单轮任务，缺少可控、可追踪、可迁移的长期记忆层。",
-      "如果把它放进实际使用场景，ARTEX 的价值主要来自为智能体应用提供上下文记忆、长期状态和可复用会话能力。当前 Star 约 36,032，说明它已经具备一定社区关注度，但商业用户更需要继续验证三件事：是否能嵌入现有业务流程，是否能由团队基于 Go 技术栈持续维护，以及是否能形成稳定交付而不是一次性 Demo。",
+      "如果把它放进实际使用场景，ARTEX 的价值主要来自为智能体应用提供上下文记忆、长期状态和可复用会话能力。当前 Star 约 37,451，说明它已经具备一定社区关注度，但商业用户更需要继续验证三件事：是否能嵌入现有业务流程，是否能由团队基于 Go 技术栈持续维护，以及是否能形成稳定交付而不是一次性 Demo。",
       "从商业化和私有化角度看，如果接口清晰、存储可控，它可以成为 Agent 产品中的基础组件，而不是终端应用；商业复用重点在稳定性、可观测性和与现有数据系统的集成。需要核对数据库、向量存储、鉴权、清理策略和数据隔离能力，尤其要关注企业客户对隐私和审计的要求。当前最需要警惕的是：风险在于记忆质量难评估、数据越权风险高、不同模型和工作流下效果波动较大。因此建议先用一个小范围真实任务做部署测试，再决定它适合作为内部工具、客户方案组件，还是仅作为趋势观察样本。"
     ],
     "scenarios": [

@@ -1,0 +1,26 @@
+{
+  "source": "Hacker News",
+  "category": "ai-tech",
+  "originalTitle": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+  "summary": "670 points · 342 comments",
+  "content": "Just came off a call. The situation is serious. There are rumors that right now, in exactly this moment, the government and frontier AI labs are plotting to kill off open-weight AI models. They likely do this for three main reasons: 1) More and more users are adopting powerful open-weight models…",
+  "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+  "publishedAt": "2026-12-11T02:39:54.000Z",
+  "points": 670,
+  "id": "hacker-news-ef260c72",
+  "slug": "hacker-news-ef260c72",
+  "fetchedAt": "2026-12-11T12:10:33.804Z",
+  "score": 80,
+  "sourceWeight": 86,
+  "tags": [
+    "AI",
+    "全球"
+  ],
+  "rank": 1,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "美国政府和前沿 AI 实验室密谋消灭开放权重 AI 模型？",
+  "chineseSummary": "670 分 · 342 条评论",
+  "chineseContent": "刚刚打完电话。情况很严重。有传言称，就在此时此刻，政府和前沿人工智能实验室正在密谋消灭开放权重人工智能模型。他们这样做可能出于三个主要原因：1）越来越多的用户正在采用强大的开放权重模型……",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

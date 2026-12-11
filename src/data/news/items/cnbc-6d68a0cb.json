@@ -1,0 +1,27 @@
+{
+  "source": "CNBC",
+  "category": "finance",
+  "originalTitle": "Nvidia’s China problem: A map through the indictments",
+  "summary": "It began as a question about where Nvidia's AI chips were going. The answers led to a Singapore chip buyer, a reported affair with an alleged Chinese spy and political turmoil in Washington and Beijing that sent shockwaves across markets and the tech industry.",
+  "url": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html",
+  "publishedAt": "2026-12-10T17:31:32.000Z",
+  "id": "cnbc-6d68a0cb",
+  "slug": "cnbc-6d68a0cb",
+  "content": "It began as a question about where Nvidia's AI chips were going. The answers led to a Singapore chip buyer, a reported affair with an alleged Chinese spy and political turmoil in Washington and Beijing that sent shockwaves across markets and the tech industry.",
+  "fetchedAt": "2026-12-11T12:10:33.806Z",
+  "score": 90,
+  "sourceWeight": 88,
+  "tags": [
+    "AI",
+    "科技",
+    "全球",
+    "金融"
+  ],
+  "rank": 20,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "英伟达的中国问题：起诉书中的地图",
+  "chineseSummary": "一开始是关于英伟达人工智能芯片走向何方的问题。这些答案引出了一位新加坡芯片买家、据称与一名中国间谍的风流韵事以及华盛顿和北京的政治动荡，这些都给市场和科技行业带来了冲击。",
+  "chineseContent": "一开始是关于英伟达人工智能芯片走向何方的问题。这些答案引出了一位新加坡芯片买家、据称与一名中国间谍的风流韵事以及华盛顿和北京的政治动荡，这些都给市场和科技行业带来了冲击。",
+  "whyItMatters": "这条信息属于财经市场信号，适合用于观察利率、汇率、股债商品、金融机构和宏观政策变化。",
+  "translationStatus": "translated"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "weibo-3e0b16680f",
+  "slug": "weibo-b站因电诈问题被约谈",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 2,
+  "title": "B站因电诈问题被约谈",
+  "summary": "微博热榜第 2 位：B站因电诈问题被约谈。",
+  "url": "https://s.weibo.com/weibo?q=B%E7%AB%99%E5%9B%A0%E7%94%B5%E8%AF%88%E9%97%AE%E9%A2%98%E8%A2%AB%E7%BA%A6%E8%B0%88",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-11T11:37:25.723Z",
+  "fetchedAt": "2026-12-11T12:12:28.776Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

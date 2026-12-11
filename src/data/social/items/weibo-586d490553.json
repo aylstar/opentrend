@@ -1,0 +1,21 @@
+{
+  "id": "weibo-586d490553",
+  "slug": "weibo-谷江山转发区",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 14,
+  "title": "谷江山转发区",
+  "summary": "微博热榜第 14 位：谷江山转发区。",
+  "url": "https://s.weibo.com/weibo?q=%E8%B0%B7%E6%B1%9F%E5%B1%B1%E8%BD%AC%E5%8F%91%E5%8C%BA",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-11T11:37:25.723Z",
+  "fetchedAt": "2026-12-11T12:12:28.777Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

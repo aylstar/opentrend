@@ -1,0 +1,21 @@
+{
+  "id": "weibo-1808f1d107",
+  "slug": "weibo-王晓东被双开",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 1,
+  "title": "王晓东被双开",
+  "summary": "微博热榜第 1 位：王晓东被双开。",
+  "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E6%99%93%E4%B8%9C%E8%A2%AB%E5%8F%8C%E5%BC%80",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-11T11:37:25.723Z",
+  "fetchedAt": "2026-12-11T12:12:28.776Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}
