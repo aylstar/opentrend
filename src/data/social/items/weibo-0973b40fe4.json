@@ -1,0 +1,21 @@
+{
+  "id": "weibo-0973b40fe4",
+  "slug": "weibo-现发4不收官",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 13,
+  "title": "现发4不收官",
+  "summary": "微博热榜第 13 位：现发4不收官。",
+  "url": "https://s.weibo.com/weibo?q=%E7%8E%B0%E5%8F%914%E4%B8%8D%E6%94%B6%E5%AE%98",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-12T11:57:40.140Z",
+  "fetchedAt": "2026-12-12T12:23:53.845Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

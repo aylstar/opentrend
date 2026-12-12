@@ -1,0 +1,21 @@
+{
+  "id": "weibo-3428ef7168",
+  "slug": "weibo-六级答案",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 1,
+  "title": "六级答案",
+  "summary": "微博热榜第 1 位：六级答案。",
+  "url": "https://s.weibo.com/weibo?q=%E5%85%AD%E7%BA%A7%E7%AD%94%E6%A1%88",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-12T11:57:40.140Z",
+  "fetchedAt": "2026-12-12T12:23:53.845Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

@@ -1,0 +1,25 @@
+{
+  "source": "Financial Times",
+  "category": "finance",
+  "originalTitle": "Ryanair, Jet2 and Wizz Air hit by data breaches",
+  "summary": "At least 575,000 customers affected by incidents at three European airlines",
+  "url": "https://www.ft.com/content/48ce1d2e-c967-474a-b156-be59fdbd7565?syn-25a6b1a6=1",
+  "publishedAt": "2026-12-12T00:28:21.000Z",
+  "id": "financial-times-7c015c1b",
+  "slug": "financial-times-7c015c1b",
+  "content": "At least 575,000 customers affected by incidents at three European airlines",
+  "fetchedAt": "2026-12-12T12:23:04.387Z",
+  "score": 80,
+  "sourceWeight": 93,
+  "tags": [
+    "全球",
+    "安全"
+  ],
+  "rank": 30,
+  "contentStatus": "fetch-failed",
+  "chineseTitle": "瑞安航空 (Ryanair)、Jet2 和威兹航空 (Wizz Air) 遭遇数据泄露",
+  "chineseSummary": "至少 575,000 名乘客受到三家欧洲航空公司事件的影响",
+  "chineseContent": "至少 575,000 名乘客受到三家欧洲航空公司事件的影响",
+  "whyItMatters": "这条信息属于财经市场信号，适合用于观察利率、汇率、股债商品、金融机构和宏观政策变化。",
+  "translationStatus": "translated"
+}

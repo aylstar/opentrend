@@ -8,12 +8,12 @@
   "language": "JavaScript",
   "githubUrl": "https://github.com/lemomo-ai/lemo-opuscar",
   "docsUrl": "https://lemomo-ai.github.io/lemo-opuscar/",
-  "stars": 28199,
-  "forks": 3756,
-  "openIssues": 6,
+  "stars": 28711,
+  "forks": 3815,
+  "openIssues": 23,
   "license": "NOASSERTION",
   "pushedAt": "2026-11-26T09:48:06Z",
-  "updatedAt": "2026-12-11T12:08:03Z",
+  "updatedAt": "2026-12-12T12:22:25Z",
   "createdAt": "2026-09-26T10:10:41Z",
   "archived": false,
   "trendWindows": [
@@ -28,14 +28,14 @@
   ],
   "recommendation": 2.3,
   "readmeExcerpt": "<div align=\"center\">\n\n<a href=\"https://lemomo-ai.github.io/lemo-opuscar/\"><img src=\"docs/readme/cover-en.webp\" width=\"100%\" alt=\"Lemo-Opuscar: the long workbench at night, OPUSCAR set in wood type\"></a>\n\n# Lemo-Opuscar\n\n**<!--n-->99<!--/n--> film styles for your coding agent. Pick one, bring your story, and the agent makes the film, entirely in code.**\n\n<p><!--n-->99<!--/n--> 种影片风格，每种都配一支完全用代码做出来的短片 · 🇨🇳 中文用户请看 <a href=\"README.zh-CN.md\">简体中文说明</a></p>\n\n[**▶ Open the gallery**](https://lemomo-ai.github.io/lemo-opuscar/) · [中文画廊](https://lemomo-ai.github.io/lemo-opuscar/zh/)\n\n<a href=\"https://trendshift.io/repositories/262645?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-262645\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/trendshift/repositories/262645/daily?language=JavaScript\" alt=\"lemomo-ai%2Flemo-opuscar | Trendshift\" width=\"250\" height=\"55\"/></a>\n\n<sub>Official repo: [github.com/lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) · by Lemomo ([@lemomo_ai](https://x.com/lemomo_ai))</sub>\n\n</div>\n\n> [!IMPORTANT]\n> **This release was audited and improved with Claude Fable 5.2.**\n>\n> **Built for Claude.** Claude Fable, Opus and Sonnet all work; set effort to **high** (in Claude Code, type `/effort high`). Other models may not reproduce the styles well, so use them with care.\n\n## 🆕 New\n\n- **2026-11-26** · **20,000 stars, thank you!** A new thank-you film, *Twenty Thousand Dominoes*: one domino for every star, built in Blender from Python. [Watch it ↓](#thank-you-for-every-star)\n- **2026-11-12** · **33 new styles**: <!--n-->99<!--/n--> now, in 15 categories sorted by what the picture looks like, and the gallery in [English](https://lemomo-ai.github.io/lemo-opuscar/) and [Chinese](https://lemomo-ai.github.io/lemo-opuscar/zh/), with a page for every style. Some demo films remade, bugs fixed, style prompts improved. [See the styles ↓](#the-styles)\n- **2026-10-22** · Make a style your own: change a style or start blank, and keep it. [See how ↓](#make-a-style-your-own)\n\n## How it works\n\n1. **Pick a style.** Browse the [gallery](https://lemomo-ai.github.io/lemo-opuscar/) by what the picture looks like, or search for what you are making: explainers, launches, news, music videos.\n2. **Watch its demo.** Every style has a short film made in code, and a page with stills, what it suits and the `STYLE.md` your agent follows.\n3. **Ask your agent.** [Install the skill](#install) once, then say it in one sentence:\n\n```text\nMake a film in the Neon Tubes style about the coffee farm my family runs.\n```\n\nName the style in English or Chinese, or by its folder; the [style index](styles/README.md) lists them all. Add a length, a narrator, your own photos or music if you like:\n\n> Make a 45-second film in the **watercolor** style about the coffee farm my family runs. Warm female narrator.\n\n> Make a 40-second **LiDAR Survey** film about the old quarry in the hills behind our town, ",
-  "generatedAt": "2026-12-11T12:10:21.914Z",
+  "generatedAt": "2026-12-12T12:22:53.056Z",
   "analysis": {
     "oneLine": "lemo-opuscar 是一个面向 AI 编程工作流的规则与提示词资产，适合用于提升 Claude Code 或同类编码 Agent 的执行稳定性。",
     "problem": "AI 编程工具容易在上下文、测试、回滚和任务边界上犯重复错误，需要可复用的工程约束",
     "audience": "使用 AI 编程的开发者、技术负责人、希望建立团队级 AI 编码规范的小团队",
     "detailParagraphs": [
       "lemo-opuscar 更准确地说是一个面向 AI 编程工作流的规则与提示词资产，而不是一个只因为短期热度上榜的仓库。对国内用户来说，判断重点不应停留在 README 的自我描述，而要看它是否能解决一个真实、可复用、可持续维护的工作流问题：AI 编程工具容易在上下文、测试、回滚和任务边界上犯重复错误，需要可复用的工程约束。",
-      "如果把它放进实际使用场景，lemo-opuscar 的价值主要来自提升 Claude Code 或同类编码 Agent 的执行稳定性。当前 Star 约 28,199，说明它已经具备一定社区关注度，但商业用户更需要继续验证三件事：是否能嵌入现有业务流程，是否能由团队基于 JavaScript 技术栈持续维护，以及是否能形成稳定交付而不是一次性 Demo。",
+      "如果把它放进实际使用场景，lemo-opuscar 的价值主要来自提升 Claude Code 或同类编码 Agent 的执行稳定性。当前 Star 约 28,711，说明它已经具备一定社区关注度，但商业用户更需要继续验证三件事：是否能嵌入现有业务流程，是否能由团队基于 JavaScript 技术栈持续维护，以及是否能形成稳定交付而不是一次性 Demo。",
       "从商业化和私有化角度看，它更像知识资产而非软件系统，价值在于能否转化为团队开发规范、评审清单或定制化 Agent 工作流。无需复杂部署，但需要根据团队技术栈、代码规范和安全要求改写后才能稳定使用。当前最需要警惕的是：风险在于规则泛化过度，直接复制可能不适合本地项目；需要结合真实仓库测试迭代。因此建议先用一个小范围真实任务做部署测试，再决定它适合作为内部工具、客户方案组件，还是仅作为趋势观察样本。"
     ],
     "scenarios": [

@@ -1,0 +1,21 @@
+{
+  "id": "douyin-b4736e3577",
+  "slug": "douyin-四级翻译",
+  "platform": "douyin",
+  "platformLabel": "抖音",
+  "rank": 5,
+  "title": "四级翻译",
+  "summary": "抖音热榜第 5 位：四级翻译。",
+  "url": "https://www.douyin.com/search/%E5%9B%9B%E7%BA%A7%E7%BF%BB%E8%AF%91?type=general",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-12T11:57:40.140Z",
+  "fetchedAt": "2026-12-12T12:23:53.850Z",
+  "tags": [
+    "抖音",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

@@ -1,0 +1,25 @@
+{
+  "source": "Hacker News",
+  "category": "ai-tech",
+  "originalTitle": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+  "summary": "2006 points · 969 comments",
+  "content": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856",
+  "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+  "publishedAt": "2026-12-11T12:28:05.000Z",
+  "points": 2006,
+  "id": "hacker-news-22fc6514",
+  "slug": "hacker-news-22fc6514",
+  "fetchedAt": "2026-12-12T12:23:04.378Z",
+  "score": 80,
+  "sourceWeight": 86,
+  "tags": [
+    "AI"
+  ],
+  "rank": 2,
+  "contentStatus": "fetch-failed",
+  "chineseTitle": "达里奥·阿莫迪想通过 TRACE 法案摧毁公开的法学硕士？",
+  "chineseSummary": "2006分·969条评论",
+  "chineseContent": "另请参阅：美国政府和前沿人工智能实验室密谋消灭开放权重人工智能模型？ https://news.ycombinator.com/item?id=50847856",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

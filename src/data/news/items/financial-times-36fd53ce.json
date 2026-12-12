@@ -1,0 +1,27 @@
+{
+  "source": "Financial Times",
+  "category": "finance",
+  "originalTitle": "Cyber security stocks soar as AI fears mount",
+  "summary": "Investors plough funds into sector as artificial intelligence threatens to turbocharge cyber threats",
+  "url": "https://www.ft.com/content/0a31936f-c3c5-4fac-a9b6-06970fa717f7?syn-25a6b1a6=1",
+  "publishedAt": "2026-12-11T21:00:06.000Z",
+  "id": "financial-times-36fd53ce",
+  "slug": "financial-times-36fd53ce",
+  "content": "Investors plough funds into sector as artificial intelligence threatens to turbocharge cyber threats",
+  "fetchedAt": "2026-12-12T12:23:04.387Z",
+  "score": 90,
+  "sourceWeight": 93,
+  "tags": [
+    "AI",
+    "金融",
+    "财经",
+    "安全"
+  ],
+  "rank": 13,
+  "contentStatus": "fetch-failed",
+  "chineseTitle": "随着 AI 担忧加剧，网络安全股票飙升",
+  "chineseSummary": "由于人工智能可能会加剧网络威胁，投资者将资金投入该行业",
+  "chineseContent": "由于人工智能可能会加剧网络威胁，投资者将资金投入该行业",
+  "whyItMatters": "这条信息属于财经市场信号，适合用于观察利率、汇率、股债商品、金融机构和宏观政策变化。",
+  "translationStatus": "translated"
+}

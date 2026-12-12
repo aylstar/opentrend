@@ -1,0 +1,21 @@
+{
+  "id": "weibo-88f4760e98",
+  "slug": "weibo-六级作文",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 9,
+  "title": "六级作文",
+  "summary": "微博热榜第 9 位：六级作文。",
+  "url": "https://s.weibo.com/weibo?q=%E5%85%AD%E7%BA%A7%E4%BD%9C%E6%96%87",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-12T11:57:40.140Z",
+  "fetchedAt": "2026-12-12T12:23:53.845Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

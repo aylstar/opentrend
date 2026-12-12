@@ -1,0 +1,21 @@
+{
+  "id": "weibo-19be4245fd",
+  "slug": "weibo-青知讲说人",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 3,
+  "title": "青知讲说人",
+  "summary": "微博热榜第 3 位：青知讲说人。",
+  "url": "https://s.weibo.com/weibo?q=%E9%9D%92%E7%9F%A5%E8%AE%B2%E8%AF%B4%E4%BA%BA",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-12T11:57:40.140Z",
+  "fetchedAt": "2026-12-12T12:23:53.845Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

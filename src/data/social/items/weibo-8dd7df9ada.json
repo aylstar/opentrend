@@ -1,0 +1,21 @@
+{
+  "id": "weibo-8dd7df9ada",
+  "slug": "weibo-卢小青被查",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 11,
+  "title": "卢小青被查",
+  "summary": "微博热榜第 11 位：卢小青被查。",
+  "url": "https://s.weibo.com/weibo?q=%E5%8D%A2%E5%B0%8F%E9%9D%92%E8%A2%AB%E6%9F%A5",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-12T11:57:40.140Z",
+  "fetchedAt": "2026-12-12T12:23:53.845Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

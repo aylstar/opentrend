@@ -1,0 +1,27 @@
+{
+  "source": "The Verge",
+  "category": "ai-tech",
+  "originalTitle": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+  "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major […]",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+  "publishedAt": "2026-12-11T19:00:00.000Z",
+  "id": "the-verge-7a6bdb8f",
+  "slug": "the-verge-7a6bdb8f",
+  "content": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major gains in performance for creative tasks, giving it the ability to detect changes in a speaker’s tone of voice while better understanding how sounds align with action. In a video shared by OpenAI, the company shows how GPT-6.3 Astra reconstructed a tennis rally by watching the movement of players and the ball and listening for racket hits. The model is better at creating and editing videos as well, and uses fewer tokens by processing video frames together rather than individually. “That makes video faster and less expensive to analyze,” Mia Glaese, OpenAI’s vice president of research, said during a press briefing. The model’s improvements in performance and efficiency extend across coding, 3D modeling, and engineering, as well, with OpenAI saying GPT-6.3 Astra outperforms Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1, a benchmark that measures agentic performance across multi-step tasks. It’s also better at communicating more clearly and “better gets what you mean,” according to OpenAI. [Video: GPT-6.3 Astra Intro] There’s a new “persistent” mode in the AI coding app Codex and the Responses API as well, which enables GPT-6.3 Astra to work on a specific task for longer. “It lets the model work independently on complex tasks for extended periods of time, often over 24 hours when needed,” OpenAI technical staff member Thibault Sottiaux said. “It challenges its assumptions more, and it proves on its initial results by doing a lot of experimentation itself.” The launch of GPT-6.3 Astra comes as concerns grow about AI’s impact on cryptography — the backbone of internet security. OpenAI and Anthropic said their unreleased models found weaknesses in cryptography, and are backing a push to post-quantum standards. Similar to GPT-6.2 Astra, OpenAI says the new model meets the “critical” threshold in cybersecurity within its preparedness framework, and remains “high” risk for biological and chemical capabilities. Meanwhile, its alignment performance is “comparable” to GPT-6.2 Astra, according to OpenAI technical staff member Thibault Sottiaux. In its press release, OpenAI says the new model was “more likely to continue past warnings or take actions beyond what the user had asked it to do” in some evaluations. GPT-6.3 Astra is rolling out now in ChatGPT and Codex for all Plus, Pro, Business, Edu, and Enterprise users. OpenAI is also increasing GPT-6.3 usage by three times compared to GPT-6.2 Astra.",
+  "fetchedAt": "2026-12-12T12:23:04.380Z",
+  "score": 72,
+  "sourceWeight": 80,
+  "tags": [
+    "AI",
+    "全球",
+    "产品",
+    "视频"
+  ],
+  "rank": 19,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "OpenAI 表示 GPT-6.3 Astra 现在可以原生理解视频和音频",
+  "chineseSummary": "OpenAI 正在推出 GPT-6.3 Astra，这是其新的、更高效的旗舰 AI 模型，该公司表示该模型首次可以本地感知音频和视频。现在，GPT-6.3 Astra 可以直接处理这些信息，而不是首先使用将运动和声音分解为静态图像和文本记录的工具。结果是重大的[…]",
+  "chineseContent": "OpenAI 正在推出 GPT-6.3 Astra，这是其新的、更高效的旗舰 AI 模型，该公司表示该模型首次可以本地感知音频和视频。现在，GPT-6.3 Astra 可以直接处理这些信息，而不是首先使用将运动和声音分解为静态图像和文本记录的工具。其结果是创造性任务的性能显着提高，使其能够检测说话者语气的变化，同时更好地理解声音如何与动作保持一致。在 OpenAI 分享的视频中，该公司展示了 GPT-6.3 Astra 如何通过观察球员和球的运动以及聆听球拍击打来重建网球比赛。该模型也更擅长创建和编辑视频，并且通过一起处理视频帧而不是单独处理视频帧来使用更少的标记。 OpenAI 研究副总裁 Mia Glaese 在新闻发布会上表示：“这使得视频分析速度更快、成本更低。”该模型在性能和效率方面的改进也涵盖了编码、3D 建模和工程，OpenAI 表示 GPT-6.3 Astra 在 Terminal-Bench 4.1 上的表现优于 Gemini 4 Neon 和 Claude Fable 5.2，Terminal-Bench 4.1 是衡量多步骤任务代理性能的基准。根据 OpenAI 的说法，它也更擅长更清晰地沟通，并且“更好地理解你的意思”。 [视频：GPT-6.3 Astra 简介] AI 编码应用程序 Codex 和 Responses API 中还有一个新的“持久”模式，这使得 GPT-6.3 Astra 能够更长时间地处理特定任务。 OpenAI 技术人员 Thibault Sottiaux 表示：“它让模型可以长时间独立地处理复杂的任务，通常在需要时可以超过 24 小时。” “它更多地挑战了它的假设，并且通过大量的实验证明了它的初步结果",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}
