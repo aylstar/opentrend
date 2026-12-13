@@ -1,0 +1,25 @@
+{
+  "source": "The Verge",
+  "category": "ai-tech",
+  "originalTitle": "Ledger tells Taproot users to move funds",
+  "summary": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said: If you use Bitcoin Taproot (bc1p) and have sent bitcoin from an address using a Ledger Bitcoin app older than 2.6.0, treat the whole account […]",
+  "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+  "publishedAt": "2026-12-12T17:20:14.000Z",
+  "id": "the-verge-8a4b8cec",
+  "slug": "the-verge-8a4b8cec",
+  "content": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said: > If you use Bitcoin Taproot (bc1p) and have sent bitcoin from an address using a Ledger Bitcoin app older than 2.6.0, treat the whole account as potentially at risk and move your funds today. > Your secret recovery phrase is not affected. Galaxy Research identified the flaw and estimated that around 1,200 BTC was potentially left vulnerable. This followed users reporting online that their accounts had been drained. Galaxy said that it had identified 22 Taproot addresses that had been emptied in early December that fit the profile of the flaw. [Media: https://twitter.com/Ledger/status/2131323321278943706] This is just the latest security issue for Ledger, which saw about $86 million stolen from customers in a supply chain attack in October. In that incident, hardware wallets sold by a third-party were found to have been tampered with.",
+  "fetchedAt": "2026-12-13T10:06:42.565Z",
+  "score": 72,
+  "sourceWeight": 80,
+  "tags": [
+    "科技",
+    "全球"
+  ],
+  "rank": 15,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "Ledger 告诉 Taproot 用户转移资金",
+  "chineseSummary": "加密钱包制造商 Ledger 已确认其旧版本的比特币应用程序存在缺陷，该缺陷使用户的 Taproot 地址容易受到攻击。在 X 上的一篇帖子中，该公司表示：如果您使用比特币 Taproot (bc1p) 并使用 2.6.0 之前版本的 Ledger 比特币应用程序从某个地址发送比特币，请对待整个帐户 [...]",
+  "chineseContent": "加密钱包制造商 Ledger 已确认其旧版本的比特币应用程序存在缺陷，该缺陷使用户的 Taproot 地址容易受到攻击。该公司在 X 上的一篇帖子中表示：> 如果您使用 Bitcoin Taproot (bc1p)，并且使用 2.6.0 之前版本的 Ledger Bitcoin 应用程序从某个地址发送了比特币，请将整个账户视为潜在风险，并立即转移您的资金。 > 您的秘密恢复短语不受影响。 Galaxy Research 发现了该漏洞，并估计大约 1,200 个 BTC 可能容易受到攻击。此前，有用户在网上报告称，他们的账户已被耗尽。 Galaxy 表示，它已识别出 22 个 Taproot 地址，这些地址已于 12 月初被清空，符合该漏洞的特征。 [媒体：https://twitter.com/Ledger/status/2131323321278943706] 这只是 Ledger 的最新安全问题，10 月份的一次供应链攻击中，客户被盗了约 8600 万美元。在那次事件中，第三方销售的硬件钱包被发现被篡改。",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "weibo-2eba4948b4",
+  "slug": "weibo-友且仅友",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 6,
+  "title": "友且仅友",
+  "summary": "微博热榜第 6 位：友且仅友。",
+  "url": "https://s.weibo.com/weibo?q=%E5%8F%8B%E4%B8%94%E4%BB%85%E5%8F%8B",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-13T09:56:44.873Z",
+  "fetchedAt": "2026-12-13T10:08:33.401Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

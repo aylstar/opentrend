@@ -1,0 +1,21 @@
+{
+  "id": "weibo-1d1162debc",
+  "slug": "weibo-雪邦12小时耐力赛",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 19,
+  "title": "雪邦12小时耐力赛",
+  "summary": "微博热榜第 19 位：雪邦12小时耐力赛。",
+  "url": "https://s.weibo.com/weibo?q=%E9%9B%AA%E9%82%A612%E5%B0%8F%E6%97%B6%E8%80%90%E5%8A%9B%E8%B5%9B",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-13T09:56:44.873Z",
+  "fetchedAt": "2026-12-13T10:08:33.401Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

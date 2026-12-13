@@ -1,0 +1,25 @@
+{
+  "source": "Hacker News",
+  "category": "ai-tech",
+  "originalTitle": "Critical security update in Home Assistant 2026.12.2",
+  "summary": "231 points · 157 comments",
+  "content": "Please update your Home Assistant to 2026.12.2 now to fix critical security vulnerabilities.\n\nThere is no evidence the vulnerabilities were exploited in any Home Assistant instance. As with all threats of this severity, we took action immediately, and will continuously monitor and analyze the situation as it moves forward.\n\nOn December 10, 2026, security researchers Trail of Bits publicly disclosed critical vulnerabilities in orjson, a Python library Home Assistant uses to handle JSON. We have immediately released version 2026.12.2 to address this.\n\nHome Assistant OS: If you don’t see the update yet, go to Settings > ⋮ (top right) > Check for updates . Home Assistant Core 2026.12.2 will then become available to install. This check also automatically installs Supervisor 2026.12.2.\n\nHome Assistant Container: Update your container to version 2026.12.2.\n\nAs a precaution, Nabu Casa has disabled remote access through Home Assistant Link (formerly Home Assistant Cloud) for Home Assistant 2026.12.1 and older, and began notifying all Link users by email. Once you are on 2026.12.2, Link works as normal again. We know this is disruptive, especially if you are away from home.\n\nIf you are not near your Home Assistant and your remote access is disabled, you can temporarily re-enable it from the Nabu Casa Account page . If you do, please start the update right away. For full instructions, see Nabu Casa’s support documentation .\n\nFor more details, you can read Trail of Bits’ security advisory “Unpatched critical vulnerabilities in orjson,” which explains they found vulnerabilities that “… can allow arbitrary code execution when serializing untrusted data and allow attackers to alter what an application reads when parsing untrusted JSON.”\n\nOnce we became aware of these vulnerabilities, developers at the Open Home Foundation immediately started working on updates for all affected projects, including Home Assistant and its Supervisor, as well as Music Assistant and ESPHome. All projects have updates available now that replace orjson with meteorjson, a fork by Trail of Bits that contains the fixes. We want to thank Trail of Bits for their research and for making these fixes available.\n\nIf you are also a user of Music Assistant or ESPHome , please update those projects as well.",
+  "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+  "publishedAt": "2026-12-12T17:04:55.000Z",
+  "points": 231,
+  "id": "hacker-news-c68692be",
+  "slug": "hacker-news-c68692be",
+  "fetchedAt": "2026-12-13T10:06:42.564Z",
+  "score": 75,
+  "sourceWeight": 86,
+  "tags": [
+    "安全"
+  ],
+  "rank": 2,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "Home Assistant 2026.12.2 中的重要安全更新",
+  "chineseSummary": "231 分 · 157 条评论",
+  "chineseContent": "请立即将您的 Home Assistant 更新至 2026.12.2 以修复严重的安全漏洞。\n\n没有证据表明这些漏洞在任何 Home Assistant 实例中被利用。与所有此类严重威胁一样，我们立即采取了行动，并将持续监控和分析事态的发展。\n\n2026 年 12 月 10 日，安全研究人员 Trail of Bits 公开披露了 orjson 中的严重漏洞，orjson 是 Home Assistant 用于处理 JSON 的 Python 库。我们立即发布了 2026.12.2 版本来解决这个问题。\n\nHome Assistant OS：如果您尚未看到更新，请转到“设置”> ⋮（右上角）> 检查更新。然后，Home Assistant Core 2026.12.2 将可供安装。此检查还会自动安装 Supervisor 2026.12.2。\n\nHome Assistant 容器：将容器更新到版本 2026.12.2。\n\n作为预防措施，Nabu Casa 已禁用 Home Assistant 2026.12.1 及更早版本通过 Home Assistant Link（以前称为 Home Assistant Cloud）进行远程访问，并开始通过电子邮件通知所有 Link 用户。一旦您进入 2026.12.2，Link 就会再次正常工作。我们知道这会造成干扰，尤其是当您不在家时。\n\n如果您不在 Home Assistant 附近并且您的远程访问被禁用，您可以从 Nabu Casa 帐户页面暂时重新启用它。如果这样做，请立即开始更新。有关完整说明，请参阅 Nabu Casa 的支持文档。\n\n有关更多详细信息，您可以阅读 Trail of Bits 的安全公告“orjson 中未修补的关键漏洞”，其中解释了他们发现的漏洞“……在序列化不受信任的数据时允许任意代码执行，并允许攻击者在解析不受信任的 JSON 时更改应用程序读取的内容。”\n\n一旦我们意识到这些漏洞，Open Home Foundation 的开发人员立即开始为所有受影响的项目进行更新，包括 Home Assistant 及其 Supervisor，以及 Music Assistant 和 ESPHome。所有项目现在都有可用的更新，将 orjson 替换为meteorjson，这是 Trail of Bits 的一个分支，包含修复程序。我们要感谢 Trail of Bits 的研究并提供这些修复。\n\n如果您也是 Music Assistant 或 ESPHome 的用户，请也更新这些项目。",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

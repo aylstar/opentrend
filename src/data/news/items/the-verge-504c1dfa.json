@@ -8,14 +8,14 @@
   "id": "the-verge-504c1dfa",
   "slug": "the-verge-504c1dfa",
   "content": "Now Google’s SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it’s only supported by a few companies currently, including OpenAI, Nvidia, Kakao, and Apple. C2PA content credentials have support from a wider list of tools, including Adobe Photoshop and cameras from companies like Canon, Nikon, and Sony. They can provide details like who produced the file, the specific apps or tools they used to create and edit it, assets used in the image, and a timeline of changes to the file. Google also said in the blog post that AI video and avatar platform HeyGen will begin using SynthID. Additionally, Google Cloud is making its Verify AI API generally available for images starting on Thursday. Verify AI checks image pixels for generative AI characteristics and checks for C2PA metadata, including “cryptographic digital signatures, certified signing entity, model name, and recorded edit history.”",
-  "fetchedAt": "2026-12-12T12:23:04.380Z",
-  "score": 72,
+  "fetchedAt": "2026-12-13T10:06:42.565Z",
+  "score": 66,
   "sourceWeight": 80,
   "tags": [
     "科技",
     "金融"
   ],
-  "rank": 17,
+  "rank": 20,
   "contentStatus": "article-extracted",
   "chineseTitle": "Google 的 SynthID 检测器现在正在检查 C2PA 元数据",
   "chineseSummary": "现在，Google 的 SynthID 检测器还可以发现 C2PA 内容凭据，以标记更多 AI 生成或 AI 编辑的媒体实例，并提供其制作方式的背景。 SynthID 是 Google 开发的一种水印方法，可以指示上传内容是否是通过 AI 制作或编辑的，但目前只有少数公司支持，包括 [...]",
