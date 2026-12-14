@@ -1,0 +1,24 @@
+{
+  "source": "The Verge",
+  "category": "ai-tech",
+  "originalTitle": "Xbox walks back profanity suspensions over GTA 6 achievement",
+  "summary": "Microsoft is retracting suspensions issued to Xbox users who had their accounts reported for profanity after unlocking a cheekily-titled achievement in Grand Theft Auto VI. The \"Tits Ass Drug Money\" award for completing the main missions in Chapter 2 of Rockstar's latest game was being automatically shared to the online Activity Feed on Xbox profiles. […]",
+  "url": "https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban",
+  "publishedAt": "2026-12-14T10:36:50.000Z",
+  "id": "the-verge-e6addff8",
+  "slug": "the-verge-e6addff8",
+  "content": "Microsoft is retracting suspensions issued to Xbox users who had their accounts reported for profanity after unlocking a cheekily-titled achievement in Grand Theft Auto VI. The “Tits Ass Drug Money” award for completing the main missions in Chapter 2 of Rockstar’s latest game was being automatically shared to the online Activity Feed on Xbox profiles. Some players who received the achievement — including The Verge’s own Tom Warren — found their accounts were being reported by other users, with Microsoft’s automated moderation systems then indiscriminately suspending accounts after failing to identify that award notifications were being reported instead of user-instigated behaviour. Xbox users on Reddit noted that affected accounts were suspended for two days, with no ability to appeal, and that it counts as a strike towards a potential permanent ban for accounts that are repeatedly suspended. [Media: https://twitter.com/tomwarren/status/2132300171203715375] It’s hardly fair to suspend GTA VI players for completing missions in the game, and thankfully, Microsoft agrees. The Xbox Support account on X has acknowledged the situation, and says it’s undoing any temporary bans that were handed out over the Tits Ass Drug Money achievement: > “Some XBOX accounts were incorrectly suspended by our systems after achievements containing profanity were automatically shared online and reported by other players. We’ve since issued a fix and began removing any suspensions that were given for this reason.”",
+  "fetchedAt": "2026-12-14T10:53:47.486Z",
+  "score": 72,
+  "sourceWeight": 80,
+  "tags": [
+    "全球"
+  ],
+  "rank": 14,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "Xbox 撤销因 GTA 6 成就而被暂停的脏话",
+  "chineseSummary": "微软正在撤销对 Xbox 用户的暂停，这些用户在解锁《侠盗猎车手 VI》中的一个厚颜无耻的标题成就后，被举报其帐户存在亵渎行为。完成 Rockstar 最新游戏第二章中的主要任务而获得的“Tits Ass Drug Money”奖励将自动共享到 Xbox 个人资料上的在线活动源中。 […]",
+  "chineseContent": "微软正在撤销对 Xbox 用户的暂停，这些用户在解锁《侠盗猎车手 VI》中的一个厚颜无耻的标题成就后，被举报其帐户存在亵渎行为。完成 Rockstar 最新游戏第二章中的主要任务而获得的“Tits Ass Drug Money”奖励将自动分享到 Xbox 个人资料上的在线活动源中。一些获得该成就的玩家（包括 The Verge 的 Tom Warren）发现他们的帐户被其他用户举报，微软的自动审核系统在未能识别出所报告的是奖励通知而不是用户煽动的行为后，会不加区别地暂停帐户。 Reddit 上的 Xbox 用户指出，受影响的帐户被暂停两天，且无法上诉，这被视为对反复暂停的帐户可能被永久封禁的一次打击。 [媒体：https://twitter.com/tomwarren/status/2132300171203715375] 暂停 GTA VI 玩家完成游戏中的任务是不公平的，值得庆幸的是，微软同意了。 X 上的 Xbox 支持帐户已经承认了这一情况，并表示正在取消因 Tits Ass Drug Money 成就而发出的任何临时禁令：>“在包含脏话的成就自动在线共享并被其他玩家举报后，我们的系统错误地暂停了一些 XBOX 帐户。此后我们发布了修复程序，并开始取消因此原因而给予的任何暂停。”",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

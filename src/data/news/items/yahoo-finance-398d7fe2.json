@@ -1,0 +1,27 @@
+{
+  "source": "Yahoo Finance",
+  "category": "finance",
+  "originalTitle": "Stock market today: Dow, S&P 500, Nasdaq futures waver with AI trade in focus",
+  "summary": "Stocks enter the last full week of trading before the Christmas holiday season with the AI trade in focus.",
+  "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-waver-as-ai-trade-jitters-linger-090000368.html?.tsrc=rss",
+  "publishedAt": "2026-12-14T09:00:00.000Z",
+  "id": "yahoo-finance-398d7fe2",
+  "slug": "yahoo-finance-398d7fe2",
+  "content": "US stocks were set to enter their last full week of trading before Christmas on Monday, as recent volatility has rattled the AI trade amid concerns over rising borrowing costs and potential cracks in the AI data center boom.Futures for the Dow Jones Industrial Average (^YM=F) were little changed, while the S&P 500 (^ES=F) also moved slightly. Contracts for the Nasdaq 100 (^NQ=F) edged slightly higher after all three major averages closed with weekly losses on Friday. Oil prices tumbled last week, with Brent futures (BZ=F) dropping to around $83 per barrel. West Texas Intermediate futures (CL=F) also dropped to around $77, easing worries about persistent inflation heading into 2027. Markets will get another litmus test of the AI trade as Oracle (ORCL) reports earnings Monday after the close. Investors will be looking for updates on demand for its cloud business and the pace of its data center expansion. Memory chipmaker Micron (MU), which reports Thursday, offers another important read on demand for AI infrastructure.Nvidia (NVDA), meanwhile, faces mounting scrutiny over CEO Jensen Huang and the diversion of its chips to China. Commerce Secretary Howard Lutnick is scheduled to face lawmakers Thursday over the administration's handling of chip export controls.On the economic front, investors will be watching fresh US wholesale inflation data and November retail sales this week for clues about the health of the economy. Friday's quarterly \"Triple Witching\" options expiration could also inject another dose of volatility into markets.Oil prices also remain in focus after tumbling last week. Brent crude futures (BZ=F) fell to around $83 per barrel, while West Texas Intermediate (CL=F) dropped to around $77 per barrel. Oil's decline follows last week's Fed rate hike and signals that policymakers expect at least two more increases next year, as they continue to battle inflation.\"",
+  "fetchedAt": "2026-12-14T10:53:47.487Z",
+  "score": 90,
+  "sourceWeight": 82,
+  "tags": [
+    "AI",
+    "全球",
+    "金融",
+    "财经"
+  ],
+  "rank": 22,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "今日股市：道琼斯指数、标准普尔 500 指数、纳斯达克期货波动，AI 交易成为焦点",
+  "chineseSummary": "股票进入圣诞假期前的最后一个整周交易，人工智能交易成为焦点。",
+  "chineseContent": "美国股市将于周一进入圣诞节前的最后一周交易，由于对借贷成本上升和人工智能数据中心繁荣可能出现裂痕的担忧，最近的波动扰乱了人工智能交易。道琼斯工业平均指数 (^YM=F) 期货几乎没有变化，而标准普尔 500 指数 (^ES=F) 也略有波动。纳斯达克 100 指数 (^NQ=F) 合约小幅走高，此前三大主要平均指数周五均以周跌幅收盘。上周油价暴跌，布伦特原油期货 (BZ=F) 跌至每桶 83 美元左右。西德克萨斯中质原油期货 (CL=F) 也跌至 77 美元左右，缓解了人们对 2027 年持续通胀的担忧。随着甲骨文 (ORCL) 周一收盘后公布财报，市场将再次接受人工智能交易的试金石。投资者将关注其云业务需求和数据中心扩张步伐的最新情况。内存芯片制造商美光科技 (MU) 周四发布报告，提供了有关人工智能基础设施需求的另一份重要解读。与此同时，英伟达 (Nvidia) (NVDA) 面临着对首席执行官黄仁勋及其芯片转移到中国的严格审查。商务部长霍华德·卢特尼克定于周四就政府处理芯片出口管制的问题与立法者会面。在经济方面，投资者本周将关注最新的美国批发通胀数据和 11 月零售销售数据，以寻找有关经济健康状况的线索。周五的季度“三重巫术”期权到期也可能给市场带来另一波波动。继上周暴跌后，油价也仍然是焦点。布伦特原油期货 (BZ=F) 跌至每桶 83 美元左右，而西德克萨斯中质原油 (CL=F) 跌至每桶 77 美元左右。上周美联储加息和发出信号后油价下跌",
+  "whyItMatters": "这条信息属于财经市场信号，适合用于观察利率、汇率、股债商品、金融机构和宏观政策变化。",
+  "translationStatus": "translated"
+}

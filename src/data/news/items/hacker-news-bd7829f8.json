@@ -1,0 +1,25 @@
+{
+  "source": "Hacker News",
+  "category": "ai-tech",
+  "originalTitle": "Opus and Sonnet keep breaking written rules in skills",
+  "summary": "216 points · 163 comments",
+  "content": "If your coding agent runs a frontier model, uninstall Superpowers or other skills and keep only the checks that test the result.\n\nRandal Olson ran 42 real issues through Codex with three models, each with and without the plugin . Thirty came from the hard split of Longtail-SWE and twelve from SWE-bench-Live. With Superpowers, Sol solved 54.8% of them instead of 65.5%, and its median cost per issue rose from $0.75 to $2.19. Terra slipped from 56.0% to 53.6%. Only Luna, the weakest of the three, did better, going from 27.4% to 34.5%. Median runtime and cost rose for all three models.\n\nOlson suspects the plugin spends effort telling a strong model \"how to do something\" it can already work out.\n\nI build Hatamoto with /pipeline, a set of agent skills much like Superpowers, plus shell scripts. Since 26 October a small extension has logged every tool call it blocked, and the count reached 3,787 by 13 December.\n\nEach block was a model breaking a rule already written in the skill text, for example a reviewer trying to edit code when reviewers are read-only, or the orchestrator pushing a branch it was told to hand to a gate runner. Opus and Sonnet broke our written process rules thousands of times in seven weeks.\n\nThe scripts is much better. The ship gate decides by exit code: tests green, a review file present, zero open P0 or P1 findings, screenshots that match the agreed mockup. It approved 869 runs for shipping with no person signing off.\n\nOn a smaller model like Luna, Olson's numbers favour keeping Superpowers installed.\n\nI have not run his benchmark against /pipeline yet, and his test covers fixing one issue at a time, which is narrower than shipping a feature to production. His benchmark repository includes the scripts to rerun the comparison with your own skills.",
+  "url": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models",
+  "publishedAt": "2026-12-13T03:53:26.000Z",
+  "points": 216,
+  "id": "hacker-news-bd7829f8",
+  "slug": "hacker-news-bd7829f8",
+  "fetchedAt": "2026-12-14T10:53:47.484Z",
+  "score": 69,
+  "sourceWeight": 86,
+  "tags": [
+    "全球"
+  ],
+  "rank": 19,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "Opus 和 Sonnet 不断打破技能上的成文规则",
+  "chineseSummary": "216 分 · 163 条评论",
+  "chineseContent": "如果您的编码代理运行前沿模型，请卸载 Superpowers 或其他技能，并仅保留测试结果的检查。\n\nRandal Olson 通过 Codex 使用三个模型运行了 42 个真实问题，每个模型都有或没有插件。三十人来自 Longtail-SWE 的硬分叉，十二人来自 SWE-bench-Live。通过 Superpowers，Sol 解决了 54.8% 的问题，而不是 65.5%，并且每个问题的中位成本从 0.75 美元上升到 2.19 美元。 Terra 从 56.0% 下滑至 53.6%。只有三人中最弱的卢娜表现更好，从 27.4% 上升到 34.5%。所有三种型号的中位运行时间和成本均有所上升。\n\n奥尔森怀疑该插件花费了精力告诉一个强大的模型“如何做某事”，它已经可以解决了。\n\n我使用 /pipeline 构建 Hatamoto，这是一组类似于 Superpowers 的代理技能，再加上 shell 脚本。自 10 月 26 日以来，一个小型扩展程序记录了所有被其拦截的工具，截至 12 月 13 日，该数量已达到 3,787 个。\n\n每个块都是一个模型，打破了技能文本中已经写入的规则，例如，当审阅者是只读的时，审阅者试图编辑代码，或者编排器推送一个被告知要交给守门员的分支。 Opus 和 Sonnet 在七周内数千次违反了我们的书面流程规则。\n\n脚本要好得多。船门由退出代码决定：测试绿色、存在审查文件、零打开 P0 或 P1 结果、与商定的模型匹配的屏幕截图。它批准了 869 批运输，但无人签字。\n\n在像 Luna 这样的较小型号上，奥尔森的数据倾向于保留超级大国的安装。\n\n我还没有针对 /pipeline 运行他的基准测试，他的测试涵盖一次修复一个问题，这比将功能交付到生产环境要窄。他的基准存储库包含用于与您自己的技能重新运行比较的脚本。",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

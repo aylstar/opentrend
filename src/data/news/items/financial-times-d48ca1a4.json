@@ -1,0 +1,24 @@
+{
+  "source": "Financial Times",
+  "category": "finance",
+  "originalTitle": "Chip-backed AI debt deals surpass $200bn",
+  "summary": "New asset class to outpace data centre debt in coming years but lenders could be exposed to risk of depreciation",
+  "url": "https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7?syn-25a6b1a6=1",
+  "publishedAt": "2026-12-14T09:24:54.000Z",
+  "id": "financial-times-d48ca1a4",
+  "slug": "financial-times-d48ca1a4",
+  "content": "New asset class to outpace data centre debt in coming years but lenders could be exposed to risk of depreciation",
+  "fetchedAt": "2026-12-14T10:53:47.492Z",
+  "score": 90,
+  "sourceWeight": 93,
+  "tags": [
+    "AI"
+  ],
+  "rank": 14,
+  "contentStatus": "fetch-failed",
+  "chineseTitle": "芯片支持的 AI 债务交易超过 2000 亿美元",
+  "chineseSummary": "未来几年新资产类别将超过数据中心债务，但贷方可能面临贬值风险",
+  "chineseContent": "未来几年新资产类别将超过数据中心债务，但贷方可能面临贬值风险",
+  "whyItMatters": "这条信息属于财经市场信号，适合用于观察利率、汇率、股债商品、金融机构和宏观政策变化。",
+  "translationStatus": "translated"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "weibo-c5b89d7985",
+  "slug": "weibo-消费税",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 8,
+  "title": "消费税",
+  "summary": "微博热榜第 8 位：消费税。",
+  "url": "https://s.weibo.com/weibo?q=%E6%B6%88%E8%B4%B9%E7%A8%8E",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-14T10:22:20.895Z",
+  "fetchedAt": "2026-12-14T10:54:53.922Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}
