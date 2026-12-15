@@ -1,0 +1,25 @@
+{
+  "source": "Hacker News",
+  "category": "ai-tech",
+  "originalTitle": "Beal's Conjecture has been solved by OpenAI [pdf]",
+  "summary": "4 points · 1 comments",
+  "content": "4 points · 1 comments",
+  "url": "https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+  "publishedAt": "2026-12-15T15:15:41.000Z",
+  "points": 4,
+  "id": "hacker-news-967f850d",
+  "slug": "hacker-news-967f850d",
+  "fetchedAt": "2026-12-15T16:53:58.016Z",
+  "score": 72,
+  "sourceWeight": 86,
+  "tags": [
+    "AI"
+  ],
+  "rank": 15,
+  "contentStatus": "non-html",
+  "chineseTitle": "OpenAI 解决了 Beal 猜想 [pdf]",
+  "chineseSummary": "4 分 · 1 条评论",
+  "chineseContent": "4 分 · 1 条评论",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

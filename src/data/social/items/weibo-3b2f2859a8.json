@@ -1,0 +1,21 @@
+{
+  "id": "weibo-3b2f2859a8",
+  "slug": "weibo-g20",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 11,
+  "title": "G20",
+  "summary": "微博热榜第 11 位：G20。",
+  "url": "https://s.weibo.com/weibo?q=G20",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-15T16:36:49.456Z",
+  "fetchedAt": "2026-12-15T16:54:57.134Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

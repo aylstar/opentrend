@@ -1,0 +1,21 @@
+{
+  "id": "weibo-1b3ea01f19",
+  "slug": "weibo-此刻的生活大结局",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 16,
+  "title": "此刻的生活大结局",
+  "summary": "微博热榜第 16 位：此刻的生活大结局。",
+  "url": "https://s.weibo.com/weibo?q=%E6%AD%A4%E5%88%BB%E7%9A%84%E7%94%9F%E6%B4%BB%E5%A4%A7%E7%BB%93%E5%B1%80",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-15T16:36:49.456Z",
+  "fetchedAt": "2026-12-15T16:54:57.134Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

@@ -1,0 +1,27 @@
+{
+  "source": "The Verge",
+  "category": "ai-tech",
+  "originalTitle": "Public’s new trading platform is built around AI",
+  "summary": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as well as to create custom trading tools. In an example shared by Public, traders could […]",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+  "publishedAt": "2026-12-15T16:03:16.000Z",
+  "id": "the-verge-6b3b6028",
+  "slug": "the-verge-6b3b6028",
+  "content": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as well as to create custom trading tools. In an example shared by Public, traders could ask its AI assistant to “create a live options heatmap for Tesla, flagging unusual volume and big jumps in open interest,” and it will build a module that appears on a fully customizable trading dashboard. The update comes as digital trading platforms make a push for AI trading tools, with Public giving traders the ability to use AI agents to monitor the market and make trades on their behalf in March. Meanwhile, Robinhood started letting AI agents trade on its platform in May, while both Interactive Brokers and Webull began supporting AI trading agents through the Model Context Protocol (MCP). [Image: Public Pro’s built-in AI assistant can create custom tools. https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/public-heatmap.png?quality=90&strip=all] Traders can continue to manage multiple AI agents on Public Pro, which the company says can carry out trading strategies and handle instructions, like “Monitor my SPY positions and close all short put spreads at 50% of max profit.” Public Pro is free to use, and users can start signing up for the waitlist today, with a free desktop app launching in early 2027. Public is launching a browser-based version of Pro as well.",
+  "fetchedAt": "2026-12-15T16:53:58.018Z",
+  "score": 82,
+  "sourceWeight": 80,
+  "tags": [
+    "AI",
+    "科技",
+    "全球",
+    "金融"
+  ],
+  "rank": 2,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "Public的新交易平台是围绕 AI 构建的",
+  "chineseSummary": "数字经纪公司 Public 正在推出内置人工智能功能的新交易平台的候补名单。该平台名为 Public Pro，允许交易者与人工智能助手对话，以拉动股票和显示趋势指标，以及创建自定义交易工具。在公众分享的一个例子中，交易者可以 [...]",
+  "chineseContent": "数字经纪公司 Public 正在推出内置人工智能功能的新交易平台的候补名单。该平台名为 Public Pro，允许交易者与人工智能助手对话，以拉动股票和显示趋势指标，以及创建自定义交易工具。在 Public 分享的一个例子中，交易者可以要求其人工智能助手“为特斯拉创建一个实时期权热图，标记异常交易量和未平仓合约的大幅上涨”，它将构建一个出现在完全可定制的交易仪表板上的模块。此次更新正值数字交易平台大力推广人工智能交易工具之际，Public 在 3 月份让交易者能够使用人工智能代理来监控市场并代表他们进行交易。与此同时，Robinhood 于 5 月份开始允许人工智能代理在其平台上进行交易，而盈透证券和微牛都开始通过模型上下文协议（MCP）支持人工智能交易代理。 [图片：Public Pro 的内置人工智能助手可以创建自定义工具。 https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/public-heatmap.png?quality=90&strip=all]交易者可以继续在 Public Pro 上管理多个人工智能代理，该公司表示，这些代理可以执行交易策略并处理指令，例如“监控我的 SPY 头寸，并以最大利润的 50% 平仓所有空头看跌期权价差”。 Public Pro 可以免费使用，用户今天就可以开始注册等待名单，免费桌面应用程序将于 2027 年初推出。Public 还将推出基于浏览器的 Pro 版本。",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

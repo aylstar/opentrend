@@ -1,0 +1,25 @@
+{
+  "source": "The Verge",
+  "category": "ai-tech",
+  "originalTitle": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+  "summary": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost $13 million annually, up from $4 to $5 million in previous years, on top of its […]",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+  "publishedAt": "2026-12-15T16:46:04.000Z",
+  "id": "the-verge-f2b77820",
+  "slug": "the-verge-f2b77820",
+  "content": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost $13 million annually, up from $4 to $5 million in previous years, on top of its other operating costs. Increases in traffic from AI bots and scrapers are making the situation even worse: > “At the same time, costly bot and scraper traffic is straining our infrastructure. This has had a significant impact on the Foundation’s budgeting – investment in the technology behind Wikipedia, including the staff needed to support our open source software, is already about half the Foundation’s overall budget. Although we have implemented measures to mitigate these technological and financial pressures, we expect these escalating costs to have more far-reaching implications for Foundation spending in the coming years.” Wikimedia said spikes in automated traffic “threaten to consume a disproportionate share of resources” and “can occasionally result in slowdowns or outages.” Last month, Wikimedia said bots operated by OpenAI might have contributed to an outage earlier this year.",
+  "fetchedAt": "2026-12-15T16:53:58.018Z",
+  "score": 72,
+  "sourceWeight": 80,
+  "tags": [
+    "AI",
+    "全球"
+  ],
+  "rank": 16,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "维基媒体称其硬件成本已“增加两倍”，而 AI 机器人流量也无济于事",
+  "chineseSummary": "维基百科的非营利组织维基媒体基金会在一篇博客文章中表示，由于 RAM 和其他组件的持续短缺，价格上涨使其硬件成本在过去一年中增加了两倍。目前，其硬件采购成本每年为 1300 万美元，从前几年的 4 至 500 万美元增加到 [...]",
+  "chineseContent": "维基百科的非营利组织维基媒体基金会在一篇博客文章中表示，由于 RAM 和其他组件的持续短缺，价格上涨使其硬件成本在过去一年中增加了两倍。目前，除其他运营成本外，其硬件采购成本每年为 1,300 万美元，高于前几年的 4 至 500 万美元。来自人工智能机器人和抓取工具的流量增加使情况变得更糟：>“与此同时，昂贵的机器人和抓取工具流量正在给我们的基础设施带来压力。这对基金会的预算产生了重大影响——对维基百科背后的技术的投资，包括支持我们的开源软件所需的人员，已经约占基金会总体预算的一半。尽管我们已经采取了措施来减轻这些技术和财务压力，但我们预计这些不断上升的成本将对基金会产生更深远的影响未来几年的支出。”维基媒体表示，自动化流量的激增“可能会消耗不成比例的资源”，并且“偶尔会导致速度减慢或中断”。上个月，维基媒体表示，OpenAI 运营的机器人可能导致了今年早些时候的一次服务中断。",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

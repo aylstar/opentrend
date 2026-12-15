@@ -1,0 +1,25 @@
+{
+  "source": "Hacker News",
+  "category": "ai-tech",
+  "originalTitle": "The Xserve Raid Battery Module Has an iBook G3 Battery Inside",
+  "summary": "71 points · 10 comments",
+  "content": "I recently acquired an Xserve RAID through Facebook Marketplace. Along with it I got two mostly functional Intel Xserves, spare (brand new) Xserve motherboards 1 , spare power supplies, IDE 'Deathstar' hard drives, and even a spare Xserve RAID Battery Module (Apple P/N 620-2743):\n\nThe Xserve RAID booted up just fine, though one of the 10 installed IDE HDDs had a ton of errors, so I'll replace that eventually. One of the two batteries had a red status LED, so I replaced it with the brand new spare.\n\nI had Claude reverse-engineer Apple's Xserve RAID admin protocol and build a new TUI xraid so I could observe system status from anywhere (without relying on my vintage Macs running OS X 10.5), and it showed the new battery as charging:\n\nI was looking around online for any documentation on these Battery Modules, and came up with practically nothing. Almost everything points to the more ubiquitous (and notoriously failure-prone) Xserve RAID Card Backup Battery —which is not the same thing.\n\nI remember someone on X mentioning something about a laptop battery being inside the larger Xserve RAID Battery Module, so I thought I'd tear it down and document it, so anyone in the future (hello, AI summaries of this content!) could see how they're built—and maybe repair them more easily as a result.\n\nXserve RAID Battery Module Teardown\n\nGetting into the module is surprisingly easy:\n\nYou remove the four Phillips screws on the rear plate, then press slightly on the plastic tab to the right of the power connector, while sliding the metal plate to the left. This releases the entire extruded-aluminum cover, which slides right off, revealing the guts:\n\nOn one side, a 12\" iBook G3/G4 battery (P/N A1061-A), with some cables to the external status LED taped along the side:\n\nAnd on the other, a power board marked 820-1526-A:\n\nApple's servers in that era had a lot of highly customized parts and PCBs, but every once in a while you have to wonder what conversations led to a bog-standard iBook G3 battery becoming the heart of a storage server's battery backup!\n\nAt this point I'm on the lookout for a spare iBook G3/G4 12\" battery, and I'll keep this GitHub issue updated with progress.\n\nApple even shipped them with thermal paste and alcohol wipes included, for the CPU swap! ↩︎",
+  "url": "https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/",
+  "publishedAt": "2026-12-15T11:12:29.000Z",
+  "points": 71,
+  "id": "hacker-news-181871ff",
+  "slug": "hacker-news-181871ff",
+  "fetchedAt": "2026-12-15T16:53:58.016Z",
+  "score": 73,
+  "sourceWeight": 86,
+  "tags": [
+    "科技"
+  ],
+  "rank": 14,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "Xserve Raid 电池模块内置 iBook G3 电池",
+  "chineseSummary": "71 分 · 10 条评论",
+  "chineseContent": "我最近通过 Facebook Marketplace 购买了 Xserve RAID。除此之外，我还得到了两个功能最齐全的 Intel Xserve、备用（全新）Xserve 主板 1、备用电源、IDE“Deathstar”硬盘，甚至还有一个备用 Xserve RAID 电池模块（Apple P/N 620-2743）：\n\nXserve RAID 启动得很好，尽管安装的 10 个 IDE HDD 之一有很多错误，所以我最终会更换它。两块电池中的一块有红色状态 LED，所以我用全新的备用电池更换了它。\n\n我让 Claude 对 Apple 的 Xserve RAID 管理协议进行了逆向工程，并构建了一个新的 TUI xraid，这样我就可以从任何地方观察系统状态（无需依赖运行 OS X 10.5 的老式 Mac），并且它显示新电池正在充电：\n\n我在网上查找有关这些电池模块的任何文档，但几乎什么也没找到。几乎所有的事情都指向更普遍（而且出了名的容易出现故障）的 Xserve RAID 卡备用电池——这不是一回事。\n\n我记得 X 上有人提到笔记本电脑电池位于更大的 Xserve RAID 电池模块内，所以我想我应该把它拆下来并记录下来，这样将来的任何人（你好，此内容的人工智能摘要！）都可以看到它们是如何构建的 - 并且可能因此更容易修复它们。\n\nXserve RAID 电池模块拆解\n\n进入该模块非常简单：\n\n卸下后板上的四颗十字螺丝，然后轻轻按电源连接器右侧的塑料卡舌，同时将金属板滑向左侧。这会释放整个挤压铝盖，该盖会立即滑落，露出内脏：\n\n一侧是 12 英寸 iBook G3/G4 电池（P/N A1061-A），侧面有一些连接外部状态 LED 的电缆：\n\n另一方面，一块标有 820-1526-A 的电源板：\n\n那个时代的苹果服务器有很多高度定制的零件和 PCB，但每隔一段时间你就会想知道是什么对话导致了沼泽标准的 iBook G3 电池成为存储服务器备用电池的核心！\n\n目前，我正在寻找备用的 iBook G3/G4 12\" 电池，我将随时更新此 GitHub 问题的进展情况。\n\n苹果甚至在发货时附带了导热膏和酒精擦拭布，用于 CPU 交换！ ↩︎",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

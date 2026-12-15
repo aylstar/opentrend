@@ -1,0 +1,25 @@
+{
+  "source": "BBC",
+  "category": "global",
+  "originalTitle": "Sainsbury's hit by data breach as spate of cyber incidents continues",
+  "summary": "Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website.",
+  "url": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
+  "publishedAt": "2026-12-15T13:07:23.000Z",
+  "id": "bbc-a9046e64",
+  "slug": "bbc-a9046e64",
+  "content": "Sainsbury's has become the latest company to be hit by a data breach, with the supermarket revealing hackers have potentially accessed the personal details of some customers.\n\nNames, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website, which is used by a minority of its overall customer base looking to cater for parties and events.\n\nSainsbury's told the BBC orders made by customers in the run-up to Christmas had not been affected and its website remained operational.\n\nThe data breach is only in relation to its Food to Order service, not its supermarkets or its main website, which operates separately.\n\nThe supermarket said no Nectar loyalty details or payment card numbers had been compromised. The incident also does not impact Argos, which is situated in many Sainsbury's supermarkets.\n\nThe data breach is the latest of several cyber-security incidents seen in recent weeks, with various sectors from financial services to airlines affected.\n\nIn an email to customers, Sainsbury's chief technology, marketing and data officer Mark Given apologised to those affected, saying that keeping personal information safe was \"incredibly important to us\".\n\n\"We acted quickly to contain and resolve the incident, and our Food to Order website is secure,\" he said, adding orders had not been disrupted.\n\n\"Your order will go ahead as planned, and you can continue to use our Food to Order service as normal.\"\n\nA spokesperson added that customers were not being \"asked to take any direct action as a result of this incident\".\n\nOn Monday, investment platform AJ Bell confirmed it was targeted in a suspected cyber-attack, with the information of a \"small number\" of customers being compromised.\n\nThe breach came after an unauthorised third party obtained client data, including National Insurance numbers, in an attack at rival investment platform Hargreaves Lansdown last week.\n\nAirlines Ryanair, Jet2 and Virgin Atlantic were also affected by a data breach at third-party payment service Apexx.\n\nIt is not known if the recent spate of cyber-security incidents are linked.\n\nBut a growing reliance on digital technology has provided more opportunities for hackers to exploit, while artificial intelligence is also a fact in increasing the risks.\n\nLisa Barber, tech editor of consumer body Which?, said it was important that customers of Sainsbury's remained \"vigilant if you suspect your details may have been exposed and check your bank statements and credit files regularly for anything out of the ordinary\".\n\n\"Be wary of any out-of-the-blue calls, emails, or social media messages claiming to be from customer support or your bank, as opportunistic scammers are quick to exploit news like this,\" she added.",
+  "fetchedAt": "2026-12-15T16:53:58.013Z",
+  "score": 77,
+  "sourceWeight": 90,
+  "tags": [
+    "金融",
+    "安全"
+  ],
+  "rank": 18,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "随着一系列网络事件的持续发生，塞恩斯伯里遭受数据泄露的打击",
+  "chineseSummary": "姓名、电话号码、电子邮件和家庭地址被认为已被针对其 Food to Order 网站的犯罪分子渗透。",
+  "chineseContent": "塞恩斯伯里百货公司 (Sainsbury's) 成为最新一家遭受数据泄露的公司，该超市透露黑客可能访问了一些顾客的个人详细信息。\n\n姓名、电话号码、电子邮件和家庭地址被认为已被犯罪分子渗透，目标是其 Food to Order 网站，该网站被其整体客户群中的少数人用来举办聚会和活动。\n\n塞恩斯伯里告诉英国广播公司，客户在圣诞节前夕下的订单没有受到影响，其网站仍在运营。\n\n此次数据泄露仅涉及其按餐点餐服务，而不涉及其单独运营的超市或其主要网站。\n\n该超市表示，Nectar 忠诚度详细信息或支付卡号码并未被泄露。该事件也没有影响Argos，它位于塞恩斯伯里的许多超市内。\n\n此次数据泄露是最近几周发生的多起网络安全事件中的最新一起，从金融服务到航空公司等多个行业都受到影响。\n\n在给客户的一封电子邮件中，塞恩斯伯里的首席技术、营销和数据官马克·吉文向受影响的人道歉，称保护个人信息安全“对我们来说非常重要”。\n\n他说：“我们迅速采取行动控制和解决了这一事件，我们的食品订购网站是安全的。”他补充说，订单没有受到干扰。\n\n“您的订单将按计划进行，您可以继续照常使用我们的点餐服务。”\n\n一位发言人补充说，客户并没有被“要求因此事件采取任何直接行动”。\n\n周一，投资平台 AJ Bell 证实其涉嫌遭受网络攻击，“少数”客户的信息遭到泄露。\n\n此次泄露事件发生之前，未经授权的第三方在上周对竞争对手投资平台 Hargreaves Lansdown 的攻击中获取了包括国民保险号码在内的客户数据。\n\n瑞安航空 (Ryanair)、Jet2 和维珍航空 (Virgin Atlantic) 也受到第三方支付服务 Apexx 数据泄露的影响。\n\n目前尚不清楚最近发生的一系列网络安全事件是否有关联。\n\n但对数字技术的日益依赖为黑客提供了更多可利用的机会，而人工智能也增加了风险。\n\n消费者机构 Which? 的技术编辑丽莎·巴伯 (Lisa Barber) 表示，重要的是，塞恩斯伯里百货公司的顾客“如果怀疑自己的详细信息可能已被泄露，请保持警惕，并定期检查银行对账单和信用档案是否有任何异常情况”。\n\n她补充说：“警惕任何声称来自客户支持或银行的突然电话、电子邮件或社交媒体消息，因为机会主义诈骗者很快就会利用此类新闻。”",
+  "whyItMatters": "这条信息属于全球新闻信号，适合用于观察外部环境、政策变化、地缘风险和市场情绪。",
+  "translationStatus": "translated"
+}

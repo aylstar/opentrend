@@ -1,0 +1,21 @@
+{
+  "id": "weibo-9c2850ce3c",
+  "slug": "weibo-野猫回应打假赛",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 5,
+  "title": "野猫回应打假赛",
+  "summary": "微博热榜第 5 位：野猫回应打假赛。",
+  "url": "https://s.weibo.com/weibo?q=%E9%87%8E%E7%8C%AB%E5%9B%9E%E5%BA%94%E6%89%93%E5%81%87%E8%B5%9B",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-15T16:36:49.456Z",
+  "fetchedAt": "2026-12-15T16:54:57.134Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

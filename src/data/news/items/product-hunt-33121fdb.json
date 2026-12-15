@@ -1,25 +1,26 @@
 {
   "source": "Product Hunt",
   "category": "ai-tech",
-  "originalTitle": "Cloudflare Clairic",
-  "summary": "Cloudflare's AI model for fast, cheap data extraction Discussion | Link",
+  "originalTitle": "Cloudflare Clef 2",
+  "summary": "A more accurate decision model, now on Workers AI Discussion | Link",
   "url": "https://www.producthunt.com/products/cloudflare",
-  "publishedAt": "2026-10-21T02:18:07.000Z",
+  "publishedAt": "2026-12-14T20:03:40.000Z",
   "id": "product-hunt-33121fdb",
   "slug": "product-hunt-33121fdb",
-  "content": "Cloudflare's AI model for fast, cheap data extraction Discussion | Link",
-  "fetchedAt": "2026-10-24T01:45:23.268Z",
-  "score": 73,
+  "content": "A more accurate decision model, now on Workers AI Discussion | Link",
+  "fetchedAt": "2026-12-15T16:53:58.017Z",
+  "score": 79,
   "sourceWeight": 84,
   "tags": [
     "AI",
-    "全球"
+    "全球",
+    "金融"
   ],
-  "rank": 11,
+  "rank": 4,
   "contentStatus": "fetch-failed",
-  "chineseTitle": "Cloudflare Clairic",
-  "chineseSummary": "Cloudflare's AI model for fast, cheap data extraction Discussion | Link",
-  "chineseContent": "Cloudflare's AI model for fast, cheap data extraction Discussion | Link",
-  "whyItMatters": "该条目已进入今日趋势池，后续可在翻译服务恢复后自动补全中文解读。",
-  "translationStatus": "fallback"
+  "chineseTitle": "Cloudflare Clef 2",
+  "chineseSummary": "更准确的决策模型现已出现在 Workers AI 讨论中 |关联",
+  "chineseContent": "更准确的决策模型现已出现在 Workers AI 讨论中 |关联",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
 }
