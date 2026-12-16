@@ -1,0 +1,26 @@
+{
+  "source": "Financial Times",
+  "category": "finance",
+  "originalTitle": "Nvidia stock halves from October’s record high",
+  "summary": "Chip designer loses about $2.9tn of market value amid rising concern about AI hardware trade and US-China competition",
+  "url": "https://www.ft.com/content/99631668-7f06-4f27-bd8b-0abb12a5d867?syn-25a6b1a6=1",
+  "publishedAt": "2026-12-16T09:16:00.000Z",
+  "id": "financial-times-2797907f",
+  "slug": "financial-times-2797907f",
+  "content": "Chip designer loses about $2.9tn of market value amid rising concern about AI hardware trade and US-China competition",
+  "fetchedAt": "2026-12-16T10:15:00.784Z",
+  "score": 90,
+  "sourceWeight": 93,
+  "tags": [
+    "AI",
+    "全球",
+    "金融"
+  ],
+  "rank": 13,
+  "contentStatus": "fetch-failed",
+  "chineseTitle": "英伟达股价较 10 月份历史高位下跌一半",
+  "chineseSummary": "由于对人工智能硬件贸易和中美竞争的担忧日益加剧，芯片设计公司市值损失约 2.9 万亿美元",
+  "chineseContent": "由于对人工智能硬件贸易和中美竞争的担忧日益加剧，芯片设计公司市值损失约 2.9 万亿美元",
+  "whyItMatters": "这条信息属于财经市场信号，适合用于观察利率、汇率、股债商品、金融机构和宏观政策变化。",
+  "translationStatus": "translated"
+}

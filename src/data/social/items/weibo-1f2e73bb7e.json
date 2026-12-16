@@ -1,0 +1,21 @@
+{
+  "id": "weibo-1f2e73bb7e",
+  "slug": "weibo-国剧盛典红毯",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 5,
+  "title": "国剧盛典红毯",
+  "summary": "微博热榜第 5 位：国剧盛典红毯。",
+  "url": "https://s.weibo.com/weibo?q=%E5%9B%BD%E5%89%A7%E7%9B%9B%E5%85%B8%E7%BA%A2%E6%AF%AF",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-16T09:32:30.658Z",
+  "fetchedAt": "2026-12-16T10:15:57.561Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

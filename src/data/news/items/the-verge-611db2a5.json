@@ -1,0 +1,25 @@
+{
+  "source": "The Verge",
+  "category": "ai-tech",
+  "originalTitle": "Gemini’s computer use is now free on Mac",
+  "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web […]",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+  "publishedAt": "2026-12-15T21:45:14.000Z",
+  "id": "the-verge-611db2a5",
+  "slug": "the-verge-611db2a5",
+  "content": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like “pulling specs from a PDF to fill out web forms and compare shipping quotes, batch-editing portraits in your photo editor, or checking prices and staging draft resale listings from a folder of photos.” [Image: Gemini shows progress updates on computer use tasks in your chat. https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gemini-computer-use-mac-example-task.jpg?quality=90&strip=all] The feature initially launched last month for AI Plus, Pro, and Ultra subscribers, but now it’s available in English on personal Google accounts for users over 18 in the US, India, Japan, and Korea. Yesterday OpenAI announced Skydive, a GPT-6.1-powered update for computer use on ChatGPT’s macOS app that it claims can do desktop tasks even faster than a person by interpreting video of what’s happening instead of using still images of captures like other models. Other features rolling out now in the macOS Gemini app include “chat file creation, live Google Docs and Sheets editing, and side-by-side previews of generated files.” Tuesday’s Gemini app update also introduces support for directly connecting it to Apple’s Mail, Notes, Reminders, Calendar, and Messages apps. The Windows Gemini app is getting a few new features today, too: support for connecting local folders, screen sharing with Gemini, and a floating mini chat window you can summon with the “Alt + G” shortcut.",
+  "fetchedAt": "2026-12-16T10:15:00.779Z",
+  "score": 72,
+  "sourceWeight": 80,
+  "tags": [
+    "科技",
+    "全球"
+  ],
+  "rank": 16,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "Gemini 的电脑现在在 Mac 上免费使用",
+  "chineseSummary": "谷歌表示，既然 macOS Gemini 应用程序中可以免费使用计算机，那么您可以让 Gemini 在桌面上处理繁琐或重复的任务。它在后台窗口中运行，您可以从聊天中观看实时预览，例如“从 PDF 中提取规格以填写网络 [...]",
+  "chineseContent": "谷歌表示，既然 macOS Gemini 应用程序中可以免费使用计算机，那么您可以让 Gemini 在桌面上处理繁琐或重复的任务。它在后台窗口中运行，您可以从聊天中观看实时预览，例如“从 PDF 中提取规格以填写网络表格并比较运输报价，在照片编辑器中批量编辑肖像，或者检查价格并从照片文件夹中暂存草稿转售清单。” [图片：Gemini 在聊天中显示计算机使用任务的进度更新。 https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gemini-computer-use-mac-example-task.jpg?quality=90&strip=all] 该功能最初于上个月面向 AI Plus、Pro 和 Ultra 订阅者推出，但现在在美国、印度、日本和韩国的 18 岁以上用户可以在个人 Google 帐户上使用英语版本。昨天，OpenAI 发布了 Skydive，这是一款由 GPT-6.1 支持的更新，适用于 ChatGPT 的 macOS 应用程序上的计算机，据称它可以通过解释正在发生的事情的视频而不是像其他模型那样使用捕获的静态图像来比人更快地完成桌面任务。 macOS Gemini 应用程序中现已推出的其他功能包括“聊天文件创建、实时 Google 文档和表格编辑以及生成文件的并排预览”。周二的 Gemini 应用程序更新还引入了将其直接连接到 Apple 的邮件、便笺、提醒、日历和消息应用程序的支持。 Windows Gemini 应用程序今天也获得了一些新功能：支持连接本地文件夹、与 Gemini 共享屏幕以及可以使用“Alt + G”快捷键调用的浮动迷你聊天窗口。",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

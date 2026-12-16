@@ -1,0 +1,25 @@
+{
+  "source": "Hacker News",
+  "category": "ai-tech",
+  "originalTitle": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+  "summary": "10 points · 6 comments",
+  "content": "DeepSeek V4.1 Flash 1214 gains 12 points on the Artificial Analysis Coding Agent Index to 49, level with Kimi K3.1 Pro as the top open weights model Results are for max effort in DeepSeek Harness (DSH). DSH compacts long conversations, so no attempt hit the 1M token context limit. DeepSeek self-r…",
+  "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+  "publishedAt": "2026-12-16T09:15:56.000Z",
+  "points": 10,
+  "id": "hacker-news-ccb5ff8a",
+  "slug": "hacker-news-ccb5ff8a",
+  "fetchedAt": "2026-12-16T10:15:00.777Z",
+  "score": 80,
+  "sourceWeight": 86,
+  "tags": [
+    "科技"
+  ],
+  "rank": 5,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "新的 DeepSeek Flash 在人工分析编码代理指数上上涨 12 点",
+  "chineseSummary": "10 分 · 6 条评论",
+  "chineseContent": "DeepSeek V4.1 Flash 1214 的人工分析编码代理指数提高了 12 点，达到 49，与作为顶级开放权重模型的 Kimi K3.1 Pro 持平。结果是 DeepSeek Harness (DSH) 中的最大努力。 DSH 压缩长对话，因此不会尝试达到 1M 令牌上下文限制。 DeepSeek自研…",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

@@ -1,0 +1,26 @@
+{
+  "source": "Yahoo Finance",
+  "category": "finance",
+  "originalTitle": "Stock market today: Dow, S&P 500, Nasdaq futures drift higher, Nvidia stock rises",
+  "summary": "A sell-off halted, Nvidia stock rose, and Wall Street sent mixed signals on the direction for stocks in 2027.",
+  "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html?.tsrc=rss",
+  "publishedAt": "2026-12-16T09:36:40.000Z",
+  "id": "yahoo-finance-558640f8",
+  "slug": "yahoo-finance-558640f8",
+  "content": "US stock futures rose in premarket trading on Wednesday as a sell-off and market rotation took a breather.Futures on the Dow Jones Industrial Average (YM=F) gained 0.4% after the benchmark index turned negative for the year. Futures on the S&P 500 (ES=F) and the Nasdaq-100 (NQ=F) added 0.8% and 1.1%, respectively, after posting losses on Tuesday.Nvidia (NVDA) continued to be in the spotlight after CEO Jensen Huang admitted to additional affairs with foreign women during a closed-door hearing, bringing more scrutiny over potential national security breaches. Nvidia stock has erased 50% of its market cap since its October peak.In the midst of investigations into chip smuggling to China, President Trump and Chinese President Xi Jinping dined together on Tuesday night in a meeting designed more for pageantry than hardcore policy negotiations. At the same time, Bloomberg reported that Brazil, Canada, and Mexico plan to form a group to counter Trump's influence in the Americas.Retail sales and manufacturing activity highlight the calendar for economic data, providing more fodder for Wall Street prognosticators. As more firms publish their outlooks for the year ahead, investors have gotten mixed messages about whether 2027 will bring massive gains or more pain in the stock market.",
+  "fetchedAt": "2026-12-16T10:15:00.779Z",
+  "score": 90,
+  "sourceWeight": 82,
+  "tags": [
+    "AI",
+    "金融",
+    "财经"
+  ],
+  "rank": 22,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "今日股市：道琼斯指数、标准普尔 500 指数、纳斯达克期货走高，英伟达股价上涨",
+  "chineseSummary": "抛售停止，英伟达股价上涨，华尔街对 2027 年股市走势发出了复杂的信号。",
+  "chineseContent": "由于抛售和市场轮动稍事休息，周三美国股指期货在盘前交易中上涨。道琼斯工业平均指数 (YM=F) 期货在今年基准指数转为负值后上涨 0.4%。标准普尔 500 指数 (ES=F) 和纳斯达克 100 指数 (NQ=F) 期货在周二下跌后分别上涨 0.8% 和 1.1%。 英伟达 (Nvidia) (NVDA) 首席执行官黄仁勋在一次闭门听证会上承认与外国女性有更多关系，引发了对潜在国家安全漏洞的更多审查，该公司继续成为人们关注的焦点。自 10 月份峰值以来，英伟达股价已下跌 50%。 在对向中国走私芯片进行调查的过程中，特朗普总统和中国国家主席习近平周二晚上一起共进晚餐，这次会议的目的更多是为了盛大场面，而不是核心政策谈判。与此同时，彭博社报道称，巴西、加拿大和墨西哥计划组建一个小组，对抗特朗普在美洲的影响力。零售销售和制造业活动凸显了经济数据的日历，为华尔街的预测者提供了更多素材。随着越来越多的公司发布对未来一年的展望，投资者对于 2027 年股市是否会带来巨大收益还是更多痛苦收到了复杂的信息。",
+  "whyItMatters": "这条信息属于财经市场信号，适合用于观察利率、汇率、股债商品、金融机构和宏观政策变化。",
+  "translationStatus": "translated"
+}

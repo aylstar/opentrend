@@ -1,0 +1,25 @@
+{
+  "source": "The Verge",
+  "category": "ai-tech",
+  "originalTitle": "Sky blue is the future of LG’s RGB LED TVs",
+  "summary": "LG will show the next evolution of its RGB LED TVs at CES 2027, and it's sky blue. The 116-inch Quad Color Micro RGB AI MRGB99 TV (that's a mouthful) will include a cyan light source as part of its backlight, expanding on the red, green, and blue LEDs used on last year's model. Paired […]",
+  "url": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
+  "publishedAt": "2026-12-16T01:00:00.000Z",
+  "id": "the-verge-9031ba36",
+  "slug": "the-verge-9031ba36",
+  "content": "LG will show the next evolution of its RGB LED TVs at CES 2027, and it’s sky blue. The 116-inch Quad Color Micro RGB AI MRGB99 TV (that’s a mouthful) will include a cyan light source as part of its backlight, expanding on the red, green, and blue LEDs used on last year’s model. Paired with an optimized color filter engineered to work with the new backlight configuration, LG claims the MRGB99 TV covers up to 130 percent of the BT.2020 color space area (RGB LED TVs of 2026 claimed up to 100 percent coverage). The backlight on the MRGB99 consists of LED chips with red, green, blue, and cyan light sources and are 33 percent smaller than the RGB chips from LG’s 2026 models. The smaller size allows for more LEDs to be arranged in the backlight matrix. More LEDs in the backlight could lead to an increase of dimming zones and more precise control overall — including improved color accuracy and reduction of color bleed and blooming. It will be the first TV certified by the Natural Colour System (NCS), which is an internationally recognized color standard built around how humans perceive colors and, until this point, has been mainly used in architecture, paints, and interior design. LG says its 116-inch model isn’t the only 2027 MRGB TV getting this new certification, but it isn’t clear if the other models have the cyan LEDs. Interestingly, the MRGB95, 93, 92, and 90 will also be certified color crosstalk-free by independent testing agency Intertek, but not the flagship MRGB99. To some degree, I saw color crosstalk issues in every RGB LED TV I tested this year, where the color from one section of the screen would bleed into the color next to it. This most often happened with light text on a solid dark background, where the background color slightly tinted the text. Any improvement to color crosstalk performance is welcome. LG isn’t the first to show off a TV with cyan added to the backlight — Hisense did it last January on its 116-inch UXS (same size as the LG MRGB99). That TV hasn’t been available to purchase yet, but its predecessor — the Hisense UX — released in summer of 2025 for $29,999. I expect LG’s new MRGB99 will have a similar price tag, if not higher. CES 2027 is in just a few weeks, and I’ll be able to see the LG MRGB99 up close. The combination of the smaller RGBC elements of the backlight and new color filter should improve color performance, with more accurate blues and greens and less color crosstalk. But I won’t know until I’m able to check it out and see if it’s worth it.",
+  "fetchedAt": "2026-12-16T10:15:00.779Z",
+  "score": 72,
+  "sourceWeight": 80,
+  "tags": [
+    "AI",
+    "全球"
+  ],
+  "rank": 15,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "天蓝色是 LG RGB LED 电视的未来",
+  "chineseSummary": "LG 将在 CES 2027 上展示新一代 RGB LED 电视，颜色为天蓝色。 116 英寸四色 Micro RGB AI MRGB99 电视（有点拗口）将包括青色光源作为其背光的一部分，扩展了去年型号上使用的红色、绿色和蓝色 LED。配对[…]",
+  "chineseContent": "LG 将在 CES 2027 上展示新一代 RGB LED 电视，颜色为天蓝色。 116 英寸四色 Micro RGB AI MRGB99 电视（有点拗口）将包括青色光源作为其背光的一部分，扩展了去年型号上使用的红色、绿色和蓝色 LED。 LG 声称，MRGB99 电视配备了专为与新背光配置配合使用而设计的优化滤色镜，可覆盖高达 130% 的 BT.2020 色彩空间区域（2026 年的 RGB LED 电视声称覆盖率高达 100%）。 MRGB99 的背光由具有红色、绿色、蓝色和青色光源的 LED 芯片组成，比 LG 2026 型号的 RGB 芯片小 33%。更小的尺寸允许在背光矩阵中排列更多的LED。背光中更多的 LED 可以增加调光区域并实现更精确的整体控制，包括提高色彩准确度并减少渗色和晕染。这将是第一台通过自然色彩系统 (NCS) 认证的电视，该系统是国际公认的色彩标准，围绕人类如何感知色彩而建立，迄今为止主要用于建筑、油漆和室内设计。 LG 表示，其 116 英寸型号并不是唯一获得这项新认证的 2027 年 MRGB 电视，但尚不清楚其他型号是否配备青色 LED。有趣的是，MRGB95、93、92和90也将获得独立测试机构Intertek的无色彩串扰认证，但旗舰产品MRGB99则不然。在某种程度上，我今年测试的每台 RGB LED 电视都存在颜色串扰问题，屏幕某个部分的颜色会渗入旁边的颜色中。这种情况最常发生在纯色深色背景上的浅色文本上，其中背景颜色使文本稍微着色。任何改进",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

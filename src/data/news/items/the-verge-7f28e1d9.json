@@ -1,0 +1,25 @@
+{
+  "source": "The Verge",
+  "category": "ai-tech",
+  "originalTitle": "The New York Times reaches AI licensing deal with Google",
+  "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks the second AI licensing agreement […]",
+  "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+  "publishedAt": "2026-12-15T21:09:49.000Z",
+  "id": "the-verge-7f28e1d9",
+  "slug": "the-verge-7f28e1d9",
+  "content": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT’s articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks the second AI licensing agreement for the NYT, which reached an AI content and training deal with Amazon last year. It’s also still involved in copyright lawsuits against OpenAI, Microsoft, Perplexity, and SpaceX, claiming the companies’ AI models produce “verbatim” copies of the NYT’s work. In October, Google announced that its News AI pilot program — which pays publishers to license and use their content to develop new AI features — now has over 400 members, including Axios, CNN, The Financial Times, and Forbes. Apple has also struck AI licensing deals with several major publications, allowing Siri AI to provide more up-to-date information from across the web.",
+  "fetchedAt": "2026-12-16T10:15:00.779Z",
+  "score": 72,
+  "sourceWeight": 80,
+  "tags": [
+    "AI",
+    "产品"
+  ],
+  "rank": 17,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "《纽约时报》与谷歌达成 AI 许可协议",
+  "chineseSummary": "出版商周二宣布，《纽约时报》已与谷歌达成人工智能内容许可协议。据 TheWrap 称，根据这项多年协议，谷歌可以根据《纽约时报》的文章训练其人工智能模型，并在其人工智能产品中包含这些文章的摘要和摘录。这标志着第二份人工智能许可协议[...]",
+  "chineseContent": "出版商周二宣布，《纽约时报》已与谷歌达成人工智能内容许可协议。据 TheWrap 称，根据这项多年协议，谷歌可以根据《纽约时报》的文章训练其人工智能模型，并在其人工智能产品中包含这些文章的摘要和摘录。这标志着《纽约时报》签署的第二份人工智能许可协议，该协议去年与亚马逊达成了人工智能内容和培训协议。它还涉及针对 OpenAI、微软、Perplexity 和 SpaceX 的版权诉讼，声称这些公司的人工智能模型生成了《纽约时报》作品的“逐字”副本。 10 月，谷歌宣布其新闻 AI 试点计划——向出版商付费，让其许可并使用其内容来开发新的人工智能功能——目前拥有 400 多名成员，包括 Axios、CNN、《金融时报》和《福布斯》。苹果还与几家主要出版物达成了人工智能许可协议，允许 Siri AI 通过网络提供更多最新信息。",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

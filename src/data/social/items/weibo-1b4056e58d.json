@@ -1,0 +1,21 @@
+{
+  "id": "weibo-1b4056e58d",
+  "slug": "weibo-复联5遭差评",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 12,
+  "title": "复联5遭差评",
+  "summary": "微博热榜第 12 位：复联5遭差评。",
+  "url": "https://s.weibo.com/weibo?q=%E5%A4%8D%E8%81%945%E9%81%AD%E5%B7%AE%E8%AF%84",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-16T09:32:30.658Z",
+  "fetchedAt": "2026-12-16T10:15:57.561Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

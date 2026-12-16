@@ -1,0 +1,27 @@
+{
+  "source": "CNBC",
+  "category": "finance",
+  "originalTitle": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
+  "summary": "The platform has listed perpetual futures on 55 stocks, including JPMorgan, McDonald's, Berkshire Hathaway, Nvidia and Apple.",
+  "url": "https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html",
+  "publishedAt": "2026-12-15T20:25:57.000Z",
+  "id": "cnbc-1fec20b4",
+  "slug": "cnbc-1fec20b4",
+  "content": "Coinbase is bringing stock perpetual futures to its U.S. customers, marking another step in its push beyond traditional crypto trading.\n\nThe company on Tuesday listed perps on 55 stocks – including JPMorgan , McDonald's , Berkshire Hathaway , Nvidia and Apple – plus the State Street SPDR S&P 500 ETF (SPY) and the Invesco QQQ Trust (QQQ) .\n\nPerps are futures contracts without expiration dates that allow traders to speculate on asset prices without owning the underlying securities. Because perps use leverage and extended trading hours, the product may create a lucrative new revenue stream for Coinbase.\n\nCoinbase's new contracts provide leveraged long or short exposure. They trade 24 hours a day, five days a week \"so investors can respond to earnings and other market-moving news outside of traditional trading hours and maintain exposure without having to roll positions,\" the company said in a blog post .\n\nOther equity perps listed on Coinbase include Alphabet, Amazon, AMD, Bank of America, Coca-Cola, SpaceX and Tesla.\n\nThis offering is part of a significant push by Coinbase to reduce its dependence on cryptocurrency trading volumes and potentially increase revenue per customer. It ties into an initiative the company calls the \"Everything Exchange,\" where crypto, equities, derivatives and other financial products all operate under the same roof.\n\nKraken and Kalshi also began offering perps to U.S. traders this year.\n\nThe shift at Coinbase is also part of a wider, ongoing industry change in which crypto-native platforms are expanding into traditional finance, while established financial exchanges and fintechs expand into digital assets and always-on markets.\n\nPerps have been hugely popular among crypto traders for years, largely through offshore platforms. The Trump administration's crypto-friendly regulatory environment has helped open the door for U.S. investors to access these markets domestically. The Commodity Futures Trading Commission greenlit the trading of equity perps on CFTC-registered exchanges on Nov. 3.\n\nThat same week, the Capital Markets Alliance, a group backed by Cboe Global Markets and Citadel Securities, sued the CFTC in federal court in Manhattan over its approval of single-stock perpetual futures. The group argued that these products should be legally classified as security-based swaps and fall under the jurisdiction of the Securities and Exchange Commission.\n\nAs AI enthusiasm competes for investor capital and markets look ahead to tighter monetary policy in 2027, Coinbase is positioning itself to make money from trading activity across asset classes, rather than relying on a crypto bull market. However, higher interest rates could also dampen investors' risk appetite.",
+  "fetchedAt": "2026-12-16T10:15:00.781Z",
+  "score": 90,
+  "sourceWeight": 88,
+  "tags": [
+    "AI",
+    "科技",
+    "全球",
+    "金融"
+  ],
+  "rank": 18,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "Coinbase 为美国客户推出股票永续期货，推动全天候交易",
+  "chineseSummary": "该平台已上市 55 只股票的永续期货，包括摩根大通、麦当劳、伯克希尔哈撒韦公司、英伟达和苹果公司。",
+  "chineseContent": "Coinbase 正在向其美国客户推出股票永续期货，这标志着其在超越传统加密货币交易方面又迈出了一步。\n\n该公司周二上市了 55 只股票的永久居民，包括摩根大通、麦当劳、伯克希尔哈撒韦、英伟达和苹果，以及道富 SPDR S&P 500 ETF (SPY) 和 Invesco QQQ Trust (QQQ)。\n\n永续合约是没有到期日的期货合约，允许交易者在不拥有标的证券的情况下推测资产价格。由于 Perps 使用杠杆和延长交易时间，该产品可能会为 Coinbase 创造利润丰厚的新收入来源。\n\nCoinbase 的新合约提供杠杆多头或空头敞口。该公司在博客文章中表示，他们每周 5 天、每天 24 小时进行交易，“因此投资者可以在传统交易时间之外对收益和其他影响市场走势的新闻做出反应，并保持敞口，而无需展期”。\n\nCoinbase 上列出的其他股票包括 Alphabet、亚马逊、AMD、美国银行、可口可乐、SpaceX 和特斯拉。\n\n该产品是 Coinbase 大力推动的一部分，旨在减少对加密货币交易量的依赖，并有可能增加每个客户的收入。它与该公司称为“Everything Exchange”的一项计划相关联，其中加密货币、股票、衍生品和其他金融产品都在同一屋檐下运作。\n\nKraken 和 Kalshi 今年也开始向美国交易者提供福利。\n\nCoinbase 的转变也是更广泛、持续的行业变革的一部分，其中加密原生平台正在扩展到传统金融，而成熟的金融交易所和金融科技则扩展到数字资产和永远在线的市场。\n\n多年来，Perps 在加密货币交易者中非常受欢迎，主要是通过离岸平台。特朗普政府对加密货币友好的监管环境为美国投资者进入国内这些市场打开了大门。 11 月 3 日，商品期货交易委员会批准在 CFTC 注册的交易所进行股票永续合约交易。\n\n同一周，由芝加哥期权交易所全球市场 (Cboe Global Markets) 和 Citadel 证券 (Citadel Securities) 支持的组织资本市场联盟 (Capital Markets Alliance) 在曼哈顿联邦法院起诉 CFTC，要求其批准单一股票永续期货。该组织认为，这些产品在法律上应归类为基于证券的掉期产品，并受美国证券交易委员会管辖。\n\n随着人工智能的热情争夺投资者的资本以及市场预期 2027 年货币政策收紧，Coinbase 将自己定位为从跨资产类别的交易活动中赚钱，而不是依赖加密货币牛市。然而，利率上升也可能抑制投资者的风险偏好。",
+  "whyItMatters": "这条信息属于财经市场信号，适合用于观察利率、汇率、股债商品、金融机构和宏观政策变化。",
+  "translationStatus": "translated"
+}

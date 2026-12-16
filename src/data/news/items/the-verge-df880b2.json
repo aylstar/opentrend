@@ -1,0 +1,24 @@
+{
+  "source": "The Verge",
+  "category": "ai-tech",
+  "originalTitle": "Bluesky gets an edit button",
+  "summary": "Bluesky is now testing a way to edit posts. The feature is available in beta, and you can access it from Settings > Beta features. The edit tool gives you five minutes to edit a post after you publish it. You can only correct text in the post. While you aren't able to edit images […]",
+  "url": "https://www.theverge.com/tech/1056900/bluesky-post-edit-button",
+  "publishedAt": "2026-12-15T19:15:36.000Z",
+  "id": "the-verge-df880b2",
+  "slug": "the-verge-df880b2",
+  "content": "Bluesky is now testing a way to edit posts. The feature is available in beta, and you can access it from Settings > Beta features. The edit tool gives you five minutes to edit a post after you publish it. You can only correct text in the post. While you aren’t able to edit images or video, you can edit alt text. The edit history on a post is also public, meaning you can check and compare edits with what’s live on the site. I turned on the edit feature for my account. After I published a post, I could access the “Edit post” feature from the three-dots menu, which also showed a countdown of how long I had to edit the post. Clicking “Edit Post” opened up a post composer for me to make changes. If you’re looking at a post that’s edited, you’ll see an “Edited” note on the post, and you can click that note to see the edit history. I also noticed that in a quote post, my original post had a note that said “Post was edited after being quoted.” [Image: https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-15-at-11.14.18-AM.png?quality=90&strip=all] Back in 2022, Twitter (before it was X) announced on April Fools’ Day that it was working on an edit button — a post that turned out not to be a joke a few days later when the company shared more details about the real feature.",
+  "fetchedAt": "2026-12-16T10:15:00.779Z",
+  "score": 72,
+  "sourceWeight": 80,
+  "tags": [
+    "产品"
+  ],
+  "rank": 20,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "Bluesky 获得编辑按钮",
+  "chineseSummary": "Bluesky 现在正在测试一种编辑帖子的方法。该功能已提供测试版，您可以从“设置”>“测试版功能”访问它。发布帖子后，编辑工具将给您五分钟的时间来编辑帖子。您只能更正帖子中的文字。虽然您无法编辑图像[...]",
+  "chineseContent": "Bluesky 现在正在测试一种编辑帖子的方法。该功能已提供测试版，您可以从“设置”>“测试版功能”访问它。发布帖子后，编辑工具将给您五分钟的时间来编辑帖子。您只能更正帖子中的文字。虽然您无法编辑图像或视频，但可以编辑替代文本。帖子的编辑历史记录也是公开的，这意味着您可以检查编辑内容并将其与网站上的实时内容进行比较。我为我的帐户打开了编辑功能。发布帖子后，我可以从三点菜单访问“编辑帖子”功能，该功能还显示了我必须编辑帖子的倒计时。单击“编辑帖子”会打开一个帖子编辑器供我进行更改。如果您正在查看已编辑的帖子，您会在该帖子上看到“已编辑”注释，并且可以单击该注释来查看编辑历史记录。我还注意到，在一个引用帖子中，我原来的帖子有一个注释，上面写着“帖子被引用后被编辑”。 [图片：https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-15-at-11.14.18-AM.png?quality=90&strip=all] 早在 2022 年，Twitter（之前是 X）在愚人节宣布它正在开发一个编辑按钮 - 事实证明这篇文章不是一个笑话几天后，该公司分享了有关真实功能的更多细节。",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}
