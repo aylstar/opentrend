@@ -1,0 +1,25 @@
+{
+  "source": "Hacker News",
+  "category": "ai-tech",
+  "originalTitle": "The end of Anna's Archive",
+  "summary": "2512 points · 616 comments",
+  "content": "Due to what appears to be an enforcement action, we are locked out of our servers. The volunteering team is fine, but without our servers or access to the data, we are unable to continue operations. This will likely be the end of Anna's Archive.\n\nOur data has for the most part been backed up by volunteers and a small number of companies. We will explore options to ensure its long-term preservation.\n\nAs for donations, we are for the most part locked out of those too. The donations each month were barely enough to keep the servers running. We have a small amount of savings, which we will deploy towards long-term preservation.\n\nUnfortunately, we won't be able to refund any donations. If some day we are able to continue, we will do our best to honor existing memberships. We understand this is incredibly frustrating, and we are very sorry.\n\nFor future official messages by Anna, we will leave you with her public key:\n\n-----BEGIN PGP PUBLIC KEY BLOCK----- &nbsp; xjMEAAAAABYJKwYBBAHaRw8BAQdALQ/QcjyTg8kjI3qpoudsCX+jwh5tl2ExBBm0 LgE9hHnNDkFubmEgQXJjaGl2aXN0wmEEExYIABMFAgAAAAAJENsxLDJ+WGBAAhsD AABppwEArVPP1JLxdnnahvHiiG6CpqnGdylqBDJ4YGwYcwP7Qk4BAIVFVYmd0aQg Yf6q+OhORfJN9w+ytvUQ/q3p2fSFweEL =keqc -----END PGP PUBLIC KEY BLOCK-----\n\nChain of official attestations: - pilimi.org => annas-archive.org - annas-archive.org => annas-archive.li - annas-archive.li => PGP public key and annas-archive.gl - annas-archive.gl => annas-archive.pk and annas-archive.gd The last full git tree of our source code can be found here: http://179.43.143.162/annas-archive-repo-2026-12-16.zip .\n\nPlease do not use the name Anna's Archive if you decide to host our code or data. Without any offical communications signed by the public key above, anyone claiming to be Anna's Archive is a fraudster.\n\nFrom the bottom of our heart, thank you for the support over the years. Together we made a huge difference in preservation of humanity's legacy. With our last bits of time and money, our volunteer team is dedicated to ensuring this effort won't go to waste.",
+  "url": "https://annas-archive.gl/",
+  "publishedAt": "2026-12-16T18:58:40.000Z",
+  "points": 2512,
+  "id": "hacker-news-18ccb52d",
+  "slug": "hacker-news-18ccb52d",
+  "fetchedAt": "2026-12-17T03:23:11.893Z",
+  "score": 80,
+  "sourceWeight": 86,
+  "tags": [
+    "科技"
+  ],
+  "rank": 2,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "安娜档案馆的终结",
+  "chineseSummary": "2512 分 · 616 条评论",
+  "chineseContent": "由于似乎是强制措施，我们被锁定在我们的服务器之外。志愿团队很好，但如果没有我们的服务器或数据访问权限，我们就无法继续运营。这很可能是安娜档案馆的终结。\n\n我们的数据大部分得到了志愿者和少数公司的支持。我们将探索确保其长期保存的选择。\n\n至于捐款，我们在很大程度上也被排除在外。每个月的捐款勉强够维持服务器的运行。我们有少量积蓄，将用于长期保存。\n\n不幸的是，我们无法退还任何捐款。如果有一天我们能够继续下去，我们将尽最大努力尊重现有的会员资格。我们知道这令人非常沮丧，我们非常抱歉。\n\n对于安娜未来的官方消息，我们将为您留下她的公钥：\n\n-----开始 PGP 公钥块-----   xjMEAAAAABYJKwYBBAHARw8BAQdALQ/QcjyTg8kjI3qpoudsCX+jwh5tl2ExBBm0 LgE9hHnNDkFubmEgQXJjaGl2aXN0wmEEExYIABMFAgAAAAAAJENsxLDJ+WGBAAhsD AABppwEArVPP1JLxdnnahvHiiG6CpqnGdylqBDJ4YGwYcwP7Qk4BAIVFVYmd0aQg Yf6q+OhORfJN9w+ytvUQ/q3p2fSFweEL =keqc -----结束 PGP 公钥块 -----\n\n官方证明链： - pilimi.org => annas-archive.org - annas-archive.org => annas-archive.li - annas-archive.li => PGP 公钥和 annas-archive.gl - annas-archive.gl => annas-archive.pk 和 annas-archive.gd 我们源代码的最后一个完整 git 树可以在这里找到： http://179.43.143.162/annas-archive-repo-2026-12-16.zip 。\n\n如果您决定托管我们的代码或数据，请不要使用 Anna's Archive 这个名称。如果没有上述公钥签署的任何官方通信，任何声称是安娜档案馆的人都是骗子。\n\n我们衷心感谢您多年来的支持。我们共同为保护人类遗产做出了巨大贡献。我们的志愿者团队将用我们最后的时间和金钱来确保我们的努力不会白费。",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

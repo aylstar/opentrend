@@ -1,0 +1,25 @@
+{
+  "source": "Hacker News",
+  "category": "ai-tech",
+  "originalTitle": "Upcoming Critical PHP Security Release",
+  "summary": "155 points · 91 comments",
+  "content": "The PHP security team announces upcoming security releases scheduled for Thursday, 17 December 2026, between 14:00 and 14:30 UTC.\n\nThese releases are part of PHP’s regular four-week release cycle and will address security vulnerabilities affecting all supported PHP versions. The highest severity is CRITICAL .\n\nThe issues rated CRITICAL require either non-default configuration or uncommon setups.\n\nUsers are strongly encouraged to prepare to upgrade promptly once the releases become available. Technical details and fixed version numbers will be published alongside the releases.\n\nThank you for helping us keep PHP secure.",
+  "url": "https://www.php.net/archive/2026.php",
+  "publishedAt": "2026-12-16T19:56:01.000Z",
+  "points": 155,
+  "id": "hacker-news-fea3bd8f",
+  "slug": "hacker-news-fea3bd8f",
+  "fetchedAt": "2026-12-17T03:23:11.893Z",
+  "score": 74,
+  "sourceWeight": 86,
+  "tags": [
+    "安全"
+  ],
+  "rank": 9,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "即将发布的关键 PHP 安全版本",
+  "chineseSummary": "155 分 · 91 条评论",
+  "chineseContent": "PHP 安全团队宣布即将于 UTC 时间 2026 年 12 月 17 日星期四 14:00 至 14:30 之间发布安全版本。\n\n这些版本是 PHP 为期 4 周的常规发布周期的一部分，将解决影响所有受支持 PHP 版本的安全漏洞。最高严重性是 CRITICAL 。\n\n评级为“严重”的问题需要非默认配置或不常见的设置。\n\n强烈建议用户在版本可用后立即准备升级。技术细节和固定版本号将与版本一起发布。\n\n感谢您帮助我们确保 PHP 的安全。",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

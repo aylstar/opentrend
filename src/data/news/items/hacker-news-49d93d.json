@@ -1,0 +1,25 @@
+{
+  "source": "Hacker News",
+  "category": "ai-tech",
+  "originalTitle": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+  "summary": "285 points · 124 comments",
+  "content": "Remote access, reimagined. UniFi Remote brings screen sharing, remote desktop, and our new hardware KVM into one seamless, license-free platform. Built into Site Manager, it extends UniFi from client device observability to direct management.",
+  "url": "https://blog.ui.com/article/introducing-unifi-remote",
+  "publishedAt": "2026-12-16T12:02:30.000Z",
+  "points": 285,
+  "id": "hacker-news-49d93d",
+  "slug": "hacker-news-49d93d",
+  "fetchedAt": "2026-12-17T03:23:11.894Z",
+  "score": 76,
+  "sourceWeight": 86,
+  "tags": [
+    "科技"
+  ],
+  "rank": 7,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "Ubiquiti 推出 UniFi Remote 和硬件 KVM",
+  "chineseSummary": "285 分 · 124 条评论",
+  "chineseContent": "远程访问，重新构想。 UniFi Remote 将屏幕共享、远程桌面和我们的新硬件 KVM 整合到一个无缝、免许可的平台中。它将 UniFi 内置于 Site Manager 中，将客户端设备的可观察性扩展到直接管理。",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

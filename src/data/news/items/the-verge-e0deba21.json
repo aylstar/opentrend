@@ -1,0 +1,27 @@
+{
+  "source": "The Verge",
+  "category": "ai-tech",
+  "originalTitle": "Google scraps plan to force schools to allow AI summaries to use search",
+  "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have […]",
+  "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+  "publishedAt": "2026-12-16T18:20:59.000Z",
+  "id": "the-verge-e0deba21",
+  "slug": "the-verge-e0deba21",
+  "content": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators “choose a version of Search that does not have AI Overviews, AI Mode, or Lens, but that includes the Web, Images, Videos, News, and Books tabs.” Parents will also get access to similar options for their kids’ accounts. As part of the settlement with the FTC, Google agreed to pay $1 billion to resolve claims it violated the Children’s Online Privacy Protection Act (COPPA) and deceptively rolled out its AI to minors without parents’ consent, an unnamed FTC official told Reuters, making it the largest COPPA settlement to date. The FTC confirmed the settlement amount in a blog post. “Google pushed its new and highly sensitive SI-powered chatbot onto children without obtaining their parents’ consent and then embedded an SI-feature into Google search without giving parents the option to use search free from SI,”bureau of consumer protection director Christopher Mufarrige said in a statement, using the abbreviation for President Donald Trump’s preferred term for AI, Super Intelligence. “Today’s historic settlement highlights the high price companies will pay when they try to take control away from parents about their children’s online interactions.” Google sparked immediate backlash last month when it announced that it would shut off access to Google Search in schools that turn off AI features for K-12 student accounts. The move prompted several major school districts to consider alternatives to Google’s ecosystem. Parents of school-aged kids from eight states filed a class action lawsuit seeking to get Google to purge Gemini AI from its education products. And several lawmakers sent letters to Google and federal enforcers pushing back on the policy and urging investigation. Phillips initially told The New York Times that, “Search and AI are deeply integrated.” Common Sense Media Founder and CEO Jim Steyer called the settlement “a major victory for kids and schools.” New York City Public Schools Chancellor Kamar Samuels called it “a testament to our advocacy,” and said he hopes “tech companies like Google will work with us going forward to ensure that technology enhances rather than diminishes the educational experience.” Matthew Bergman, founding attorney of the Social Media Victims Law Center representing parents in the class action, said that while the settlement “is an important step forward, it does not erase Google’s prior conduct or resolve the broader concerns raised in the litigation.” Google says it still believes AI can play a valuable role in education, and it will still offer options like “Guided Learning in Search,” which walks through learning problems rather than directly providing a final answer, though these features can be turned off. Update, December 16th: Added statements from FTC, NYC Public Schools chancellor, and Matthew Bergman.",
+  "fetchedAt": "2026-12-17T03:23:11.896Z",
+  "score": 82,
+  "sourceWeight": 80,
+  "tags": [
+    "AI",
+    "全球",
+    "金融",
+    "产品"
+  ],
+  "rank": 1,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "谷歌放弃了强迫学校允许 AI 摘要使用搜索的计划",
+  "chineseSummary": "在与联邦贸易委员会 (FTC) 达成的和解协议中，谷歌改变了要求在面向学校的产品中提供人工智能概述和其他功能的政策。周三，谷歌副总裁兼教育部总经理克里斯·菲利普斯 (Chris Phillips) 在一篇博文中写道，谷歌很快就会让学校管理人员“选择一个没有 […]",
+  "chineseContent": "在与联邦贸易委员会 (FTC) 达成的和解协议中，谷歌改变了要求在面向学校的产品中提供人工智能概述和其他功能的政策。周三，谷歌副总裁兼教育部总经理克里斯·菲利普斯(Chris Phillips)在一篇博文中写道，谷歌很快将让学校管理人员“选择一个没有人工智能概述、人工智能模式或镜头的搜索版本，但包括网络、图像、视频、新闻和图书选项卡。”家长还可以为孩子的帐户提供类似的选项。一位不愿透露姓名的 FTC 官员告诉路透社，作为与 FTC 和解协议的一部分，谷歌同意支付 10 亿美元，以解决其违反《儿童在线隐私保护法》(COPPA) 并在未经父母同意的情况下向未成年人欺骗性推出人工智能的指控，这使其成为迄今为止最大的 COPPA 和解协议。联邦贸易委员会在一篇博客文章中确认了和解金额。消费者保护局局长克里斯托弗·穆法里奇 (Christopher Mufarrige) 在一份声明中表示：“谷歌在未征得父母同意的情况下，将其高度敏感的 SI 驱动的新型聊天机器人推向儿童，然后将 SI 功能嵌入到谷歌搜索中，而家长却没有选择使用不受 SI 影响的搜索。”该声明使用了唐纳德·特朗普总统首选的人工智能术语“超级智能”的缩写。 “今天的历史性和解凸显出，当公司试图夺走父母对孩子在线互动的控制权时，他们将付出高昂的代价。”上个月，谷歌宣布将关闭那些关闭 K-12 学生账户人工智能功能的学校对谷歌搜索的访问，立即引发强烈反对。此举促使几个主要学区考虑谷歌生态系统的替代方案。来自八个州的学龄儿童家长提起集体诉讼",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

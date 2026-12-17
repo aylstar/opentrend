@@ -1,0 +1,27 @@
+{
+  "source": "Hacker News",
+  "category": "ai-tech",
+  "originalTitle": "Allstate has been attacked almost continuously by AI tools",
+  "summary": "437 points · 336 comments",
+  "content": "437 points · 336 comments",
+  "url": "https://www.allstate.com/serviceupdate",
+  "publishedAt": "2026-12-16T16:22:03.000Z",
+  "points": 437,
+  "id": "hacker-news-a927ecc0",
+  "slug": "hacker-news-a927ecc0",
+  "fetchedAt": "2026-12-17T03:23:11.893Z",
+  "score": 77,
+  "sourceWeight": 86,
+  "tags": [
+    "AI",
+    "全球",
+    "产品"
+  ],
+  "rank": 6,
+  "contentStatus": "fetch-failed",
+  "chineseTitle": "Allstate 几乎不断受到 AI 工具的攻击",
+  "chineseSummary": "437 分 · 336 条评论",
+  "chineseContent": "437 分 · 336 条评论",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

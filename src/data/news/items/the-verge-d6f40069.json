@@ -1,0 +1,25 @@
+{
+  "source": "The Verge",
+  "category": "ai-tech",
+  "originalTitle": "You can talk to Muse on Meta’s AI smart glasses now",
+  "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for […]",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+  "publishedAt": "2026-12-16T18:30:00.000Z",
+  "id": "the-verge-d6f40069",
+  "slug": "the-verge-d6f40069",
+  "content": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse’s name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you’re shopping, asking for the next step on a travel itinerary you gave Muse, or telling the AI to add an event you spot on a flyer to your calendar. You can continue your conversations and tasks with Muse across different devices, like asking Muse to edit a document from your glasses and checking its changes on your phone. Meta says the beta is “starting with a focused set of experiences,” so there are some features that aren’t supported yet, including some music integrations, Live AI, autocapture, and navigation experiences. You can switch between Muse and Meta AI in your glasses settings if you need one of those features, but you can only have one of the AI assistants active at a time. The Verge’s Victoria Song found the current Muse Spark AI model powering the Ray-Ban Meta Audio is alright for basic queries and tasks like setting reminders, but often gets confused by more complex commands. The fully-fledged Muse agent may be better at handling complicated or multi-step tasks, but we’ll have to try it out to see how much of an improvement it offers. In our earlier test runs with Muse, it was able to clear out emails and handle shopping requests, although the amount of data it can access has raised privacy concerns. The Muse beta will be available on Meta Glasses, Ray-Ban Meta (Gen 3), Ray-Ban Meta (Gen 2), Ray-Ban Meta Audio, Oakley Meta HSTN, Oakley Meta Vanguard.",
+  "fetchedAt": "2026-12-17T03:23:11.896Z",
+  "score": 72,
+  "sourceWeight": 80,
+  "tags": [
+    "AI",
+    "全球"
+  ],
+  "rank": 18,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "现在你可以通过 Meta 的 AI 智能眼镜与 Muse 对话",
+  "chineseSummary": "Meta 开始在美国的 AI 智能眼镜上推出 Muse，作为测试版功能，用户可以用 Muse 的名字唤醒眼镜。 Meta 表示，您可以在兼容的眼镜上使用它来执行诸如为购物时看到的东西设置销售提醒、询问 [...]",
+  "chineseContent": "Meta 开始在美国的 AI 智能眼镜上推出 Muse，作为测试版功能，用户可以用 Muse 的名字唤醒眼镜。 Meta 表示，你可以在兼容的眼镜上使用它，例如为你在购物时看到的东西设置销售提醒，询问你给 Muse 的旅行行程的下一步，或者告诉人工智能将你在传单上发现的事件添加到你的日历中。您可以在不同设备上继续与 Muse 进行对话和执行任务，例如要求 Muse 通过眼镜编辑文档并在手机上检查其更改。 Meta 表示，测试版“从一组集中的体验开始”，因此尚不支持一些功能，包括一些音乐集成、Live AI、自动捕捉和导航体验。如果您需要其中一项功能，您可以在眼镜设置中在 Muse 和 Meta AI 之间切换，但一次只能激活其中一个 AI 助手。 The Verge 的 Victoria Song 发现，当前为 Ray-Ban Meta Audio 提供支持的 Muse Spark AI 模型对于基本查询和设置提醒等任务来说还可以，但经常会被更复杂的命令搞糊涂。成熟的 Muse 代理可能更擅长处理复杂或多步骤的任务，但我们必须尝试一下，看看它能提供多少改进。在我们之前对 Muse 进行的测试中，它能够清除电子邮件并处理购物请求，尽管它可以访问的数据量引起了隐私问题。 Muse Beta 版将在 Meta Glasses、Ray-Ban Meta (Gen 3)、Ray-Ban Meta (Gen 2)、Ray-Ban Meta Audio、Oakley Meta HSTN、Oakley Meta Vanguard 上提供。",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

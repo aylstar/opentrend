@@ -1,0 +1,25 @@
+{
+  "source": "Financial Times",
+  "category": "finance",
+  "originalTitle": "Top Fed official warns of threat to financial stability from AI boom",
+  "summary": "Vice-chair for supervision highlights concerns over increasingly opaque financing underpinning data centre build-out",
+  "url": "https://www.ft.com/content/23ab4256-96d2-4321-b0ef-de661412e14e?syn-25a6b1a6=1",
+  "publishedAt": "2026-12-16T21:01:39.000Z",
+  "id": "financial-times-a456e72d",
+  "slug": "financial-times-a456e72d",
+  "content": "Vice-chair for supervision highlights concerns over increasingly opaque financing underpinning data centre build-out",
+  "fetchedAt": "2026-12-17T03:23:11.900Z",
+  "score": 90,
+  "sourceWeight": 93,
+  "tags": [
+    "AI",
+    "金融"
+  ],
+  "rank": 16,
+  "contentStatus": "fetch-failed",
+  "chineseTitle": "美联储高级官员警告 AI 繁荣对金融稳定构成威胁",
+  "chineseSummary": "监管副主席强调了对支撑数据中心建设的融资日益不透明的担忧",
+  "chineseContent": "监管副主席强调了对支撑数据中心建设的融资日益不透明的担忧",
+  "whyItMatters": "这条信息属于财经市场信号，适合用于观察利率、汇率、股债商品、金融机构和宏观政策变化。",
+  "translationStatus": "translated"
+}

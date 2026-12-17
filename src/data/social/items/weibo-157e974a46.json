@@ -1,0 +1,21 @@
+{
+  "id": "weibo-157e974a46",
+  "slug": "weibo-羊年春晚官宣",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 1,
+  "title": "羊年春晚官宣",
+  "summary": "微博热榜第 1 位：羊年春晚官宣。",
+  "url": "https://s.weibo.com/weibo?q=%E7%BE%8A%E5%B9%B4%E6%98%A5%E6%99%9A%E5%AE%98%E5%AE%A3",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-17T03:07:39.347Z",
+  "fetchedAt": "2026-12-17T03:24:14.127Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

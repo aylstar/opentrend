@@ -1,0 +1,26 @@
+{
+  "source": "Financial Times",
+  "category": "finance",
+  "originalTitle": "Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade",
+  "summary": "Ships suffer one of the heaviest weeks of attacks since US and Israel launched the latest war",
+  "url": "https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1",
+  "publishedAt": "2026-12-16T16:36:33.000Z",
+  "id": "financial-times-de101214",
+  "slug": "financial-times-de101214",
+  "content": "Ships suffer one of the heaviest weeks of attacks since US and Israel launched the latest war",
+  "fetchedAt": "2026-12-17T03:23:11.900Z",
+  "score": 90,
+  "sourceWeight": 93,
+  "tags": [
+    "全球",
+    "财经",
+    "产品"
+  ],
+  "rank": 15,
+  "contentStatus": "fetch-failed",
+  "chineseTitle": "伊朗加大对霍尔木兹海峡附近油轮的攻击力度，以挤压石油贸易",
+  "chineseSummary": "自美国和以色列发动最新战争以来，船只遭受最严重的袭击之一",
+  "chineseContent": "自美国和以色列发动最新战争以来，船只遭受最严重的袭击之一",
+  "whyItMatters": "这条信息属于财经市场信号，适合用于观察利率、汇率、股债商品、金融机构和宏观政策变化。",
+  "translationStatus": "translated"
+}
