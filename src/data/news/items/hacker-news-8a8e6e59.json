@@ -1,0 +1,25 @@
+{
+  "source": "Hacker News",
+  "category": "ai-tech",
+  "originalTitle": "Internet Friends",
+  "summary": "1971 points · 406 comments",
+  "content": "Related: Reflections on xkcd's “Internet Friends” - https://news.ycombinator.com/item?id=50931374",
+  "url": "https://xkcd.com/3338/",
+  "publishedAt": "2026-12-16T18:53:47.000Z",
+  "points": 1971,
+  "id": "hacker-news-8a8e6e59",
+  "slug": "hacker-news-8a8e6e59",
+  "fetchedAt": "2026-12-18T02:32:42.934Z",
+  "score": 74,
+  "sourceWeight": 86,
+  "tags": [
+    "科技"
+  ],
+  "rank": 5,
+  "contentStatus": "summary-fallback",
+  "chineseTitle": "网友",
+  "chineseSummary": "1971 分 · 406 条评论",
+  "chineseContent": "相关：对xkcd“网友”的反思 - https://news.ycombinator.com/item?id=50931374",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

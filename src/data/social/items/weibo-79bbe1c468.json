@@ -1,0 +1,21 @@
+{
+  "id": "weibo-79bbe1c468",
+  "slug": "weibo-复联5退票率",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 8,
+  "title": "复联5退票率",
+  "summary": "微博热榜第 8 位：复联5退票率。",
+  "url": "https://s.weibo.com/weibo?q=%E5%A4%8D%E8%81%945%E9%80%80%E7%A5%A8%E7%8E%87",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-18T02:17:32.697Z",
+  "fetchedAt": "2026-12-18T02:34:28.674Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

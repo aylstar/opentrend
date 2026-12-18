@@ -8,12 +8,12 @@
   "language": "TypeScript",
   "githubUrl": "https://github.com/MiniMax-AI/minimax-code",
   "docsUrl": "https://code.minimax.cn/about",
-  "stars": 3698,
-  "forks": 439,
-  "openIssues": 247,
+  "stars": 3769,
+  "forks": 442,
+  "openIssues": 251,
   "license": "MIT",
   "pushedAt": "2026-12-12T13:53:22Z",
-  "updatedAt": "2026-12-17T03:14:05Z",
+  "updatedAt": "2026-12-18T02:16:34Z",
   "createdAt": "2026-06-01T12:39:40Z",
   "archived": false,
   "trendWindows": [
@@ -31,14 +31,14 @@
   ],
   "recommendation": 2.5,
   "readmeExcerpt": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/assets/wordmark-dark.svg\">\n    <source media=\"(prefers-color-scheme: light)\" srcset=\"docs/assets/wordmark-light.svg\">\n    <img src=\"docs/assets/wordmark-light.svg\" alt=\"MiniMax Code\" width=\"760\">\n  </picture>\n</p>\n\n<h1 align=\"center\">MiniMax Code</h1>\n<p align=\"center\">Open-source agentic coding harness and local runtime — terminal TUI, headless CLI, TypeScript &amp; Python SDKs, ACP server, and the Bunny multi-workline coordinator.</p>\n<p align=\"center\">\n  <a href=\"https://code.minimax.io/about\"><strong>Download MCode</strong></a> ·\n  <a href=\"#quick-start\"><strong>Install CLI</strong></a> ·\n  <a href=\"#technical-report\">Technical Report</a> ·\n  <a href=\"#core-capabilities\">Capabilities</a> ·\n  <a href=\"#programmatic-surfaces-cli-sdks-and-acp\">SDKs &amp; ACP</a> ·\n  <a href=\"#bunny-coordinator-preview\">Bunny (Preview)</a> ·\n  <a href=\"docs/README.md\">Documentation</a> ·\n  <a href=\"CONTRIBUTING.md\">Contributing</a>\n</p>\n<p align=\"center\"><strong>English</strong> · <a href=\"README_ZH.md\">简体中文</a></p>\n<p align=\"center\">\n  <a href=\"https://code.minimax.io/about\"><img src=\"docs/assets/download.svg\" alt=\"Download MiniMax Code: macOS, Windows, and CLI\"></a>\n  <a href=\"https://arxiv.org/abs/2612.13801\"><img src=\"docs/assets/arxiv.svg\" alt=\"arXiv: 2612.13801\"></a>\n  <img src=\"docs/assets/source-preview.svg\" alt=\"Source preview\">\n  <img src=\"docs/assets/node.svg\" alt=\"Compatibility: Node.js 22.19+, 24.2+, 25, and 26\">\n  <a href=\"LICENSE-STATUS.md\"><img src=\"docs/assets/license.svg\" alt=\"First-party default license: MIT\"></a>\n</p>\n\n**MiniMax Code (`mcode`, v0.8.5)** pairs an interactive terminal coding agent with an in-process agentic runtime. Use it with a MiniMax account / Token Plan or bring your own API key across OpenAI, Anthropic, and Google Gemini protocols—from an interactive terminal, CI pipelines, Node.js and Python applications, or Agent Client Protocol (ACP) editors.\n\n| Pillar | What ships in this repository |\n| --- | --- |\n| **Bunny Coordinator (Preview)** | Long-lived \"AI Chief\" main conversation backed by a SQLite working-state ledger, segment compaction, parallel **Spaces** (`/space`), delegated **Assignments**, and a deliverable browser (`/library`). |\n| **PTC & Context Engineering** | Default-on QuickJS WebAssembly tool orchestration (`run_code`), session `store` / `load`, reusable scripts, and cache-friendly auto-compaction that preserves working commands and dead ends. |\n| **Multi-Surface Runtime** | Interactive terminal TUI (`mcode`), headless CI runner (`mcode exec` & `exec review`), official [TypeScript](packages/code-sdk/README.md) & [Python](packages/code-sdk-python/README.md) SDKs, and [ACP](packages/code-acp/README.md) editor server. |\n| **Open Models, MCP & Sandbox** | MiniMax Token Plan or 4-protocol BYOK (OpenAI, Anthropic, Gemini), multimodal media budgeting, remote MCP OAuth + `tool_search`, Plugin V1 + Hooks, headless Chrome `run_sc",
-  "generatedAt": "2026-12-17T03:22:53.334Z",
+  "generatedAt": "2026-12-18T02:32:24.401Z",
   "analysis": {
     "oneLine": "minimax-code 是一个面向个人私有 AI 助手的开源项目，适合用于把个人知识、工具调用和 AI 能力组织成可自主管理的工作入口。",
     "problem": "个人和小团队在使用 AI 时，往往面临数据分散、工具链割裂、隐私不可控和工作流难沉淀的问题",
     "audience": "重视隐私的个人用户、AI 工具重度使用者、希望自建 AI 工作台的小团队",
     "detailParagraphs": [
       "minimax-code 更准确地说是一个面向个人私有 AI 助手的开源项目，而不是一个只因为短期热度上榜的仓库。对国内用户来说，判断重点不应停留在 README 的自我描述，而要看它是否能解决一个真实、可复用、可持续维护的工作流问题：个人和小团队在使用 AI 时，往往面临数据分散、工具链割裂、隐私不可控和工作流难沉淀的问题。",
-      "如果把它放进实际使用场景，minimax-code 的价值主要来自把个人知识、工具调用和 AI 能力组织成可自主管理的工作入口。当前 Star 约 3,698，说明它已经具备一定社区关注度，但商业用户更需要继续验证三件事：是否能嵌入现有业务流程，是否能由团队基于 TypeScript 技术栈持续维护，以及是否能形成稳定交付而不是一次性 Demo。",
+      "如果把它放进实际使用场景，minimax-code 的价值主要来自把个人知识、工具调用和 AI 能力组织成可自主管理的工作入口。当前 Star 约 3,769，说明它已经具备一定社区关注度，但商业用户更需要继续验证三件事：是否能嵌入现有业务流程，是否能由团队基于 TypeScript 技术栈持续维护，以及是否能形成稳定交付而不是一次性 Demo。",
       "从商业化和私有化角度看，价值不在“又一个聊天界面”，而在能否把私有数据、任务流程和工具调用沉淀为稳定入口；若部署体验足够顺滑，可以包装成私有 AI 助手或企业内部效率工作台。应重点核对本地模型或外部模型依赖、数据存储位置、权限控制、插件/工具调用边界，以及是否支持 Docker 或服务器长期运行。当前最需要警惕的是：风险集中在隐私承诺是否有工程实现支撑、AI 能力是否依赖海外服务、长期维护是否稳定，以及普通用户部署门槛是否过高。因此建议先用一个小范围真实任务做部署测试，再决定它适合作为内部工具、客户方案组件，还是仅作为趋势观察样本。"
     ],
     "scenarios": [

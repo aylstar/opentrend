@@ -1,0 +1,25 @@
+{
+  "source": "Hacker News",
+  "category": "ai-tech",
+  "originalTitle": "Own Your Phone",
+  "summary": "1755 points · 508 comments",
+  "content": "Bank, public services and identity applications are excluding non-factory systems, restricting how we can use OUR phone",
+  "url": "https://www.ownyourphone.org/",
+  "publishedAt": "2026-12-16T19:58:25.000Z",
+  "points": 1755,
+  "id": "hacker-news-5e53c016",
+  "slug": "hacker-news-5e53c016",
+  "fetchedAt": "2026-12-18T02:32:42.935Z",
+  "score": 74,
+  "sourceWeight": 86,
+  "tags": [
+    "科技"
+  ],
+  "rank": 7,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "拥有你的手机",
+  "chineseSummary": "1755 分 · 508 条评论",
+  "chineseContent": "银行、公共服务和身份应用程序不包括非工厂系统，限制了我们如何使用我们的手机",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

@@ -1,0 +1,25 @@
+{
+  "source": "The Verge",
+  "category": "ai-tech",
+  "originalTitle": "Googlebooks are getting a new Apps Lab for running Linux apps",
+  "summary": "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we tested several Googlebooks earlier this year, I found running Linux apps in the Terminal app awkward and laggy. Apps Lab […]",
+  "url": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
+  "publishedAt": "2026-12-17T22:00:03.000Z",
+  "id": "the-verge-cdd748f0",
+  "slug": "the-verge-cdd748f0",
+  "content": "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we tested several Googlebooks earlier this year, I found running Linux apps in the Terminal app awkward and laggy. Apps Lab offers an alternative to that, with several much-needed features, including support for hardware GPU acceleration, Files app integration, clipboard integration for text and images, drag-and-drop between Android and Linux apps, webcam support up to 1080p, audio and microphone support, screen sharing, printing, and browser link handoff. Google says Apps Lab will also soon support USB device passthrough so you can connect things like microcontrollers and 3D printers to Linux apps. [Image: https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/googlebook-apps-lab-gimp-window.webp?quality=90&strip=all] Apps Lab automatically handles the full Debian 13 setup process when you launch it. You can install desktop Linux apps from its built-in app catalog or directly from .deb packages you downloaded manually. Apps Lab also has its own built-in terminal “with full apt and sudo access for installing CLI toolchains, language runtimes, or Debian packages outside the catalog.” Linux apps you run through Apps Lab are isolated from Android apps through Android’s app sandbox, and Google says it also “adds basic per-app process isolation between Linux apps themselves.” [Image: https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/googlebook-apps-lab-catalog.webp?quality=90&strip=all] Google specifies in its announcement that Apps Lab isn’t replacing the Terminal app, which it’s still planning to continue adding features to. It sees the two apps as serving different purposes, with Apps Lab for running everyday desktop Linux apps and the Linux virtual machine in the Terminal app for developer tasks. Apps Lab is available now on Intel and Qualcomm Googlebooks through the Googlebook Labs section in the Settings app. Google says Linux app compatibility will depend on your Googlebook’s CPU: “Apps Lab runs Linux apps natively without a CPU translation layer, so only apps compiled for your Googlebook’s chipset architecture (x86_64 on Intel models or ARM64 on Snapdragon/Arm models) will work.”",
+  "fetchedAt": "2026-12-18T02:32:42.938Z",
+  "score": 72,
+  "sourceWeight": 80,
+  "tags": [
+    "科技",
+    "全球"
+  ],
+  "rank": 18,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "Googlebooks 正在建立一个新的应用程序实验室来运行 Linux 应用程序",
+  "chineseSummary": "Googlebooks 刚刚获得了新 Apps Lab 功能的早期预览，该功能允许您在自己的窗口中与本机 Android 应用程序一起运行 Linux 应用程序，而不是通过终端应用程序。当我们今年早些时候测试几本 Googlebook 时，我发现在终端应用程序中运行 Linux 应用程序很笨拙且缓慢。应用实验室 [...]",
+  "chineseContent": "Googlebooks 刚刚获得了新 Apps Lab 功能的早期预览，该功能允许您在自己的窗口中与本机 Android 应用程序一起运行 Linux 应用程序，而不是通过终端应用程序。当我们今年早些时候测试几本 Googlebook 时，我发现在终端应用程序中运行 Linux 应用程序很笨拙且缓慢。 Apps Lab 提供了一种替代方案，具有多种急需的功能，包括对硬件 GPU 加速的支持、文件应用程序集成、文本和图像的剪贴板集成、Android 和 Linux 应用程序之间的拖放、高达 1080p 的网络摄像头支持、音频和麦克风支持、屏幕共享、打印和浏览器链接切换。谷歌表示，Apps Lab 还将很快支持 USB 设备直通，这样您就可以将微控制器和 3D 打印机等设备连接到 Linux 应用程序。 [图片：https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/googlebook-apps-lab-gimp-window.webp?quality=90&strip=all] Apps Lab 在您启动时会自动处理完整的 Debian 13 设置过程。您可以从其内置应用程序目录或直接从手动下载的 .deb 软件包安装桌面 Linux 应用程序。 Apps Lab 还拥有自己的内置终端，“具有完整的 apt 和 sudo 访问权限，可以在目录外安装 CLI 工具链、语言运行时或 Debian 软件包”。您通过Apps Lab运行的Linux应用程序通过Android的应用程序沙箱与Android应用程序隔离，谷歌表示它还“在Linux应用程序本身之间添加了基本的每应用程序进程隔离”。 [图片：https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/googlebook-apps-lab-catalog.webp?quality=90&strip=all] Google 在其公告中指出，Apps Lab 不会取代 Terminal 应用程序，但仍计划继续向其添加功能。它将这两个应用程序视为服务",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

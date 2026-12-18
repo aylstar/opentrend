@@ -1,0 +1,26 @@
+{
+  "source": "Product Hunt",
+  "category": "ai-tech",
+  "originalTitle": "Metergraph Fine Tuned Models",
+  "summary": "Fine-tune open-weight models on your production traces Discussion | Link",
+  "url": "https://www.producthunt.com/products/metergraph",
+  "publishedAt": "2026-12-17T01:31:27.000Z",
+  "id": "product-hunt-81085887",
+  "slug": "product-hunt-81085887",
+  "content": "Fine-tune open-weight models on your production traces Discussion | Link",
+  "fetchedAt": "2026-12-18T02:32:42.935Z",
+  "score": 73,
+  "sourceWeight": 84,
+  "tags": [
+    "AI",
+    "全球",
+    "产品"
+  ],
+  "rank": 9,
+  "contentStatus": "fetch-failed",
+  "chineseTitle": "Metergraph 微调模型",
+  "chineseSummary": "根据您的生产轨迹微调开放重量模型关联",
+  "chineseContent": "根据您的生产轨迹微调开放重量模型关联",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

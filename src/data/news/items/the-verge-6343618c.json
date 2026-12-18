@@ -1,0 +1,25 @@
+{
+  "source": "The Verge",
+  "category": "ai-tech",
+  "originalTitle": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+  "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels, website banners, and push notifications claiming it will […]",
+  "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
+  "publishedAt": "2026-12-17T23:52:44.000Z",
+  "id": "the-verge-6343618c",
+  "slug": "the-verge-6343618c",
+  "content": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate “last mile deliveries” by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels, website banners, and push notifications claiming it will add up to $5 per order for New Yorkers. The bill is backed by Mayor Zohran Mamdani, who’s expected to sign it into law, as well as labor groups like the Teamsters. It will put new restrictions on delivery practices at Amazon and other companies, with new limits on how they can influence the operation of third-party contractors. As Bloomberg notes, the bill bars companies from controlling delivery routes for independent contractors or delivery providers, or “hiring, firing and disciplining their employees.” Otherwise, they could hire last-mile delivery workers directly, or use other providers like UPS. The Delivery Protection Act also requires companies to get a license to operate last-mile delivery facilities and provide safety training for their delivery employees. It also says whichever company controls how last-mile delivery is performed will also be responsible for addressing safety issues for those deliveries, rather than deferring responsibility to subcontractors.",
+  "fetchedAt": "2026-12-18T02:32:42.938Z",
+  "score": 72,
+  "sourceWeight": 80,
+  "tags": [
+    "科技",
+    "全球"
+  ],
+  "rank": 16,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "纽约市通过《送货保护法》，限制亚马逊的第三方送货",
+  "chineseSummary": "纽约市议会周四批准了《送货保护法案》，《纽约时报》称该法案使其成为美国第一个监管亚马逊和其他公司“最后一英里送货”的城市。几周来，亚马逊一直反对该法案，其运输标签、网站横幅和推送通知声称它将[...]",
+  "chineseContent": "纽约市议会周四批准了《送货保护法案》，《纽约时报》称该法案使其成为美国第一个监管亚马逊和其他公司“最后一英里送货”的城市。数周以来，亚马逊一直反对该法案，其运输标签、网站横幅和推送通知声称，纽约人每份订单的费用将增加 5 美元。该法案得到了市长佐兰·马姆达尼 (Zohran Mamdani) 以及卡车司机工会 (Teamsters) 等劳工组织的支持，预计他将签署成为法律。它将对亚马逊和其他公司的送货行为施加新的限制，并对他们如何影响第三方承包商的运营施加新的限制。正如彭博社指出的那样，该法案禁止公司控制独立承包商或送货提供商的送货路线，或“雇用、解雇和惩罚其员工”。否则，他们可以直接雇用最后一英里的送货人员，或使用 UPS 等其他提供商。 《送货保护法》还要求公司获得运营最后一英里送货设施的许可证，并为其送货员工提供安全培训。它还表示，无论哪家公司控制最后一英里的交付方式，也将负责解决这些交付的安全问题，而不是将责任推给分包商。",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

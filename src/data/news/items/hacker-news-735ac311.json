@@ -1,0 +1,25 @@
+{
+  "source": "Hacker News",
+  "category": "ai-tech",
+  "originalTitle": "Ask HN: Google disabled my company's billing mail out of the blue",
+  "summary": "640 points · 242 comments",
+  "content": "Hey, Long time lurker here. I simply don't know where to ask for advice. My company's billing email, where ALL subscriptions and bills land, got disabled out of the blue by google. I can't login because of the broken SMS loop so I can't appeal. Called google one from my recovery email and it didn't work. Already filed a BBB complaint but they give me copy paste answers to use the recovery tool. I cannot access multiple accounts that I accessed through oauth (foolish, I know, but I never expected a ban), can't cancel some very expensive subscription and can't receive any bills per mail. This account was subscribed to Gemini (google one or whatever they call it). Words can't describe in how difficult of a spot I'm now in. There are multiple accounts I can't reach, with subscriptions that keep charging me, etc. Does anyone have any advice? I'm honestly baffled that this is even possible and that this is still happening even after the recent high profile case on X Is google taking any measures to prevent this from happening to people? Why is it linked to Gemini accounts? Edit: before you ask me why I used a standart account for business; I was broke when I started this. I have workspace accounts for everything else now, but kept this out of handyness",
+  "url": "https://news.ycombinator.com/item?id=50936177",
+  "publishedAt": "2026-12-17T14:24:41.000Z",
+  "points": 640,
+  "id": "hacker-news-735ac311",
+  "slug": "hacker-news-735ac311",
+  "fetchedAt": "2026-12-18T02:32:42.935Z",
+  "score": 80,
+  "sourceWeight": 86,
+  "tags": [
+    "科技"
+  ],
+  "rank": 1,
+  "contentStatus": "source-fulltext",
+  "chineseTitle": "询问 HN：Google 突然禁用了我公司的结算邮件",
+  "chineseSummary": "640 分 · 242 条评论",
+  "chineseContent": "嘿嘿，在这里潜伏好久了。我根本不知道该去哪里寻求建议。我公司的账单电子邮件（所有订阅和账单都存放在该电子邮件中）突然被谷歌禁用。由于短信循环中断，我无法登录，因此无法上诉。从我的恢复电子邮件中给谷歌打电话，但没有成功。已经提交了 BBB 投诉，但他们给了我复制粘贴答案以使用恢复工具。我无法访问通过 oauth 访问的多个帐户（我知道这很愚蠢，但我从未预料到会被禁止），无法取消一些非常昂贵的订阅，也无法收到每封邮件的任何账单。该帐户已订阅 Gemini（谷歌一个或他们所说的任何名称）。言语无法描述我现在所处的困境。有多个帐户我无法访问，订阅不断向我收费等等。有人有什么建议吗？老实说，我很困惑，这甚至是可能的，而且即使在最近 X 上备受瞩目的案件之后，这种情况仍然发生。谷歌是否采取了任何措施来防止这种情况发生在人们身上？为什么它与 Gemini 帐户关联？编辑：在你问我为什么我使用标准帐户进行业务之前；当我开始做这个的时候我已经破产了。我现在有工作区帐户来处理其他所有事情，但不方便使用它",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}
