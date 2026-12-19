@@ -1,0 +1,25 @@
+{
+  "source": "Hacker News",
+  "category": "ai-tech",
+  "originalTitle": "Ask HN: What is the point of LICENCE in the AI age?",
+  "summary": "148 points · 224 comments",
+  "content": "If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding. From a society and legal standpoint, why should anyone respect any licence any more?",
+  "url": "https://news.ycombinator.com/item?id=50954030",
+  "publishedAt": "2026-12-18T16:59:32.000Z",
+  "points": 148,
+  "id": "hacker-news-73760511",
+  "slug": "hacker-news-73760511",
+  "fetchedAt": "2026-12-19T02:24:51.536Z",
+  "score": 74,
+  "sourceWeight": 86,
+  "tags": [
+    "AI"
+  ],
+  "rank": 11,
+  "contentStatus": "summary-fallback",
+  "chineseTitle": "问 HN：AI 时代 LICENSE 的意义是什么？",
+  "chineseSummary": "148 分 · 224 条评论",
+  "chineseContent": "如果每个人都在使用人工智能，并且假设几乎每个实验室都在公然摄取人类产生的知识（数据、艺术、代码等）许可证。从社会和法律的角度来看，为什么有人应该再尊重任何许可证？",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "weibo-c56a4a0f89",
+  "slug": "weibo-泡泡玛特-星星人",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 8,
+  "title": "泡泡玛特 星星人",
+  "summary": "微博热榜第 8 位：泡泡玛特 星星人。",
+  "url": "https://s.weibo.com/weibo?q=%E6%B3%A1%E6%B3%A1%E7%8E%9B%E7%89%B9%20%E6%98%9F%E6%98%9F%E4%BA%BA",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-19T01:52:15.501Z",
+  "fetchedAt": "2026-12-19T02:25:35.484Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

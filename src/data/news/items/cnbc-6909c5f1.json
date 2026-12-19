@@ -1,0 +1,25 @@
+{
+  "source": "CNBC",
+  "category": "finance",
+  "originalTitle": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
+  "summary": "",
+  "url": "https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html",
+  "publishedAt": "2026-12-18T15:15:23.000Z",
+  "id": "cnbc-6909c5f1",
+  "slug": "cnbc-6909c5f1",
+  "content": "Two days ago, the S&P 500 was less than a half-percent away from going negative on the year.\n\nIf that happens, it would be the only year in which the index made at least 28 new all-time highs and ended in the red – other than 1929.\n\nThe hair-raising stat comes from quantitative analysts at S&P Global, who point out the index made 48 records in 1929 before famously crashing in October's \"Black Monday,\" the rout that preceded the roughly three-year-long great depression.\n\nU.S. stock bulls are hoping the two-day bounce that began midday Wednesday will save them from that fate. The S&P 500 rallied 4.5% from Wednesday's low through Thursday's high, and the Nasdaq 100 Index jumped 6.3%.\n\nOne possible complication options traders see: Friday's simultaneous expiration of options and futures on stocks and indexes – known as triple or quadruple \"witching, depending if you count the small market for single-stock futures – that happens on a quarterly basis.\n\nThis one will be the biggest in history, nearing $10 trillion in notional value, according to some estimates.\n\n\"This record options expiration is likely tied to heightened volatility in November, when traders bought puts to hedge their portfolios,\" Brent Kochuba, CNBC contributor and founder of SpotGamma, wrote to clients Thursday. \"Options trading volume spiked especially during the November 5 and November 20 selloffs.\"\n\nAccording to Kochuba's analysis, Friday's expiry will remove more puts than calls, which will reduce \"negative gamma\" in markets, referring to imbalances by market makers that can exacerbate moves in the stocks. That suggests calmer waters into year-end.\n\nLooking ahead, the holiday-shortened week ahead could also reduce volatility and help lift the market, Kochuba said during CNBC's Options Action Live on Wednesday.\n\n\"The firepower sitting here to spark a short-cover rally makes a lot of sense,\" Kochuba added.",
+  "fetchedAt": "2026-12-19T02:24:51.540Z",
+  "score": 90,
+  "sourceWeight": 88,
+  "tags": [
+    "金融",
+    "财经"
+  ],
+  "rank": 15,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "随着市场走向破纪录的期权到期，与 1929 年的惊人相似出现了",
+  "chineseSummary": "该条目暂未抓取到摘要，建议点击原文链接核对完整信息。",
+  "chineseContent": "两天前，标准普尔 500 指数距离年内下跌还不到 0.5%。\n\n如果发生这种情况，这将是该指数除 1929 年之外唯一创下至少 28 个历史新高并以亏损收盘的年份。\n\n这项令人毛骨悚然的统计数据来自标准普尔全球公司的定量分析师，他们指出，该指数在 1929 年创造了 48 项记录，然后在 10 月份的“黑色星期一”（即长达大约三年的大萧条之前的暴跌）中大跌。\n\n美国股市多头希望周三中午开始的两天反弹能够使他们摆脱这种命运。标准普尔 500 指数从周三低点到周四高点上涨 4.5%，纳斯达克 100 指数上涨 6.3%。\n\n期权交易者可能会看到一个可能的复杂情况：周五股票和指数的期权和期货同时到期——被称为三重或四重“巫术”，具体取决于您是否算上单一股票期货的小市场——这种情况每季度都会发生。\n\n据一些估计，这将是历史上规模最大的一次，名义价值接近 10 万亿美元。\n\nCNBC 撰稿人兼 SpotGamma 创始人布伦特·科楚巴 (Brent Kochuba) 周四在给客户的信中写道：“创纪录的期权到期可能与 11 月份波动性加剧有关，当时交易员买入看跌期权来对冲其投资组合。” “期权交易量激增，尤其是在 11 月 5 日和 11 月 20 日的抛售期间。”\n\n根据科楚巴的分析，周五的到期将消除更多的看跌期权，而不是看涨期权，这将减少市场的“负伽马”，指的是做市商的失衡，这可能会加剧股票的走势。这表明年底前海水将趋于平静。\n\n科丘巴在周三的 CNBC 期权行动现场直播中表示，展望未来，因假期而缩短的一周也可能会减少波动性并有助于提振市场。\n\n科丘巴补充道：“这里的火力引发空头回补反弹是很有意义的。”",
+  "whyItMatters": "这条信息属于财经市场信号，适合用于观察利率、汇率、股债商品、金融机构和宏观政策变化。",
+  "translationStatus": "translated"
+}

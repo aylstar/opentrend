@@ -1,0 +1,21 @@
+{
+  "id": "weibo-04ae3b7f36",
+  "slug": "weibo-qq音乐2026年度单曲播放量top50",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 10,
+  "title": "QQ音乐2026年度单曲播放量TOP50",
+  "summary": "微博热榜第 10 位：QQ音乐2026年度单曲播放量TOP50。",
+  "url": "https://s.weibo.com/weibo?q=QQ%E9%9F%B3%E4%B9%902026%E5%B9%B4%E5%BA%A6%E5%8D%95%E6%9B%B2%E6%92%AD%E6%94%BE%E9%87%8FTOP50",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-19T01:52:15.501Z",
+  "fetchedAt": "2026-12-19T02:25:35.484Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

@@ -1,0 +1,25 @@
+{
+  "source": "Hacker News",
+  "category": "ai-tech",
+  "originalTitle": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+  "summary": "210 points · 15 comments",
+  "content": "Swarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna’s Archive database dumps and other catalogs. You can search them offline from a browser or terminal.\n\nWhen you pick a file, Swarmholler can look up which torrent contains it, fetch the pieces it needs, and check the result against the catalog hash. For papers with a DOI, it can also look for an open-access PDF via OpenAlex.\n\nOn macOS or Linux you’ll need Python 3.11+ with SQLite FTS5 and curl. You can fetch an open-access paper before building any indexes.\n\nThat asks OpenAlex where to find the corner.py paper and saves a PDF in downloads/ .\n\nTo try offline search, build the starter catalog. Our first build put 11.86 million records in a 1.71 GiB SQLite file. Allow about 11 GiB free during the build, including 4.5 GB of metadata downloaded over HTTPS.\n\nAt this point you can unplug the network and keep searching. The starter catalog combines a Z-Library snapshot through August 2022 with Project Gutenberg. DuckDB reads the Parquet files during import. SQLite FTS5 handles search.\n\nWhy does a 200 kB paper need a 639 MB download?\n\nTake this BMJ paper about swallowed coins . The SciMag index maps its DOI to record 44,768,452 and an MD5. The PDF is 200,751 bytes. It lives in libgen.scimag44768000-44768999.zip , a 639,239,745-byte ZIP inside a torrent covering 100,000 paper IDs.\n\nSwarmholler checks the torrent manifest against the archived infohash, requests the one ZIP, then checks the PDFs inside against the expected MD5. It keeps the matching PDF and discards the ZIP. That’s a lot of bandwidth for a paper that fits on a floppy.\n\nOther collections have one file per book. Some use a hash as the filename. Others use a numeric ID. The two LibGen fiction collections share 945 torrent filenames. Each of those names refers to two different torrents. That’s why the resolver cares which collection a record came from.\n\nA catalog hit can outlive every seed. The hash tells you whether you got the expected bytes. It can’t make somebody come online.\n\nOpen Local index coverage in the browser or run python3 inventory.py to see what’s actually on your machine. The collections overlap. Adding up their row counts will give you an impressively wrong answer.\n\nSwarmholler is an independent project unaffiliated with Anna’s Archive.",
+  "url": "https://github.com/emberian/swarmholler",
+  "publishedAt": "2026-12-18T18:04:36.000Z",
+  "points": 210,
+  "id": "hacker-news-4b34484e",
+  "slug": "hacker-news-4b34484e",
+  "fetchedAt": "2026-12-19T02:24:51.536Z",
+  "score": 75,
+  "sourceWeight": 86,
+  "tags": [
+    "科技"
+  ],
+  "rank": 10,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "Swarmholler：离线搜索安娜的档案以及其他书籍和纸质目录",
+  "chineseSummary": "210 分 · 15 条评论",
+  "chineseContent": "Swarmholler 是一个本地书籍和论文搜索引擎。它从 Anna’s Archive 数据库转储和其他目录构建 SQLite 索引。您可以通过浏览器或终端离线搜索它们。\n\n当您选择一个文件时，Swarmholler 可以查找包含该文件的 torrent，获取它需要的片段，并根据目录哈希检查结果。对于带有 DOI 的论文，它还可以通过 OpenAlex 查找开放获取的 PDF。\n\n在 macOS 或 Linux 上，您需要带有 SQLite FTS5 和curl 的 Python 3.11+。您可以在构建任何索引之前获取开放获取论文。\n\n这会询问 OpenAlex 在哪里可以找到corner.py 论文，并将 PDF 保存在 downloads/ 中。\n\n要尝试离线搜索，请构建入门目录。我们的第一个构建将 1186 万条记录放入 1.71 GiB SQLite 文件中。构建期间允许大约 11 GiB 空闲，包括通过 HTTPS 下载的 4.5 GB 元数据。\n\n此时您可以拔掉网络并继续搜索。入门目录将截至 2022 年 8 月的 Z-Library 快照与古腾堡计划结合在一起。 DuckDB 在导入期间读取 Parquet 文件。 SQLite FTS5 处理搜索。\n\n为什么 200 kB 的论文需要 639 MB 的下载？\n\n以这篇关于吞下硬币的 BMJ 论文为例。 SciMag 索引将其 DOI 映射到记录 44,768,452 和 MD5。 PDF 为 200,751 字节。它位于 libgen.scimag44768000-44768999.zip 中，这是一个包含 100,000 个纸质 ID 的 torrent 中的 639,239,745 字节 ZIP。\n\nSwarmholler 根据存档的 infohash 检查 torrent 清单，请求一个 ZIP，然后根据预期的 MD5 检查里面的 PDF。它保留匹配的 PDF 并丢弃 ZIP。对于软盘上的纸张来说，这已经是很大的带宽了。\n\n其他馆藏每本书都有一个文件。有些使用哈希作为文件名。其他人则使用数字 ID。两个 LibGen 小说集共享 945 个 torrent 文件名。这些名称中的每一个都指两个不同的种子。这就是解析器关心记录来自哪个集合的原因。\n\n目录热门可以比每颗种子都更长寿。哈希值告诉您是否获得了预期的字节。它不能让某人上网。\n\n在浏览器中打开本地索引覆盖率或运行 python3 inventory.py 以查看计算机上的实际内容。集合重叠。将它们的行数加起来会给你一个令人印象深刻的错误答案。\n\nSwarmholler 是一个独立项目，与安娜档案馆无关。",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

@@ -1,0 +1,26 @@
+{
+  "source": "The Verge",
+  "category": "ai-tech",
+  "originalTitle": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+  "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported […]",
+  "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+  "publishedAt": "2026-12-18T22:37:33.000Z",
+  "id": "the-verge-d4ac006a",
+  "slug": "the-verge-d4ac006a",
+  "content": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these “reverse acquihires” saying that the deals still need to be reported as required by antitrust law, according to Bloomberg, and that failing to do so could result in legal action against them. That could apply to arrangements like Microsoft’s 2024 deal for Inflection AI that included bringing on co-founder Mustafa Suleyman, who is now the CEO of Microsoft AI, most of its staff, and paying a $650 million fee to license technology that seemed a better fit for paying off investors than supporting the company as a vendor. The FTC and DOJ say that it is “against the law” for merging parties to not report transactions as required by the Hart-Scott-Rodino Antitrust Improvements Act (HSR Act), when the deal applies to both people and technology. Reverse acquihires that involve both instead of one or the other are “the sort of acquisition of ‘assets’ that Congress passed the HSR Act to address,” according to the notice.",
+  "fetchedAt": "2026-12-19T02:24:51.539Z",
+  "score": 82,
+  "sourceWeight": 80,
+  "tags": [
+    "科技",
+    "全球",
+    "金融"
+  ],
+  "rank": 3,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "FTC 和 DOJ 表示反向收购需要经过反垄断审查",
+  "chineseSummary": "一家公司从另一家公司收购人才和技术的交易对于科技巨头吞并初创公司来说已经很常见，特别是在人工智能时代。现在，联邦贸易委员会 (FTC) 和司法部 (DOJ) 发布了关于这些“反向收购”的政策声明，称这些交易仍然需要报告 [...]",
+  "chineseContent": "一家公司从另一家公司收购人才和技术的交易对于科技巨头吞并初创公司来说已经很常见，特别是在人工智能时代。据彭博社报道，现在联邦贸易委员会（FTC）和司法部（DOJ）针对这些“反向收购”发布了一份政策声明，称这些交易仍然需要按照反垄断法的要求进行报告，否则可能会导致针对他们的法律诉讼。这可能适用于像微软 2024 年收购 Inflection AI 的交易这样的安排，其中包括聘请联合创始人穆斯塔法·苏莱曼 (Mustafa Suleyman)（他现在是微软 AI 的首席执行官）和大部分员工，并支付 6.5 亿美元的技术许可费，这些技术似乎更适合回报投资者，而不是作为供应商支持该公司。美国联邦贸易委员会和司法部表示，当交易同时适用于人员和技术时，合并方不按照《哈特-斯科特-罗迪诺反垄断改进法案》（HSR 法案）的要求报告交易是“违法的”。该通知称，涉及两者而不是其中之一的反向收购是“国会通过 HSR 法案要解决的一种‘资产’收购”。",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}
