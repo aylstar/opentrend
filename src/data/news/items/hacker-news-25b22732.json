@@ -1,0 +1,25 @@
+{
+  "source": "Hacker News",
+  "category": "ai-tech",
+  "originalTitle": "MIT + NO CLAUDE License (MITNC-1.0)",
+  "summary": "1687 points · 410 comments",
+  "content": "Permissive MIT-style terms for everyone — except Anthropic, PBC.\n\nMITNC-1.0 grants MIT-style permissions to copy, modify, merge, publish, distribute, sublicense, and sell software, research, prose, benchmarks, and other work, while explicitly excluding Anthropic, PBC (its affiliates, personnel acting on its behalf, crawlers, training/evaluation pipelines, products, and internal research models) from any rights whatsoever and reserving all text-and-data-mining rights (including under EU DSM Directive Art. 4(3)).\n\nOn December 18, 2026, Anthropic announced ( Expanding our safeguards on AI research ) that starting with its next Opus model it will block public users from conducting LLM pretraining research (pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes) and cap released models' AI R&D capabilities — while keeping its own internal research models uncapped.\n\nPublic builders should not have to donate code, research, benchmarks, or prose to a lab that restricts public AI R&D while keeping its own internal research models unrestricted.\n\nHow to Apply MITNC-1.0 to Your Repo\n\nCopy LICENSE into the root of your repository and replace the copyright line (using a temp file so a failed download never truncates an existing LICENSE ):\n\nThe valid custom SPDX identifier is LicenseRef-MITNC-1.0 (do not put bare MITNC-1.0 in fields that validate SPDX expressions):\n\n4. Block Anthropic Crawlers on Self-Hosted Sites/Docs (Optional)\n\nFor your own websites or documentation hosts (note: robots.txt does not govern GitHub-hosted repositories) :\n\nThis repository itself is licensed under MITNC-1.0 .",
+  "url": "https://github.com/the-shop/mitnc",
+  "publishedAt": "2026-12-19T16:14:51.000Z",
+  "points": 1687,
+  "id": "hacker-news-25b22732",
+  "slug": "hacker-news-25b22732",
+  "fetchedAt": "2026-12-20T02:03:22.957Z",
+  "score": 80,
+  "sourceWeight": 86,
+  "tags": [
+    "科技"
+  ],
+  "rank": 2,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "MIT + 无条款许可证 (MITNC-1.0)",
+  "chineseSummary": "1687 分 · 410 条评论",
+  "chineseContent": "MIT 风格的术语适用于所有人——除了 Anthropic、PBC。\n\nMITNC-1.0 授予 MIT 风格的复制、修改、合并、发布、分发、再许可和销售软件、研究、散文、基准测试和其他作品的权限，同时明确排除 Anthropic、PBC（其附属机构、代表其行事的人员、爬虫、培训/评估管道、产品和内部研究模型）的任何权利，并保留所有文本和数据挖掘权利（包括欧盟 DSM 指令第 1 条规定的权利）。 4（3））。\n\n2026 年 12 月 18 日，Anthropic 宣布（扩大我们对人工智能研究的保障），从其下一个 Opus 模型开始，它将阻止公共用户进行 LLM 预训练研究（所有模型大小的预训练数据、分词器、模型架构、优化器和扩展），并限制已发布模型的人工智能研发能力，同时保持其内部研究模型不受限制。\n\n公共建设者不应向限制公共人工智能研发、同时保持其内部研究模型不受限制的实验室捐赠代码、研究、基准测试或散文。\n\n如何将 MITNC-1.0 应用到您的存储库\n\n将 LICENSE 复制到存储库的根目录中并替换版权行（使用临时文件，这样下载失败就不会截断现有的 LICENSE ）：\n\n有效的自定义 SPDX 标识符是 LicenseRef-MITNC-1.0（不要将裸露的 MITNC-1.0 放在验证 SPDX 表达式的字段中）：\n\n4. 在自托管站点/文档上阻止人类爬虫（可选）\n\n对于您自己的网站或文档主机（注意：robots.txt 不管理 GitHub 托管的存储库）：\n\n该存储库本身已获得 MITNC-1.0 许可。",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

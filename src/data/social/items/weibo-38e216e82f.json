@@ -1,0 +1,21 @@
+{
+  "id": "weibo-38e216e82f",
+  "slug": "weibo-金价震荡下跌",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 14,
+  "title": "金价震荡下跌",
+  "summary": "微博热榜第 14 位：金价震荡下跌。",
+  "url": "https://s.weibo.com/weibo?q=%E9%87%91%E4%BB%B7%E9%9C%87%E8%8D%A1%E4%B8%8B%E8%B7%8C",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-20T01:42:19.952Z",
+  "fetchedAt": "2026-12-20T02:04:24.633Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

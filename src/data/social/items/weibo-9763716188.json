@@ -1,0 +1,21 @@
+{
+  "id": "weibo-9763716188",
+  "slug": "weibo-纯稚",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 19,
+  "title": "纯稚",
+  "summary": "微博热榜第 19 位：纯稚。",
+  "url": "https://s.weibo.com/weibo?q=%E7%BA%AF%E7%A8%9A",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-20T01:42:19.952Z",
+  "fetchedAt": "2026-12-20T02:04:24.633Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

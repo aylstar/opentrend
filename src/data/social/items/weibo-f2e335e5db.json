@@ -1,0 +1,21 @@
+{
+  "id": "weibo-f2e335e5db",
+  "slug": "weibo-沙丘3",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 11,
+  "title": "沙丘3",
+  "summary": "微博热榜第 11 位：沙丘3。",
+  "url": "https://s.weibo.com/weibo?q=%E6%B2%99%E4%B8%983",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-20T01:42:19.952Z",
+  "fetchedAt": "2026-12-20T02:04:24.633Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

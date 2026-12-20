@@ -2,13 +2,13 @@
   "source": "MarketWatch",
   "category": "finance",
   "originalTitle": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-  "summary": "“I’m referring to banks and other institutions being cyber attacked, not me being scammed personally.”",
+  "summary": "“I’m referring to banks and other institutions being cyber attacked.”",
   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-  "publishedAt": "2026-12-18T23:32:00.000Z",
+  "publishedAt": "2026-12-19T21:30:00.000Z",
   "id": "marketwatch-8588fa5e",
   "slug": "marketwatch-8588fa5e",
-  "content": "“I’m referring to banks and other institutions being cyber attacked, not me being scammed personally.”",
-  "fetchedAt": "2026-12-19T02:24:51.542Z",
+  "content": "“I’m referring to banks and other institutions being cyber attacked.”",
+  "fetchedAt": "2026-12-20T02:03:22.961Z",
   "score": 90,
   "sourceWeight": 84,
   "tags": [
@@ -16,11 +16,11 @@
     "金融",
     "安全"
   ],
-  "rank": 21,
+  "rank": 6,
   "contentStatus": "fetch-failed",
   "chineseTitle": "“这让我彻夜难眠”：流氓 AI 代理会掏空我的银行账户和毕生积蓄吗？",
-  "chineseSummary": "“我指的是银行和其他机构受到网络攻击，而不是我个人被骗。”",
-  "chineseContent": "“我指的是银行和其他机构受到网络攻击，而不是我个人被骗。”",
+  "chineseSummary": "“我指的是银行和其他机构受到网络攻击。”",
+  "chineseContent": "“我指的是银行和其他机构受到网络攻击。”",
   "whyItMatters": "这条信息属于财经市场信号，适合用于观察利率、汇率、股债商品、金融机构和宏观政策变化。",
   "translationStatus": "translated"
 }

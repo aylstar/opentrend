@@ -8,8 +8,8 @@
   "id": "the-verge-428c60dc",
   "slug": "the-verge-428c60dc",
   "content": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it’s now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at $100 per month) and Business Premium users, but until January 2nd, subscribers to the ChatGPT Plus ($20 per month) and Business Standard plans can try Skydive for free for one hour per week. Skydive lets you use your voice to control what you’re doing on your computer, and OpenAI has touted its speed. My colleague Allison Johnson tested Skydive this week, saying it’s “quick and almost eerie how good it is.” If you want to try Skydive yourself, you’ll have to give it permission to be able to record audio and what’s on your screen, though OpenAI claims it doesn’t save images or audio of your screen.",
-  "fetchedAt": "2026-12-19T02:24:51.539Z",
-  "score": 72,
+  "fetchedAt": "2026-12-20T02:03:22.959Z",
+  "score": 66,
   "sourceWeight": 80,
   "tags": [
     "AI",
@@ -17,7 +17,7 @@
     "全球",
     "产品"
   ],
-  "rank": 17,
+  "rank": 20,
   "contentStatus": "article-extracted",
   "chineseTitle": "ChatGPT 的 Skydive 语音控制现已登陆 Windows",
   "chineseSummary": "OpenAI 今天宣布，本周早些时候，OpenAI 刚刚在 macOS 上推出了适用于 macOS 计算机的 Skydive 语音控制模式，但现在该模式也可在 Windows 上的 ChatGPT 桌面应用程序上使用。该公司还向 Skydive 开放了更实惠的 ChatGPT 计划，至少是暂时的；该功能最初是针对 Pro 计划推出的（从 [...]",

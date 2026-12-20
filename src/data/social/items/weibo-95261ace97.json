@@ -1,0 +1,21 @@
+{
+  "id": "weibo-95261ace97",
+  "slug": "weibo-在微博云逛cp33",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 7,
+  "title": "在微博云逛CP33",
+  "summary": "微博热榜第 7 位：在微博云逛CP33。",
+  "url": "https://s.weibo.com/weibo?q=%E5%9C%A8%E5%BE%AE%E5%8D%9A%E4%BA%91%E9%80%9BCP33",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-20T01:42:19.952Z",
+  "fetchedAt": "2026-12-20T02:04:24.633Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}
