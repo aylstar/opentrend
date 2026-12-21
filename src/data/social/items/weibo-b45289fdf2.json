@@ -1,0 +1,21 @@
+{
+  "id": "weibo-b45289fdf2",
+  "slug": "weibo-金价有望涨至5000美元",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 17,
+  "title": "金价有望涨至5000美元",
+  "summary": "微博热榜第 17 位：金价有望涨至5000美元。",
+  "url": "https://s.weibo.com/weibo?q=%E9%87%91%E4%BB%B7%E6%9C%89%E6%9C%9B%E6%B6%A8%E8%87%B35000%E7%BE%8E%E5%85%83",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-21T02:07:27.158Z",
+  "fetchedAt": "2026-12-21T02:25:48.202Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

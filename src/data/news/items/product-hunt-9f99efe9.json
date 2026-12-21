@@ -8,17 +8,17 @@
   "id": "product-hunt-9f99efe9",
   "slug": "product-hunt-9f99efe9",
   "content": "Turn team brainstorms into working prototypes Discussion | Link",
-  "fetchedAt": "2026-12-20T02:03:22.958Z",
+  "fetchedAt": "2026-12-21T02:24:58.176Z",
   "score": 73,
   "sourceWeight": 84,
   "tags": [
     "全球"
   ],
-  "rank": 15,
+  "rank": 8,
   "contentStatus": "fetch-failed",
-  "chineseTitle": "吐球",
-  "chineseSummary": "将团队头脑风暴转化为工作原型关联",
-  "chineseContent": "将团队头脑风暴转化为工作原型关联",
-  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
-  "translationStatus": "translated"
+  "chineseTitle": "Spitball",
+  "chineseSummary": "Turn team brainstorms into working prototypes Discussion | Link",
+  "chineseContent": "Turn team brainstorms into working prototypes Discussion | Link",
+  "whyItMatters": "该条目已进入今日趋势池，后续可在翻译服务恢复后自动补全中文解读。",
+  "translationStatus": "fallback"
 }

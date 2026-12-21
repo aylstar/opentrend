@@ -8,7 +8,7 @@
   "id": "reuters-c8d21d32",
   "slug": "reuters-c8d21d32",
   "content": "Bank of England's Mann favours early rate hikes to see off inflation risks &nbsp;&nbsp; Reuters",
-  "fetchedAt": "2026-12-20T02:03:22.967Z",
+  "fetchedAt": "2026-12-21T02:24:58.187Z",
   "score": 84,
   "sourceWeight": 94,
   "tags": [
@@ -16,9 +16,9 @@
   ],
   "rank": 21,
   "contentStatus": "article-extracted",
-  "chineseTitle": "英国央行行长曼赞成提前加息以抵御通胀风险",
-  "chineseSummary": "英国央行行长曼赞成提前加息以应对通胀风险 路透",
-  "chineseContent": "英国央行行长曼赞成提前加息以应对通胀风险 路透",
-  "whyItMatters": "这条信息属于财经市场信号，适合用于观察利率、汇率、股债商品、金融机构和宏观政策变化。",
-  "translationStatus": "translated"
+  "chineseTitle": "Bank of England's Mann favours early rate hikes to see off inflation risks",
+  "chineseSummary": "Bank of England's Mann favours early rate hikes to see off inflation risks &nbsp;&nbsp; Reuters",
+  "chineseContent": "Bank of England's Mann favours early rate hikes to see off inflation risks &nbsp;&nbsp; Reuters",
+  "whyItMatters": "该条目已进入今日趋势池，后续可在翻译服务恢复后自动补全中文解读。",
+  "translationStatus": "fallback"
 }

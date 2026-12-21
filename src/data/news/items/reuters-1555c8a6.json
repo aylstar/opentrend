@@ -8,7 +8,7 @@
   "id": "reuters-1555c8a6",
   "slug": "reuters-1555c8a6",
   "content": "China stocks lose their lustre as AI euphoria gives way to hard reality &nbsp;&nbsp; Reuters",
-  "fetchedAt": "2026-12-20T02:03:22.967Z",
+  "fetchedAt": "2026-12-21T02:24:58.187Z",
   "score": 84,
   "sourceWeight": 94,
   "tags": [
@@ -17,11 +17,11 @@
     "金融",
     "财经"
   ],
-  "rank": 19,
+  "rank": 20,
   "contentStatus": "article-extracted",
-  "chineseTitle": "随着 AI 的狂热被残酷的现实所取代，中国股市失去了光彩",
-  "chineseSummary": "随着人工智能的狂热让位于残酷的现实，中国股市失去了光彩 路透",
-  "chineseContent": "随着人工智能的狂热让位于残酷的现实，中国股市失去了光彩 路透",
-  "whyItMatters": "这条信息属于财经市场信号，适合用于观察利率、汇率、股债商品、金融机构和宏观政策变化。",
-  "translationStatus": "translated"
+  "chineseTitle": "China stocks lose their lustre as AI euphoria gives way to hard reality",
+  "chineseSummary": "China stocks lose their lustre as AI euphoria gives way to hard reality &nbsp;&nbsp; Reuters",
+  "chineseContent": "China stocks lose their lustre as AI euphoria gives way to hard reality &nbsp;&nbsp; Reuters",
+  "whyItMatters": "该条目已进入今日趋势池，后续可在翻译服务恢复后自动补全中文解读。",
+  "translationStatus": "fallback"
 }

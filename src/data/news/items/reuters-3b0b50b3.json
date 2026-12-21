@@ -8,7 +8,7 @@
   "id": "reuters-3b0b50b3",
   "slug": "reuters-3b0b50b3",
   "content": "Canada slaps tariff on some imports containing Russian steel, aluminum &nbsp;&nbsp; Reuters",
-  "fetchedAt": "2026-12-20T02:03:22.967Z",
+  "fetchedAt": "2026-12-21T02:24:58.187Z",
   "score": 84,
   "sourceWeight": 94,
   "tags": [
@@ -16,9 +16,9 @@
   ],
   "rank": 22,
   "contentStatus": "article-extracted",
-  "chineseTitle": "加拿大对部分含有俄罗斯钢铁、铝的进口产品征收关税",
-  "chineseSummary": "加拿大对部分含有俄罗斯钢铁、铝的进口产品征收关税 路透",
-  "chineseContent": "加拿大对部分含有俄罗斯钢铁、铝的进口产品征收关税 路透",
-  "whyItMatters": "这条信息属于财经市场信号，适合用于观察利率、汇率、股债商品、金融机构和宏观政策变化。",
-  "translationStatus": "translated"
+  "chineseTitle": "Canada slaps tariff on some imports containing Russian steel, aluminum",
+  "chineseSummary": "Canada slaps tariff on some imports containing Russian steel, aluminum &nbsp;&nbsp; Reuters",
+  "chineseContent": "Canada slaps tariff on some imports containing Russian steel, aluminum &nbsp;&nbsp; Reuters",
+  "whyItMatters": "该条目已进入今日趋势池，后续可在翻译服务恢复后自动补全中文解读。",
+  "translationStatus": "fallback"
 }

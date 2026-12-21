@@ -2,13 +2,13 @@
   "source": "MarketWatch",
   "category": "finance",
   "originalTitle": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-  "summary": "“I’m referring to banks and other institutions being cyber attacked.”",
+  "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-  "publishedAt": "2026-12-19T21:30:00.000Z",
+  "publishedAt": "2026-12-20T17:05:00.000Z",
   "id": "marketwatch-8588fa5e",
   "slug": "marketwatch-8588fa5e",
-  "content": "“I’m referring to banks and other institutions being cyber attacked.”",
-  "fetchedAt": "2026-12-20T02:03:22.961Z",
+  "content": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+  "fetchedAt": "2026-12-21T02:24:58.180Z",
   "score": 90,
   "sourceWeight": 84,
   "tags": [
@@ -16,11 +16,11 @@
     "金融",
     "安全"
   ],
-  "rank": 6,
+  "rank": 7,
   "contentStatus": "fetch-failed",
-  "chineseTitle": "“这让我彻夜难眠”：流氓 AI 代理会掏空我的银行账户和毕生积蓄吗？",
-  "chineseSummary": "“我指的是银行和其他机构受到网络攻击。”",
-  "chineseContent": "“我指的是银行和其他机构受到网络攻击。”",
-  "whyItMatters": "这条信息属于财经市场信号，适合用于观察利率、汇率、股债商品、金融机构和宏观政策变化。",
-  "translationStatus": "translated"
+  "chineseTitle": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+  "chineseSummary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+  "chineseContent": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+  "whyItMatters": "该条目已进入今日趋势池，后续可在翻译服务恢复后自动补全中文解读。",
+  "translationStatus": "fallback"
 }
