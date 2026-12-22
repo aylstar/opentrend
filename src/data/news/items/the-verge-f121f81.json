@@ -1,0 +1,27 @@
+{
+  "source": "The Verge",
+  "category": "ai-tech",
+  "originalTitle": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+  "summary": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux 7.2 […]",
+  "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+  "publishedAt": "2026-12-21T21:42:20.000Z",
+  "id": "the-verge-f121f81",
+  "slug": "the-verge-f121f81",
+  "content": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD’s open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux 7.2 earlier this year can be enabled by default. This week’s kernel update also introduces support for a few Snapdragon X2 Elite laptops including the ASUS Zenbook A14, Lenovo Yoga Slim 7x Gen11, and HP EliteBook X G2q 14 AI. The expanded device support comes a few months after Qualcomm announced plans to officially support Linux on its Snapdragon X2 chips. Valve’s Steam Frame VR headset, which also runs on one of Qualcomm’s chips, is also now supported in the mainline Linux kernel. Linux 7.4 adds support for Apple’s M4 and A18 Pro chips, as well, but Phoronix notes that more development is needed to make Linux “end-user usable” on either platform, like on Apple’s M3 chips, which have gotten support from projects like Asahi Linux. Handheld gaming PCs are getting a couple of improvements, too, with power controls for the ROG Xbox Ally X and charging controls for the Ayaneo 2S. Nintendo Switch 2 controllers will also now work on Linux, including the Joy-Con 2, Pro Controller, and GameCube controller.",
+  "fetchedAt": "2026-12-22T04:00:39.354Z",
+  "score": 72,
+  "sourceWeight": 80,
+  "tags": [
+    "AI",
+    "全球",
+    "金融",
+    "产品"
+  ],
+  "rank": 14,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+  "chineseSummary": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux 7.2 […]",
+  "chineseContent": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD’s open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux 7.2 earlier this year can be enabled by default. This week’s kernel update also introduces support for a few Snapdragon X2 Elite laptops including the ASUS Zenbook A14, Lenovo Yoga Slim 7x Gen11, and HP EliteBook X G2q 14 AI. The expanded device support comes a few months after Qualcomm announced plans to officially support Linux on its Snapdragon X2 chips. Valve’s Steam Frame VR headset, which also runs on one of Qualcomm’s chips, is also now supported in the mainline Linux kernel. Linux 7.4 adds support for Apple’s M4 and A18 Pro chips, as well, but Phoronix notes that more development is needed to make Linux “end-user usable” on either platform, like on Apple’s M3 chips, which have gotten support from projects like Asahi Linux. Handheld gaming PCs are getting a couple of improvements, too, with power controls for the ROG Xbox Ally X and charging controls for the Ayaneo 2S. Nintendo Switch 2 controllers will also now work on Linux, including the Joy-Con 2, Pro Controller, and GameCube controller.",
+  "whyItMatters": "该条目已进入今日趋势池，后续可在翻译服务恢复后自动补全中文解读。",
+  "translationStatus": "fallback"
+}

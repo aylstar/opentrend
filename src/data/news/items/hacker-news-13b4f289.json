@@ -1,0 +1,26 @@
+{
+  "source": "Hacker News",
+  "category": "ai-tech",
+  "originalTitle": "Upload your agent logs to accelerate open-source LLM research",
+  "summary": "531 points · 68 comments",
+  "content": "commontraces is a crowdsourced collection of real coding agent traces. Contributors upload their agent traces under CC0 (public domain), after which any person or organization can download and use them for free.\n\nCurrent closed-source AI labs see an enormous number of real sessions through their own products, and can mine them for training data. The open-source community and the open-weight labs have almost none of these real sessions. The goal of commontraces is to give everyone access to that data to accelerate open-source LLM research.\n\nPrivacy. Our upload CLI redacts keys and personal details locally, on your device. You can also flag sessions that shouldn't be uploaded at all using your own coding agent. You don't need an email to start contributing, and you can publish anonymously, in which case we don't store who the author was at all.\n\nThe FAQ has more on how we protect your privacy. commontraces is fully open-source .\n\nYou can ask your agent by pasting this into Claude Code, Codex, Pi, or any other:\n\nOr upload manually by running the TUI\n\nwhere you can pick the sessions you want to contribute. Each session you select is redacted on your machine. After you review and publish, the trace will be in the public domain.",
+  "url": "https://commontraces.org/",
+  "publishedAt": "2026-12-21T19:52:37.000Z",
+  "points": 531,
+  "id": "hacker-news-13b4f289",
+  "slug": "hacker-news-13b4f289",
+  "fetchedAt": "2026-12-22T04:00:39.351Z",
+  "score": 79,
+  "sourceWeight": 86,
+  "tags": [
+    "AI",
+    "金融"
+  ],
+  "rank": 2,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "上传您的代理日志以加速开源 LLM 研究",
+  "chineseSummary": "531 分 · 68 条评论",
+  "chineseContent": "commontraces 是真实编码代理痕迹的众包集合。贡献者在 CC0（公共域）下上传他们的代理痕迹，之后任何个人或组织都可以免费下载和使用它们。\n\n当前的闭源人工智能实验室通过自己的产品看到了大量的真实会话，并可以挖掘它们来获取训练数据。开源社区和开放权重实验室几乎没有这些真正的会议。 commontraces 的目标是让每个人都能访问这些数据，以加速开源 LLM 研究。\n\n隐私。我们的上传 CLI 在您的设备上本地编辑密钥和个人详细信息。您还可以使用自己的编码代理标记根本不应该上传的会话。您不需要电子邮件即可开始贡献，并且可以匿名发布，在这种情况下，我们根本不存储作者是谁。\n\n常见问题解答详细介绍了我们如何保护您的隐私。 commontraces 是完全开源的。\n\n您可以通过将其粘贴到 Claude Code、Codex、Pi 或任何其他内容来询问您的代理：\n\n或者通过运行 TUI 手动上传\n\n您可以在其中选择您想要贡献的会话。您选择的每个会话都会在您的计算机上进行编辑。在您审核并发布后，跟踪将进入公共领域。",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

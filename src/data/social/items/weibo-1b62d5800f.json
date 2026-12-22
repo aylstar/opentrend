@@ -1,0 +1,21 @@
+{
+  "id": "weibo-1b62d5800f",
+  "slug": "weibo-白小纯杂志",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 6,
+  "title": "白小纯杂志",
+  "summary": "微博热榜第 6 位：白小纯杂志。",
+  "url": "https://s.weibo.com/weibo?q=%E7%99%BD%E5%B0%8F%E7%BA%AF%E6%9D%82%E5%BF%97",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-22T03:32:54.675Z",
+  "fetchedAt": "2026-12-22T04:01:47.615Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

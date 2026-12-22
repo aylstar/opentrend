@@ -1,0 +1,21 @@
+{
+  "id": "weibo-6be5bce7fe",
+  "slug": "weibo-冬至",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 8,
+  "title": "冬至",
+  "summary": "微博热榜第 8 位：冬至。",
+  "url": "https://s.weibo.com/weibo?q=%E5%86%AC%E8%87%B3",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-22T03:32:54.675Z",
+  "fetchedAt": "2026-12-22T04:01:47.615Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "weibo-cb112d9ebb",
+  "slug": "weibo-东京楼市崩了",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 19,
+  "title": "东京楼市崩了",
+  "summary": "微博热榜第 19 位：东京楼市崩了。",
+  "url": "https://s.weibo.com/weibo?q=%E4%B8%9C%E4%BA%AC%E6%A5%BC%E5%B8%82%E5%B4%A9%E4%BA%86",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-22T03:32:54.675Z",
+  "fetchedAt": "2026-12-22T04:01:47.616Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

@@ -1,0 +1,26 @@
+{
+  "source": "The Verge",
+  "category": "ai-tech",
+  "originalTitle": "Coinbase customers’ identity verification data was exposed in a data breach",
+  "summary": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could be used to impersonate customers or send more convincing phishing messages. The crypto trading platform said in a post on X last week that […]",
+  "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+  "publishedAt": "2026-12-21T17:22:16.000Z",
+  "id": "the-verge-647da1ea",
+  "slug": "the-verge-647da1ea",
+  "content": "Hackers accessed Coinbase customers’ personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could be used to impersonate customers or send more convincing phishing messages. The crypto trading platform said in a post on X last week that the exposed data for a “small group of customers” didn’t include Social Security numbers, payment or bank info, or login credentials. As BleepingComputer reports, Coinbase said in a notice sent to customers that “an unauthorized party exploited a vulnerability in one of Au10tix’s systems and used it to access certain identity verification records associated with several of Au10tix’s customers, including records for Coinbase customers.” The hackers also accessed links to images of IDs customers submitted to verify their identities. A notification from Au10tix on December 5th said it discovered the breach on November 25th and has shared information with the affected organizations. Coinbase is required to collect certain information on customers to comply with KYC (know your customer) standards governing some transactions, but more sites on the internet are asking for IDs and other personal information lately, increasing the potential risk of leaks. Roblox, YouTube, and Discord are a few of the services that have started prompting users for IDs or video selfies to verify age and other info. While Coinbase hasn’t said exactly how many customers were impacted by the breach, a data breach report sent to the Texas attorney general says 17,382 Texans’ data was accessed, with notifications sent out by US mail. Coinbase says it has “stopped providing data to Au10tix” and is using a different service for identity verification now.",
+  "fetchedAt": "2026-12-22T04:00:39.355Z",
+  "score": 72,
+  "sourceWeight": 80,
+  "tags": [
+    "科技",
+    "全球",
+    "安全"
+  ],
+  "rank": 17,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "Coinbase customers’ identity verification data was exposed in a data breach",
+  "chineseSummary": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could be used to impersonate customers or send more convincing phishing messages. The crypto trading platform said in a post on X last week that […]",
+  "chineseContent": "Hackers accessed Coinbase customers’ personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could be used to impersonate customers or send more convincing phishing messages. The crypto trading platform said in a post on X last week that the exposed data for a “small group of customers” didn’t include Social Security numbers, payment or bank info, or login credentials. As BleepingComputer reports, Coinbase said in a notice sent to customers that “an unauthorized party exploited a vulnerability in one of Au10tix’s systems and used it to access certain identity verification records associated with several of Au10tix’s customers, including records for Coinbase customers.” The hackers also accessed links to images of IDs customers submitted to verify their identities. A notification from Au10tix on December 5th said it discovered the breach on November 25th and has shared information with the affected organizations. Coinbase is required to collect certain information on customers to comply with KYC (know your customer) standards governing some transactions, but more sites on the internet are asking for IDs and other personal information lately, increasing the potential risk of leaks. Roblox, YouTube, and Discord are a few of the services that have started prompting users for IDs or video selfies to verify age and other info. While Coinbase hasn’t said exactly how many customers were impacted by the breach, a data breach report sent to the Texas attorney general says 17,382 Texans’ data was accessed, with notifications sent out by US mail. Coinbase says it has “stopped providing data to Au10tix” and is using a different service for identity verification now.",
+  "whyItMatters": "该条目已进入今日趋势池，后续可在翻译服务恢复后自动补全中文解读。",
+  "translationStatus": "fallback"
+}

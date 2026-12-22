@@ -1,0 +1,21 @@
+{
+  "id": "douyin-3be1124ea2",
+  "slug": "douyin-a股开盘",
+  "platform": "douyin",
+  "platformLabel": "抖音",
+  "rank": 2,
+  "title": "A股开盘",
+  "summary": "抖音热榜第 2 位：A股开盘。",
+  "url": "https://www.douyin.com/search/A%E8%82%A1%E5%BC%80%E7%9B%98?type=general",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-22T03:32:54.675Z",
+  "fetchedAt": "2026-12-22T04:01:47.575Z",
+  "tags": [
+    "抖音",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}
