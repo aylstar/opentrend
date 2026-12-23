@@ -1108,3 +1108,10 @@
 {"type":"source_ok","at":"2026-12-22T04:01:47.574Z","platform":"douyin","source":"UAPI Hotboard","url":"https://uapis.cn/api/v1/misc/hotboard?type=douyin","count":20}
 {"type":"source_ok","at":"2026-12-22T04:01:47.615Z","platform":"weibo","source":"UAPI Hotboard","url":"https://uapis.cn/api/v1/misc/hotboard?type=weibo","count":20}
 {"type":"social_report_generated","at":"2026-12-22T04:01:47.621Z","date":"2026-12-22","stats":{"totalItems":50,"xiaohongshuItems":10,"douyinItems":20,"weiboItems":20},"sources":["Fallback","UAPI Hotboard"]}
+{"type":"source_error","at":"2026-12-23T03:28:34.935Z","platform":"xiaohongshu","error":"403 Forbidden"}
+{"type":"source_error","at":"2026-12-23T03:28:35.287Z","platform":"xiaohongshu","source":"DailyHotApi","url":"https://api-hot.imsyy.top/xiaohongshu","error":"fetch failed"}
+{"type":"source_error","at":"2026-12-23T03:28:35.337Z","platform":"xiaohongshu","source":"DailyHotApi","url":"https://api-hot.imsyy.top/api/xiaohongshu","error":"fetch failed"}
+{"type":"source_fallback","at":"2026-12-23T03:28:35.337Z","platform":"xiaohongshu"}
+{"type":"source_ok","at":"2026-12-23T03:28:35.413Z","platform":"weibo","source":"UAPI Hotboard","url":"https://uapis.cn/api/v1/misc/hotboard?type=weibo","count":20}
+{"type":"source_ok","at":"2026-12-23T03:28:35.601Z","platform":"douyin","source":"UAPI Hotboard","url":"https://uapis.cn/api/v1/misc/hotboard?type=douyin","count":20}
+{"type":"social_report_generated","at":"2026-12-23T03:28:35.608Z","date":"2026-12-23","stats":{"totalItems":50,"xiaohongshuItems":10,"douyinItems":20,"weiboItems":20},"sources":["Fallback","UAPI Hotboard"]}

@@ -1,0 +1,25 @@
+{
+  "source": "Hacker News",
+  "category": "ai-tech",
+  "originalTitle": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+  "summary": "204 points · 24 comments",
+  "content": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. https://web.archive.org/web/20261208220914/https://www.cloud... By December 15 (the next archive.org snapshot), that sentence had been removed. https://web.archive.org/web/20261215162727/https://www.cloud... Does anyone know what LLMs they're now training on customers' data?",
+  "url": "https://news.ycombinator.com/item?id=51016411",
+  "publishedAt": "2026-12-23T00:28:03.000Z",
+  "points": 204,
+  "id": "hacker-news-98c93c3c",
+  "slug": "hacker-news-98c93c3c",
+  "fetchedAt": "2026-12-23T03:28:08.834Z",
+  "score": 75,
+  "sourceWeight": 86,
+  "tags": [
+    "AI"
+  ],
+  "rank": 4,
+  "contentStatus": "summary-fallback",
+  "chineseTitle": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+  "chineseSummary": "204 points · 24 comments",
+  "chineseContent": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. https://web.archive.org/web/20261208220914/https://www.cloud... By December 15 (the next archive.org snapshot), that sentence had been removed. https://web.archive.org/web/20261215162727/https://www.cloud... Does anyone know what LLMs they're now training on customers' data?",
+  "whyItMatters": "该条目已进入今日趋势池，后续可在翻译服务恢复后自动补全中文解读。",
+  "translationStatus": "fallback"
+}
