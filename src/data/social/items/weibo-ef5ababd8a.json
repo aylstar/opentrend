@@ -1,0 +1,21 @@
+{
+  "id": "weibo-ef5ababd8a",
+  "slug": "weibo-青稚-果盘",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 18,
+  "title": "青稚 果盘",
+  "summary": "微博热榜第 18 位：青稚 果盘。",
+  "url": "https://s.weibo.com/weibo?q=%E9%9D%92%E7%A8%9A%20%E6%9E%9C%E7%9B%98",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-24T02:58:27.690Z",
+  "fetchedAt": "2026-12-24T03:33:14.025Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

@@ -1,0 +1,25 @@
+{
+  "source": "Hacker News",
+  "category": "ai-tech",
+  "originalTitle": "Show HN: Tracking HN sentiment on AI labs and their models",
+  "summary": "364 points · 175 comments",
+  "content": "Sentiment and discussion volume by AI lab\n\nShare of the comments naming a lab that praise or criticize the company. The net score is positive minus negative.\n\nHow good people say each model is, not what they think of the company behind it. That's why most models score positive even though most labs score negative. Net is the positive share minus the negative share, and it can still change during a model's first 45 days.\n\n22,066 comments rated models. Larger dots mean more ratings. Hollow dots mark early scores and dashed lines show lab averages.\n\nThe latest models of each lab that have been out for at least a month. 20 of 32 score lower in their latest reading than at launch; arrows mark the clear changes.\n\nNet score over the first six months after release",
+  "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+  "publishedAt": "2026-12-23T17:46:50.000Z",
+  "points": 364,
+  "id": "hacker-news-53ac5ff1",
+  "slug": "hacker-news-53ac5ff1",
+  "fetchedAt": "2026-12-24T03:32:29.593Z",
+  "score": 77,
+  "sourceWeight": 86,
+  "tags": [
+    "AI"
+  ],
+  "rank": 5,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "Show HN：跟踪 HN 对 AI 实验室及其模型的情绪",
+  "chineseSummary": "364 分 · 175 条评论",
+  "chineseContent": "AI实验室的情绪和讨论量\n\n赞扬或批评该公司的实验室的评论份额。净得分为正负负。\n\n人们说每个模型有多好，而不是他们对模型背后的公司的看法。这就是为什么大多数模型得分为正，尽管大多数实验室得分为负。净值是正份额减去负份额，在模型的前 45 天内它仍然可能发生变化。\n\n22,066 条评论评价了模型。较大的点意味着更多的评级。空心点标记早期分数，虚线显示实验室平均值。\n\n每个实验室的最新型号已经上市至少一个月了。 32 人中的 20 人在最新阅读中的得分低于发布时的得分；箭头标记了明显的变化。\n\n发布后前六个月的净得分",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

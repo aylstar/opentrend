@@ -1,0 +1,25 @@
+{
+  "source": "The Verge",
+  "category": "ai-tech",
+  "originalTitle": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+  "summary": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections to fast-moving devices, and how. Its post explains the commercial […]",
+  "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+  "publishedAt": "2026-12-23T21:40:44.000Z",
+  "id": "the-verge-cdf0d867",
+  "slug": "the-verge-cdf0d867",
+  "content": "Without providing answers about whether it was Elon Musk, who tweeted that “Truth is the first casualty in war,” or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections to fast-moving devices, and how. Its post explains the commercial Starlink service as separate from the Space Data Network the US government operates for uses including military applications using government-owned Starshield satellites, but says that while that network is being built, it has allowed government use of Starlink under specific contracts for “Starshield Roaming,” including a deal allocating 3,500 lines of US Air Force-managed service for Ukraine for land and sea uses, but not aircraft. It says that in October, it found that those “Ukraine Group Service Plan” lines could be being used for drone warfare, and afterward found that “unauthorized drone use on the lines had been extensive,” in addition to operations using commercial Starlink minis bought at retail. Now it acknowledges that it changed the speed of all Starlink-based communication to 80mph, in addition to “minor adjustments” for civilian lines subject to lower speed limits, “but quickly and voluntarily lifted the 80-mph limit on UGSP lines there, beyond the contract, to protect Ukrainian civilians.” It said limits still remain in Russian-controlled areas to prevent use for offensive drone operations. According to CNBC, Ukraine’s US embassy says it never received any advance notice about misuse prior to the throttling, and quotes Ukrainian diplomat Denys Sienik saying, “To the Embassy’s understanding, the use case involving low-speed aerial platforms has been incorporated into the existing contract between the U.S. Air Force and SpaceX,” and that the limits “coincided with a significant escalation of Russian aerial attacks against Ukraine.”",
+  "fetchedAt": "2026-12-24T03:32:29.596Z",
+  "score": 72,
+  "sourceWeight": 80,
+  "tags": [
+    "全球",
+    "金融"
+  ],
+  "rank": 16,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "SpaceX 表示，它故意放慢了乌克兰境内的 Starlink 速度，“以防止滥用”",
+  "chineseSummary": "SpaceX 没有回答到底是埃隆·马斯克在推特上说“真理是战争中的第一个受害者”，还是唐纳德·特朗普呼吁改变星链在乌克兰的运作方式，但它对 10 月份的减速导致了与快速移动设备的连接受到限制，以及是如何限制的，提供了一些澄清。它的帖子解释了商业[...]",
+  "chineseContent": "SpaceX 没有回答究竟是埃隆·马斯克在推特上说“真理是战争中的第一个受害者”，还是唐纳德·特朗普呼吁改变星链在乌克兰的工作方式，但它对 10 月份的减速导致了与快速移动设备的连接受到限制，以及是如何限制的，提供了一些澄清。其帖子解释说，商业星链服务与美国政府运营的空间数据网络是分开的，其用途包括使用政府拥有的星盾卫星的军事应用，但表示，在该网络正在建设的同时，它已允许政府根据“星盾漫游”的特定合同使用星链，其中包括一项为乌克兰分配 3,500 条美国空军管理的服务线用于陆地和海上用途的交易，但不包括飞机用途。报告称，去年 10 月，它发现这些“乌克兰集团服务计划”线路可用于无人机战争，随后发现，除了使用零售购买的商业星链迷你无人机进行操作外，“线路上未经授权的无人机使用也很广泛”。现在它承认，除了对受较低速度限制的民用线路进行“小幅调整”外，它还将所有基于星链的通信速度更改为 80 英里/小时，“但迅速、自愿地取消了 UGSP 线路的 80 英里/小时限制，超出了合同规定，以保护乌克兰平民。”报告称，俄罗斯控制地区仍然存在限制，以防止无人机用于进攻性行动。据 CNBC 报道，乌克兰美国大使馆表示，在节流之前从未收到任何有关滥用的预先通知，并援引乌克兰外交官 Denys Sienik 的话说：“据大使馆了解，涉及低速空中平台的用例已纳入美国空军之间的现有合同中。”",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

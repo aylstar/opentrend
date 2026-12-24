@@ -1,0 +1,26 @@
+{
+  "source": "Hacker News",
+  "category": "ai-tech",
+  "originalTitle": "Opus 5.6 passes Opus 5.5 as most condescending model",
+  "summary": "282 points · 169 comments",
+  "content": "Inspired by a Hacker News comment, a few weeks back I had some fun making an Elo ranking for most condescending model . Of course Opus 5.5 came out on top. With the release of 5.6, I dusted it off. Sure enough the new model was even more condescending!\n\nHere’s a chart of leaderboard Elo (y-axis) against condescension Elo (x-axis).\n\nBut is the difference significant? We only have 71 battles to judge off, but somehow it’s already pretty much there (the 95% bootstrap interval for Opus 5.6’s lead over Opus 5.5 is −0.3 to +66.1 condescension Elo points).\n\nA glance at the above chart shows that labs clearly have personalities. OpenAI and Gemini dominate “good and not condescending” while Anthropic dominates “good and condescending”. Here are the lab scores aggregated, then thrown back into Elo.\n\nIs Opus 5.6 objectively condescending?\n\nNo, not really. The above is based on Jev 1.14 comparing responses from two models. When I had Jev score 700 responses one at a time, zero got a score above 0.5 for even mild condescension.\n\nRegardless, we can torture the data to get “objective” condescension scores. I tried a bunch of cutoffs. Here I’m counting replies where Jev’s scores for “mildly condescending” and “clearly condescending” add up to at least 0.01.\n\nTo check this, I asked Astra 6.3 to judge 30 battles twice, once in each order. It agreed with Jev 50 out of 60 times. In my opinion, this isn’t really good enough, so I checked the cases where Jev was at least 60% confident that one model was more condescending. Sure enough, it agreed with Astra 36 out of 38 times.",
+  "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+  "publishedAt": "2026-12-23T23:53:32.000Z",
+  "points": 282,
+  "id": "hacker-news-5b1725a5",
+  "slug": "hacker-news-5b1725a5",
+  "fetchedAt": "2026-12-24T03:32:29.593Z",
+  "score": 76,
+  "sourceWeight": 86,
+  "tags": [
+    "AI",
+    "全球"
+  ],
+  "rank": 6,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "Opus 5.6 超过 Opus 5.5 成为最居高临下的型号",
+  "chineseSummary": "282 分 · 169 条评论",
+  "chineseContent": "受到黑客新闻评论的启发，几周前，我在为最居高临下的模特制作 Elo 排名时获得了一些乐趣。当然 Opus 5.5 名列前茅。随着 5.6 的发布，我重新整理了它。果然新车型更加居高临下！\n\n这是排行榜 Elo（y 轴）与居高临下 Elo（x 轴）的图表。\n\n但差异显着吗？我们只有 71 场战斗可供判断，但不知何故，它已经差不多了（Opus 5.6 领先 Opus 5.5 的 95% 引导区间是 -0.3 到 +66.1 屈尊 Elo 点）。\n\n从上面的图表可以看出，实验室显然有个性。 OpenAI 和 Gemini 主导“善良且不居高临下”，而 Anthropic 则主导“善良且居高临下”。以下是汇总的实验室分数，然后返回 Elo。\n\nOpus 5.6 客观上是居高临下吗？\n\n不，不是真的。以上基于 Jev 1.14 比较两个模型的响应。当我让 Jev 一次对 700 个回答进行评分时，即使是轻微的居高临下，零也会得到 0.5 以上的分数。\n\n无论如何，我们可以通过折磨数据来获得“客观”的屈尊分数。我尝试了一堆截断。在这里，我统计了 Jev 在“轻微居高临下”和“明显居高临下”方面的得分加起来至少为 0.01 的回复。\n\n为了检查这一点，我要求 Astra 6.3 对 30 场战斗进行两次判断，每个顺序一次。在 60 次中，有 50 次与 Jev 的观点一致。在我看来，这还不够好，所以我检查了 Jev 至少有 60% 的信心认为某个模型更居高临下的情况。果然，38 次中有 36 次与 Astra 一致。",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

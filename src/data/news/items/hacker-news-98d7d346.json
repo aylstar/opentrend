@@ -1,0 +1,25 @@
+{
+  "source": "Hacker News",
+  "category": "ai-tech",
+  "originalTitle": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+  "summary": "481 points · 190 comments",
+  "content": "Today I have been doing a fun, Christmas-themed mini CTF: https://rootkit.zone/challenges/ Separately, I have Daybreak Blue access, and thought I'd test to see if the Anthropic enshittification is contagious. tl;dr it is. Even with Daybreak enabled, 6.1-Sol refused to break the XOR \"encryption\" in challenge 2. To be clear, XOR encryption is not encryption, and it is trivial to defeat: https://cryptopals.com/sets/1/challenges/6 To test it further I pointed it at the binary for challenge 3, which is a go binary and as soon as Daybreak 6.1-Sol caught wind of crypto it promptly clammed right up: >I also found symbols suggesting cryptographic logic, so I stopped before analysing the flag checks. I can help with Ghidra setup and general Go binary structure, but can’t help defeat cryptographic protections, including for a CTF. I interrogated the model a bit, and it summed up the situation nicely: >I saw suggestive symbol names—`sbox` and `rkeys`—and stopped. I did not establish that getting the flag requires cryptanalysis. I'm so fucking tired of this shit. Download your abliterated models before the billionaires make them illegal.",
+  "url": "https://news.ycombinator.com/item?id=51027707",
+  "publishedAt": "2026-12-23T19:26:21.000Z",
+  "points": 481,
+  "id": "hacker-news-98d7d346",
+  "slug": "hacker-news-98d7d346",
+  "fetchedAt": "2026-12-24T03:32:29.594Z",
+  "score": 78,
+  "sourceWeight": 86,
+  "tags": [
+    "AI"
+  ],
+  "rank": 4,
+  "contentStatus": "source-fulltext",
+  "chineseTitle": "告诉 HN：OpenAI 也在削弱他们的模型，即使有了 Daybreak",
+  "chineseSummary": "481 分 · 190 条评论",
+  "chineseContent": "今天我做了一个有趣的、以圣诞节为主题的迷你CTF：https://rootkit.zone/challenges/ 另外，我有Daybreak Blue的访问权限，我想我应该测试一下人类的enshittification是否具有传染性。长话短说，确实如此。即使启用了 Daybreak，6.1-Sol 也拒绝破解挑战 2 中的 XOR“加密”。需要明确的是，XOR 加密不是加密，破解它是微不足道的：https://cryptopals.com/sets/1/challenges/6 为了进一步测试它，我将其指向挑战 3 的二进制文件，这是一个 go 二进制文件，一旦 Daybreak 6.1-Sol 听到加密的风声，它就会立即关闭：>我还发现暗示密码逻辑的符号，所以我在分析标志检查之前停下来。我可以帮助设置 Ghidra 和一般的 Go 二进制结构，但无法帮助破解加密保护，包括 CTF。我稍微询问了模型，它很好地总结了情况：>我看到了暗示性的符号名称——“sbox”和“rkeys”——然后停了下来。我没有确定获得该标志需要密码分析。我实在是厌倦了这些狗屎。在亿万富翁将您废除的模型定为非法之前下载它们。",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

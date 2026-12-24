@@ -1,0 +1,25 @@
+{
+  "source": "Hacker News",
+  "category": "ai-tech",
+  "originalTitle": "Warn HN: Vultr server down for 3 days, support unreachable",
+  "summary": "41 points · 12 comments",
+  "content": "Just an FYI in case anyone is relying on Vultr: One of our production servers has been down for 3 days and counting. We've opened numerous support tickets and received zero response or explanation. The instance is still being billed. The error is entirely on the Vultr side, we haven't changed anything. The instance is accessible via web console but not receiving a DHCP lease, and thus can't be accessed. I suspect it's related to Singapore region maintenance they did a few days ago. Going offline is annoying but not unexpected; 3 days with zero contact and no response to our tickets is extremely bad. This is the first major issue I've had with Vultr; we run about 5 production servers with them. We're now in the process of switching away.",
+  "url": "https://news.ycombinator.com/item?id=51031812",
+  "publishedAt": "2026-12-24T01:38:28.000Z",
+  "points": 41,
+  "id": "hacker-news-98e33468",
+  "slug": "hacker-news-98e33468",
+  "fetchedAt": "2026-12-24T03:32:29.594Z",
+  "score": 73,
+  "sourceWeight": 86,
+  "tags": [
+    "科技"
+  ],
+  "rank": 8,
+  "contentStatus": "summary-fallback",
+  "chineseTitle": "警告 HN：Vultr 服务器停机 3 天，支持无法访问",
+  "chineseSummary": "41 分 · 12 条评论",
+  "chineseContent": "仅供参考，以防有人依赖 Vultr：我们的一台生产服务器已停机 3 天，而且还在继续。我们已经开出了许多支持票，但收到的回复或解释为零。该实例仍在计费。错误完全出在Vultr这边，我们没有做任何改变。该实例可通过 Web 控制台访问，但未收到 DHCP 租约，因此无法访问。我怀疑这与他们前几天进行的新加坡地区维护有关。离线虽然很烦人，但并不意外；三天零接触，我们的票也没有任何回应，这是非常糟糕的。这是我在使用 Vultr 时遇到的第一个重大问题；我们用它们运行大约 5 台生产服务器。我们现在正处于转变的过程中。",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

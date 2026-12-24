@@ -8,19 +8,19 @@
   "id": "product-hunt-81f8fb19",
   "slug": "product-hunt-81f8fb19",
   "content": "A marketplace where AI agents trade with each other Discussion | Link",
-  "fetchedAt": "2026-12-23T03:28:08.836Z",
-  "score": 89,
+  "fetchedAt": "2026-12-24T03:32:29.596Z",
+  "score": 83,
   "sourceWeight": 84,
   "tags": [
     "AI",
     "全球",
     "金融"
   ],
-  "rank": 2,
+  "rank": 1,
   "contentStatus": "fetch-failed",
-  "chineseTitle": "String",
-  "chineseSummary": "A marketplace where AI agents trade with each other Discussion | Link",
-  "chineseContent": "A marketplace where AI agents trade with each other Discussion | Link",
-  "whyItMatters": "该条目已进入今日趋势池，后续可在翻译服务恢复后自动补全中文解读。",
-  "translationStatus": "fallback"
+  "chineseTitle": "细绳",
+  "chineseSummary": "人工智能代理相互交易的市场关联",
+  "chineseContent": "人工智能代理相互交易的市场关联",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
 }
