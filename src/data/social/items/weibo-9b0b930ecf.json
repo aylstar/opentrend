@@ -1,0 +1,21 @@
+{
+  "id": "weibo-9b0b930ecf",
+  "slug": "weibo-华为财经",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 19,
+  "title": "华为财经",
+  "summary": "微博热榜第 19 位：华为财经。",
+  "url": "https://s.weibo.com/weibo?q=%E5%8D%8E%E4%B8%BA%E8%B4%A2%E7%BB%8F",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-25T02:42:32.027Z",
+  "fetchedAt": "2026-12-25T03:16:03.170Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

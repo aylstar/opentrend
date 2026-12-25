@@ -1,0 +1,25 @@
+{
+  "source": "The Verge",
+  "category": "ai-tech",
+  "originalTitle": "Meta ordered to stop selling smart glasses in the Netherlands",
+  "summary": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR regulations while processing footage from the cameras. In addition to immediately stopping sales of the glasses […]",
+  "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+  "publishedAt": "2026-12-24T12:34:55.000Z",
+  "id": "the-verge-6740627",
+  "slug": "the-verge-6740627",
+  "content": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe’s GDPR regulations while processing footage from the cameras. In addition to immediately stopping sales of the glasses in the Netherlands, Meta has also been ordered to stop processing recordings of Dutch residents or using them to train AI models. The company has until January 18th to comply, beyond which it faces potential penalties of €100,00 (about $107,000) per day, up to a maximum of €10 million. The penalties apply to Meta, but not to its manufacturing partner Luxottica. In the ruling, the judge pointed to the ease with which owners of Meta Glasses can film other people without their consent or awareness, questioning the effectiveness of the recording LED included by Meta. The ruling also argues that the glasses’ discreet design puts the onus on other people to identify whether a given pair of glasses are smart or not, removing their ability to comfortably be themselves in public. The cases were brought against Meta by Dutch consumer association Consumentenbond and rights groups Offlimits and The ​Firewall. “Private companies like Meta should not be allowed to insidiously introduce a surveillance state,” Eric Smit, chairman of The Firewall, said in a statement. “It is now up to policymakers to take decisive action and ensure that all spy wearables are banned.”",
+  "fetchedAt": "2026-12-25T03:15:34.520Z",
+  "score": 72,
+  "sourceWeight": 80,
+  "tags": [
+    "全球",
+    "安全"
+  ],
+  "rank": 18,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "Meta被勒令停止在荷兰销售智能眼镜",
+  "chineseSummary": "荷兰法院今天下令 Meta 停止在全国范围内销售其智能眼镜。法官发现 Meta 未能实施保护其他人隐私的保障措施，并且在处理摄像机镜头时违反了欧洲的 GDPR 法规。除了立即停止销售眼镜 [...]",
+  "chineseContent": "荷兰法院今天下令 Meta 停止在全国范围内销售其智能眼镜。法官发现 Meta 未能实施保护其他人隐私的保障措施，并且在处理摄像机镜头时违反了欧洲的 GDPR 法规。除了立即停止在荷兰销售这款眼镜外，Meta 还被勒令停止处理荷兰居民的录音或使用它们来训练人工智能模型。该公司必须在 1 月 18 日之前遵守规定，否则将面临每天 10 万欧元（约合 107,000 美元）的罚款，最高可达 1,000 万欧元。这些处罚适用于 Meta，但不适用于其制造合作伙伴 Luxottica。在裁决中，法官指出 Meta Glasses 的拥有者可以轻松地在未经他人同意或不知情的情况下拍摄他人，并对 Meta 所配备的录音 LED 的有效性提出质疑。该裁决还认为，这款眼镜的谨慎设计让其他人有责任识别这副眼镜是否智能，从而消除了他们在公共场合舒适地做自己的能力。这些案件是由荷兰消费者协会 Consumentenbond 以及权利组织 Offlimits 和 The Firewall 对 Meta 提起的。 “不应允许像 Meta 这样的私营公司阴险地引入监视状态，”防火墙主席埃里克·斯密特 (Eric Smit) 在一份声明中表示。 “现在政策制定者应该采取果断行动，确保禁止所有间谍可穿戴设备。”",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

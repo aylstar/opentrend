@@ -1,0 +1,21 @@
+{
+  "id": "weibo-cb60ebc422",
+  "slug": "weibo-年终奖10万到账",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 15,
+  "title": "年终奖10万到账",
+  "summary": "微博热榜第 15 位：年终奖10万到账。",
+  "url": "https://s.weibo.com/weibo?q=%E5%B9%B4%E7%BB%88%E5%A5%9610%E4%B8%87%E5%88%B0%E8%B4%A6",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-25T02:42:32.027Z",
+  "fetchedAt": "2026-12-25T03:16:03.170Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

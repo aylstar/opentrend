@@ -1,0 +1,21 @@
+{
+  "id": "weibo-ca29adc95c",
+  "slug": "weibo-pel补偿方案",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 10,
+  "title": "PEL补偿方案",
+  "summary": "微博热榜第 10 位：PEL补偿方案。",
+  "url": "https://s.weibo.com/weibo?q=PEL%E8%A1%A5%E5%81%BF%E6%96%B9%E6%A1%88",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-25T02:42:32.027Z",
+  "fetchedAt": "2026-12-25T03:16:03.170Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

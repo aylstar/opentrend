@@ -1,0 +1,25 @@
+{
+  "source": "Financial Times",
+  "category": "finance",
+  "originalTitle": "Trump set to impose export controls on AI chips to China",
+  "summary": "President says he will not veto the legislation even though it will ‘cause lots of problems’ amid fragile trade truce",
+  "url": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
+  "publishedAt": "2026-12-24T22:09:34.000Z",
+  "id": "financial-times-bbead861",
+  "slug": "financial-times-bbead861",
+  "content": "President says he will not veto the legislation even though it will ‘cause lots of problems’ amid fragile trade truce",
+  "fetchedAt": "2026-12-25T03:15:34.526Z",
+  "score": 80,
+  "sourceWeight": 93,
+  "tags": [
+    "AI",
+    "全球"
+  ],
+  "rank": 30,
+  "contentStatus": "fetch-failed",
+  "chineseTitle": "特朗普将对中国 AI 芯片实施出口管制",
+  "chineseSummary": "总统表示，他不会否决该立法，尽管这会在脆弱的贸易休战中“造成很多问题”",
+  "chineseContent": "总统表示，他不会否决该立法，尽管这会在脆弱的贸易休战中“造成很多问题”",
+  "whyItMatters": "这条信息属于财经市场信号，适合用于观察利率、汇率、股债商品、金融机构和宏观政策变化。",
+  "translationStatus": "translated"
+}

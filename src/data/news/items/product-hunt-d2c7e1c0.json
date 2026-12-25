@@ -1,25 +1,25 @@
 {
   "source": "Product Hunt",
   "category": "ai-tech",
-  "originalTitle": "Claude Opus 5.6",
-  "summary": "Anthropic's new model for coding, design and 3D builds Discussion | Link",
+  "originalTitle": "Claude 3D Builds",
+  "summary": "Describe an object and get a 3D model you can print Discussion | Link",
   "url": "https://www.producthunt.com/products/claude",
-  "publishedAt": "2026-12-21T20:08:49.000Z",
+  "publishedAt": "2026-12-22T06:55:12.000Z",
   "id": "product-hunt-d2c7e1c0",
   "slug": "product-hunt-d2c7e1c0",
-  "content": "Anthropic's new model for coding, design and 3D builds Discussion | Link",
-  "fetchedAt": "2026-12-23T03:28:08.835Z",
+  "content": "Describe an object and get a 3D model you can print Discussion | Link",
+  "fetchedAt": "2026-12-25T03:15:34.519Z",
   "score": 73,
   "sourceWeight": 84,
   "tags": [
     "AI",
     "全球"
   ],
-  "rank": 8,
+  "rank": 14,
   "contentStatus": "fetch-failed",
-  "chineseTitle": "Claude Opus 5.6",
-  "chineseSummary": "Anthropic's new model for coding, design and 3D builds Discussion | Link",
-  "chineseContent": "Anthropic's new model for coding, design and 3D builds Discussion | Link",
-  "whyItMatters": "该条目已进入今日趋势池，后续可在翻译服务恢复后自动补全中文解读。",
-  "translationStatus": "fallback"
+  "chineseTitle": "克劳德 3D 构建",
+  "chineseSummary": "描述一个物体并获得一个可以打印的 3D 模型关联",
+  "chineseContent": "描述一个物体并获得一个可以打印的 3D 模型关联",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
 }

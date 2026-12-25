@@ -1,24 +1,25 @@
 {
   "source": "MarketWatch",
   "category": "finance",
-  "originalTitle": "Does the stock market close early tomorrow for Christmas Eve? What’s open on Christmas Day?",
-  "summary": "The U.S. stock market will close early at 1 p.m. ET on Thursday, and stay closed Friday for Christmas Day. Banks and mail delivery will also be affected.",
+  "originalTitle": "Is the stock market open on Christmas? Will the post office deliver mail?",
+  "summary": "Friday, Dec. 25, will see plenty of closures for the holiday. Here’s how financial markets, banks and mail delivery will be affected.",
   "url": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
-  "publishedAt": "2026-12-23T21:22:00.000Z",
+  "publishedAt": "2026-12-24T21:00:00.000Z",
   "id": "marketwatch-1402ba9a",
   "slug": "marketwatch-1402ba9a",
-  "content": "The U.S. stock market will close early at 1 p.m. ET on Thursday, and stay closed Friday for Christmas Day. Banks and mail delivery will also be affected.",
-  "fetchedAt": "2026-12-24T03:32:29.600Z",
+  "content": "Friday, Dec. 25, will see plenty of closures for the holiday. Here’s how financial markets, banks and mail delivery will be affected.",
+  "fetchedAt": "2026-12-25T03:15:34.523Z",
   "score": 90,
   "sourceWeight": 84,
   "tags": [
-    "金融"
+    "金融",
+    "财经"
   ],
-  "rank": 24,
+  "rank": 12,
   "contentStatus": "fetch-failed",
-  "chineseTitle": "平安夜明天股市会提前收市吗？圣诞节那天哪里开门？",
-  "chineseSummary": "美国股市将于下午 1 点提前收市。周四东部时间，周五圣诞节期间休息。银行和邮件递送也将受到影响。",
-  "chineseContent": "美国股市将于下午 1 点提前收市。周四东部时间，周五圣诞节期间休息。银行和邮件递送也将受到影响。",
+  "chineseTitle": "圣诞节股市开市吗？邮局会送邮件吗？",
+  "chineseSummary": "12 月 25 日星期五，许多地方将因假期而关闭。以下是金融市场、银行和邮件递送将受到的影响。",
+  "chineseContent": "12 月 25 日星期五，许多地方将因假期而关闭。以下是金融市场、银行和邮件递送将受到的影响。",
   "whyItMatters": "这条信息属于财经市场信号，适合用于观察利率、汇率、股债商品、金融机构和宏观政策变化。",
   "translationStatus": "translated"
 }

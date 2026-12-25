@@ -1,0 +1,25 @@
+{
+  "source": "Hacker News",
+  "category": "ai-tech",
+  "originalTitle": "The App Store and the end of software scarcity",
+  "summary": "94 points · 76 comments",
+  "content": "Apple has spent years defending its 30% cut of App Store revenue in the EU and in courts around the world. As we&rsquo;re in the holidays here, almost the new year, I&rsquo;ve been thinking about how the software market is going to change in 2027.\n\nThere has been a lot of discussion about whether Apple needs to reinvent the App Store for AI. That is not even the most critical change Apple needs to make. The market for commercial apps is about to implode, and that will affect both third-party developers and Apple.\n\nLet&rsquo;s assume that the cost of creating most software is going to approach $0. Of course this isn&rsquo;t technically true for all apps. There will still be great apps that go above and beyond a baseline of quality. Those will require a lot of work by developers. But on average, the cost of development is going to plummet, bringing app development to many more people.\n\nThe irony is that Apple could win some of these battles over the App Store commission only to find that the business model it was trying to protect has become obsolete. The App Store needs to be reinvented, not just defended.\n\nIn 2011, I blogged about where Apple went wrong with free apps . I still believe the conclusion in that post about distribution outside the store has been proven correct over and over in the 15 years since I wrote it. And now, Apple is about to find out what happens to the App Store business when nearly all apps are free.",
+  "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
+  "publishedAt": "2026-12-24T17:56:56.000Z",
+  "points": 94,
+  "id": "hacker-news-79c142c",
+  "slug": "hacker-news-79c142c",
+  "fetchedAt": "2026-12-25T03:15:34.518Z",
+  "score": 73,
+  "sourceWeight": 86,
+  "tags": [
+    "科技"
+  ],
+  "rank": 9,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "App Store 和软件稀缺的终结",
+  "chineseSummary": "94 分 · 76 条评论",
+  "chineseContent": "苹果多年来一直在欧盟和世界各地的法庭上为其从 App Store 收入中抽取 30% 的收入进行辩护。现在正值新年假期，我一直在思考 2027 年软件市场将如何变化。\n\n关于苹果是否需要为 AI 重新设计 App Store，已经有很多讨论。这甚至还不是苹果需要做出的最关键的改变。商业应用市场即将崩溃，这将影响第三方开发商和苹果。\n\n假设创建大多数软件的成本将接近 0 美元。当然，这在技术上并不适用于所有应用程序。仍然会有超越质量基准的优秀应用程序。这些将需要开发人员做大量的工作。但平均而言，开发成本将会大幅下降，从而为更多人带来应用程序开发。\n\n具有讽刺意味的是，苹果可能赢得了一些针对应用商店委员会的战斗，却发现它试图保护的商业模式已经过时了。应用商店需要重塑，而不仅仅是捍卫。\n\n2011 年，我在博客中讨论了苹果在免费应用程序方面犯下的错误。我仍然相信，自我撰写这篇文章以来的 15 年里，关于店外分销的结论已经被一遍又一遍地证明是正确的。现在，苹果即将了解当几乎所有应用程序都是免费时，应用程序商店业务会发生什么。",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

@@ -1,0 +1,25 @@
+{
+  "source": "The Verge",
+  "category": "ai-tech",
+  "originalTitle": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+  "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was […]",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+  "publishedAt": "2026-12-24T13:08:03.000Z",
+  "id": "the-verge-c4f36f11",
+  "slug": "the-verge-c4f36f11",
+  "content": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that “we’re benefitting from their content without sharing the benefits($$).” A variety of Meta employees are quoted across the filing, which was analyzed by Jason Kint. One acknowledged that “we are disintermediating websites,” while another flagged the risk that “[w]e drive traffic away from publishers’ links.” One employee put it bluntly: “Value to users is in opposition to value to publishers.” Entrepreneur alleges that Meta used 715,000 pages from its websites to train Llama 4, in addition to content from its published books. It argues Meta intentionally designed its AI answers to prevent users clicking through to publisher websites, noting that in one internal test “only 0.24% of Meta AI’s responses shared any external citation.” Entrepreneur points out that the rise in AI tools seems to have directly affected its bottom line through book sales. After Meta released its Llama 3 model in 2024, sales of the books that most closely tracked Llama’s answers dropped by 60 percent relative to books that were less similar to Llama’s answer content. The suit also points out that while Meta was torrenting 236TB of pirated book libraries, it left uploading enabled — meaning it in turn uploaded nearly 83TB of data to other users.",
+  "fetchedAt": "2026-12-25T03:15:34.520Z",
+  "score": 72,
+  "sourceWeight": 80,
+  "tags": [
+    "AI",
+    "全球"
+  ],
+  "rank": 16,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "Meta 员工知道 AI 答案可能会“驱散出版商的流量”",
+  "chineseSummary": "《企业家》杂志和 Meta 之间的版权诉讼中未经编辑的文件直接引用了 Meta 员工的言论，讨论他们的人工智能模型对他们接受培训的网站造成的风险。一位人士承认，“我们从他们的内容中受益，但没有分享利益（$$）。”文件中引用了各种 Meta 员工的话，其中 [...]",
+  "chineseContent": "《企业家》杂志和 Meta 之间的版权诉讼中未经编辑的文件直接引用了 Meta 员工的言论，讨论他们的人工智能模型对他们接受培训的网站造成的风险。一位人士承认，“我们从他们的内容中受益，但没有分享利益（$$）。”贾森·金特 (Jason Kint) 分析了该文件中引用的各种 Meta 员工的言论。一位人士承认“我们正在使网站去中介化”，而另一位人士则指出了“我们将流量从发布商的链接中转移出去”的风险。一位员工直言不讳地说：“对用户的价值与对出版商的价值是对立的。” Entrepreneur 声称，Meta 使用其网站上的 715,000 个页面以及其出版书籍的内容来训练 Llama 4。它认为 Meta 故意设计其人工智能答案是为了阻止用户点击出版商网站，并指出在一项内部测试中“只有 0.24% 的 Meta AI 答案分享了任何外部引用。” 《企业家》指出，人工智能工具的兴起似乎直接影响了其图书销售的利润。 2024 年 Meta 发布 Llama 3 模型后，与 Llama 答案内容不太相似的书籍相比，与 Llama 答案最密切相关的书籍销量下降了 60%。诉讼还指出，虽然 Meta 正在下载 236TB 的盗版图书库，但它保留了上传功能，这意味着它又向其他用户上传了近 83TB 的数据。",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

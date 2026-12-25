@@ -1,25 +1,25 @@
 {
   "source": "Product Hunt",
   "category": "ai-tech",
-  "originalTitle": "GPT-Ada",
-  "summary": "OpenAI's new frontier model for chips, code and robots Discussion | Link",
+  "originalTitle": "ChatGPT Dot for Meetings",
+  "summary": "An AI meeting assistant that acts on your next steps Discussion | Link",
   "url": "https://www.producthunt.com/products/openai",
-  "publishedAt": "2026-12-21T14:55:25.000Z",
+  "publishedAt": "2026-12-23T05:49:32.000Z",
   "id": "product-hunt-e77c1e14",
   "slug": "product-hunt-e77c1e14",
-  "content": "OpenAI's new frontier model for chips, code and robots Discussion | Link",
-  "fetchedAt": "2026-12-23T03:28:08.836Z",
+  "content": "An AI meeting assistant that acts on your next steps Discussion | Link",
+  "fetchedAt": "2026-12-25T03:15:34.518Z",
   "score": 73,
   "sourceWeight": 84,
   "tags": [
     "AI",
     "全球"
   ],
-  "rank": 11,
+  "rank": 13,
   "contentStatus": "fetch-failed",
-  "chineseTitle": "GPT-Ada",
-  "chineseSummary": "OpenAI's new frontier model for chips, code and robots Discussion | Link",
-  "chineseContent": "OpenAI's new frontier model for chips, code and robots Discussion | Link",
-  "whyItMatters": "该条目已进入今日趋势池，后续可在翻译服务恢复后自动补全中文解读。",
-  "translationStatus": "fallback"
+  "chineseTitle": "ChatGPT 会议点",
+  "chineseSummary": "一个 AI 会议助手，可指导您下一步的行动 讨论 |关联",
+  "chineseContent": "一个 AI 会议助手，可指导您下一步的行动 讨论 |关联",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
 }
