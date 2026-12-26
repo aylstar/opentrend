@@ -1,0 +1,21 @@
+{
+  "id": "weibo-5178117c7d",
+  "slug": "weibo-厉娜-想和好",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 5,
+  "title": "厉娜 想和好",
+  "summary": "微博热榜第 5 位：厉娜 想和好。",
+  "url": "https://s.weibo.com/weibo?q=%E5%8E%89%E5%A8%9C%20%E6%83%B3%E5%92%8C%E5%A5%BD",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-25T21:51:47.229Z",
+  "fetchedAt": "2026-12-26T03:13:56.713Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

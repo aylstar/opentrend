@@ -1,0 +1,21 @@
+{
+  "id": "weibo-89593babf2",
+  "slug": "weibo-我是家乡代言人",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 3,
+  "title": "我是家乡代言人",
+  "summary": "微博热榜第 3 位：我是家乡代言人。",
+  "url": "https://s.weibo.com/weibo?q=%E6%88%91%E6%98%AF%E5%AE%B6%E4%B9%A1%E4%BB%A3%E8%A8%80%E4%BA%BA",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-25T21:51:47.229Z",
+  "fetchedAt": "2026-12-26T03:13:56.713Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

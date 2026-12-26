@@ -1,0 +1,21 @@
+{
+  "id": "weibo-e81f8dc1e9",
+  "slug": "weibo-微博星竞巅峰之夜浙江站",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 4,
+  "title": "微博星竞巅峰之夜浙江站",
+  "summary": "微博热榜第 4 位：微博星竞巅峰之夜浙江站。",
+  "url": "https://s.weibo.com/weibo?q=%E5%BE%AE%E5%8D%9A%E6%98%9F%E7%AB%9E%E5%B7%85%E5%B3%B0%E4%B9%8B%E5%A4%9C%E6%B5%99%E6%B1%9F%E7%AB%99",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-25T21:51:47.229Z",
+  "fetchedAt": "2026-12-26T03:13:56.713Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}
