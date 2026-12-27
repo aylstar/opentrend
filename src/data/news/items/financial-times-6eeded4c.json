@@ -1,0 +1,26 @@
+{
+  "source": "Financial Times",
+  "category": "finance",
+  "originalTitle": "Luxury yachts prove no safe harbour from cyber attack",
+  "summary": "Lawyers and advisers warn of rising number of incidents ranging from outsiders taking control of onboard technology to CCTV hacks used for blackmail",
+  "url": "https://www.ft.com/content/39e2236b-b402-4c71-9476-c1bde3c6e13c?syn-25a6b1a6=1",
+  "publishedAt": "2026-12-26T05:00:10.000Z",
+  "id": "financial-times-6eeded4c",
+  "slug": "financial-times-6eeded4c",
+  "content": "Lawyers and advisers warn of rising number of incidents ranging from outsiders taking control of onboard technology to CCTV hacks used for blackmail",
+  "fetchedAt": "2026-12-27T02:41:59.276Z",
+  "score": 80,
+  "sourceWeight": 93,
+  "tags": [
+    "科技",
+    "全球",
+    "安全"
+  ],
+  "rank": 29,
+  "contentStatus": "fetch-failed",
+  "chineseTitle": "事实证明，豪华游艇并没有免受网络攻击的安全港",
+  "chineseSummary": "律师和顾问警告说，从外部人员控制船上技术到用于勒索的闭路电视黑客等事件数量不断增加",
+  "chineseContent": "律师和顾问警告说，从外部人员控制船上技术到用于勒索的闭路电视黑客等事件数量不断增加",
+  "whyItMatters": "这条信息属于财经市场信号，适合用于观察利率、汇率、股债商品、金融机构和宏观政策变化。",
+  "translationStatus": "translated"
+}

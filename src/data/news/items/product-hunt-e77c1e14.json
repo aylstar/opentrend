@@ -1,25 +1,26 @@
 {
   "source": "Product Hunt",
   "category": "ai-tech",
-  "originalTitle": "ChatGPT Dot for Meetings",
-  "summary": "An AI meeting assistant that acts on your next steps Discussion | Link",
+  "originalTitle": "GPT-6.2 Cyber",
+  "summary": "OpenAI's security model for exploits, patches and binaries Discussion | Link",
   "url": "https://www.producthunt.com/products/openai",
-  "publishedAt": "2026-12-23T05:49:32.000Z",
+  "publishedAt": "2026-12-21T20:51:09.000Z",
   "id": "product-hunt-e77c1e14",
   "slug": "product-hunt-e77c1e14",
-  "content": "An AI meeting assistant that acts on your next steps Discussion | Link",
-  "fetchedAt": "2026-12-25T03:15:34.518Z",
-  "score": 73,
+  "content": "OpenAI's security model for exploits, patches and binaries Discussion | Link",
+  "fetchedAt": "2026-12-27T02:41:59.270Z",
+  "score": 69,
   "sourceWeight": 84,
   "tags": [
     "AI",
-    "全球"
+    "全球",
+    "安全"
   ],
-  "rank": 13,
+  "rank": 16,
   "contentStatus": "fetch-failed",
-  "chineseTitle": "ChatGPT 会议点",
-  "chineseSummary": "一个 AI 会议助手，可指导您下一步的行动 讨论 |关联",
-  "chineseContent": "一个 AI 会议助手，可指导您下一步的行动 讨论 |关联",
+  "chineseTitle": "GPT-6.2 网络",
+  "chineseSummary": "OpenAI 的漏洞利用、补丁和二进制文件的安全模型关联",
+  "chineseContent": "OpenAI 的漏洞利用、补丁和二进制文件的安全模型关联",
   "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
   "translationStatus": "translated"
 }

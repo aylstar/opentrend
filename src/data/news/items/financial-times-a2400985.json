@@ -1,0 +1,26 @@
+{
+  "source": "Financial Times",
+  "category": "finance",
+  "originalTitle": "Global real house prices suffer longest losing streak since 2008",
+  "summary": "Rises in interest rates and strains on household budgets have put pressure on property markets in many economies",
+  "url": "https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759?syn-25a6b1a6=1",
+  "publishedAt": "2026-12-26T14:00:09.000Z",
+  "id": "financial-times-a2400985",
+  "slug": "financial-times-a2400985",
+  "content": "Rises in interest rates and strains on household budgets have put pressure on property markets in many economies",
+  "fetchedAt": "2026-12-27T02:41:59.276Z",
+  "score": 90,
+  "sourceWeight": 93,
+  "tags": [
+    "全球",
+    "金融",
+    "财经"
+  ],
+  "rank": 1,
+  "contentStatus": "fetch-failed",
+  "chineseTitle": "全球实际房价遭遇2008年以来最长连续下跌",
+  "chineseSummary": "利率上升和家庭预算紧张给许多经济体的房地产市场带来压力",
+  "chineseContent": "利率上升和家庭预算紧张给许多经济体的房地产市场带来压力",
+  "whyItMatters": "这条信息属于财经市场信号，适合用于观察利率、汇率、股债商品、金融机构和宏观政策变化。",
+  "translationStatus": "translated"
+}

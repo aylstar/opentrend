@@ -1,0 +1,25 @@
+{
+  "source": "Hacker News",
+  "category": "ai-tech",
+  "originalTitle": "Tell HN: Everyone is building something and no one is using anything",
+  "summary": "1365 points · 985 comments",
+  "content": "We have a serious supply and demand problem in software right now. There are thousands of amazing non \"fire and forget slop\" projects being released every single day but no one is actually installing and using any of it. Every person that is part of a niche community or used to be the audience is now spending all their time building their own thing for their community of users to also not try because they are all building their own things. All this code needs direction we are drowning in it and no one is acting as any kind of ringleader, many of these agents would be better off giving people a multiple choice list of things they want their tokens going to and letting larger scale orgs define the tasks so we could at least get something of value out on the other side.",
+  "url": "https://news.ycombinator.com/item?id=51061881",
+  "publishedAt": "2026-12-26T15:10:46.000Z",
+  "points": 1365,
+  "id": "hacker-news-990d7bc3",
+  "slug": "hacker-news-990d7bc3",
+  "fetchedAt": "2026-12-27T02:41:59.269Z",
+  "score": 77,
+  "sourceWeight": 86,
+  "tags": [
+    "全球"
+  ],
+  "rank": 2,
+  "contentStatus": "summary-fallback",
+  "chineseTitle": "告诉 HN：每个人都在建造一些东西，但没有人在使用任何东西",
+  "chineseSummary": "1365 分 · 985 条评论",
+  "chineseContent": "我们现在在软件方面存在严重的供需问题。每天都有数千个令人惊叹的非“一劳永逸”项目发布，但没有人真正安装和使用其中任何一个。作为利基社区的一部分或曾经是受众的每个人现在都在花费所有时间为他们的用户社区构建自己的东西，而不是尝试，因为他们都在构建自己的东西。所有这些代码都需要方向，我们淹没在其中，没有人充当任何类型的头目，这些代理中的许多人最好为人们提供他们想要代币去往的事物的多项选择列表，并让更大规模的组织定义任务，这样我们至少可以从另一方获得一些有价值的东西。",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

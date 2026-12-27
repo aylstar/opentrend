@@ -1,0 +1,21 @@
+{
+  "id": "weibo-a131f938df",
+  "slug": "weibo-现在就出发-资源位",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 15,
+  "title": "现在就出发 资源位",
+  "summary": "微博热榜第 15 位：现在就出发 资源位。",
+  "url": "https://s.weibo.com/weibo?q=%E7%8E%B0%E5%9C%A8%E5%B0%B1%E5%87%BA%E5%8F%91%20%E8%B5%84%E6%BA%90%E4%BD%8D",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-27T02:32:28.512Z",
+  "fetchedAt": "2026-12-27T02:44:21.274Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

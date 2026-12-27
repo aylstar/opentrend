@@ -1,0 +1,94 @@
+{
+  "slug": "2026-12-27",
+  "date": "2026-12-27",
+  "title": "2026年12月27日 GitHub 趋势项目报告",
+  "description": "汇总 GitHub 周榜和月榜项目，面向国内用户提供中文解读、部署判断和商业价值筛选。",
+  "generatedAt": "2026-12-27T02:41:43.000Z",
+  "stats": {
+    "totalProjects": 20,
+    "weeklyProjects": 10,
+    "monthlyProjects": 10,
+    "averageRecommendation": 2.5
+  },
+  "sections": {
+    "recommended": [
+      "sickn33__agentic-awesome-skills",
+      "baarai__artex",
+      "langbot-app__langbot"
+    ],
+    "weekly": [
+      "google__gnm",
+      "leonxlnx__cinetic",
+      "kalil0321__reverse-api-engineer",
+      "deepseek-ai__3fs",
+      "fastrepl__anarlog",
+      "nvidia__garak",
+      "hkuds__vibe-trading",
+      "sickn33__agentic-awesome-skills",
+      "thysrael__horizon",
+      "immich-app__immich"
+    ],
+    "monthly": [
+      "baarai__artex",
+      "jesdga95__basalt",
+      "p-e-w__heretic",
+      "langbot-app__langbot",
+      "openai__plugins",
+      "stablyai__orca",
+      "voltagent__awesome-design-md",
+      "google-gemini__gemini-skills",
+      "mksglu__context-mode",
+      "mengto__skills"
+    ],
+    "commercial": [
+      "google__gnm",
+      "leonxlnx__cinetic",
+      "kalil0321__reverse-api-engineer",
+      "deepseek-ai__3fs",
+      "fastrepl__anarlog",
+      "nvidia__garak"
+    ],
+    "deployable": [
+      "google__gnm",
+      "leonxlnx__cinetic",
+      "kalil0321__reverse-api-engineer",
+      "deepseek-ai__3fs",
+      "fastrepl__anarlog",
+      "nvidia__garak"
+    ],
+    "risky": [
+      "google__gnm",
+      "leonxlnx__cinetic",
+      "kalil0321__reverse-api-engineer",
+      "deepseek-ai__3fs",
+      "fastrepl__anarlog",
+      "nvidia__garak"
+    ]
+  },
+  "summary": {
+    "overview": "本期共纳入 20 个项目，其中周趋势 10 个、月趋势 10 个。筛选重点不是热度本身，而是项目是否具备明确场景、可部署性、商业复用价值和持续跟踪意义。",
+    "conclusion": "建议先把高推荐项目作为选型观察池，再对部署成本、许可协议、数据安全和国内网络依赖进行人工复核。对商业用户而言，真正有价值的是把热门项目转化为可验证的内部效率工具、客户解决方案或学习样本。"
+  },
+  "projectSlugs": [
+    "google__gnm",
+    "leonxlnx__cinetic",
+    "kalil0321__reverse-api-engineer",
+    "deepseek-ai__3fs",
+    "fastrepl__anarlog",
+    "nvidia__garak",
+    "hkuds__vibe-trading",
+    "sickn33__agentic-awesome-skills",
+    "thysrael__horizon",
+    "immich-app__immich",
+    "baarai__artex",
+    "jesdga95__basalt",
+    "p-e-w__heretic",
+    "langbot-app__langbot",
+    "openai__plugins",
+    "stablyai__orca",
+    "voltagent__awesome-design-md",
+    "google-gemini__gemini-skills",
+    "mksglu__context-mode",
+    "mengto__skills"
+  ]
+}

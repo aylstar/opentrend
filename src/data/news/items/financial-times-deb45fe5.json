@@ -1,0 +1,25 @@
+{
+  "source": "Financial Times",
+  "category": "finance",
+  "originalTitle": "Russia launches missile strikes on Ukraine as ceasefire ends",
+  "summary": "At least one person killed and 13 injured as parts of Kyiv were left without power and water",
+  "url": "https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e",
+  "publishedAt": "2026-12-26T13:23:33.000Z",
+  "id": "financial-times-deb45fe5",
+  "slug": "financial-times-deb45fe5",
+  "content": "At least one person killed and 13 injured as parts of Kyiv were left without power and water",
+  "fetchedAt": "2026-12-27T02:41:59.276Z",
+  "score": 80,
+  "sourceWeight": 93,
+  "tags": [
+    "全球",
+    "产品"
+  ],
+  "rank": 27,
+  "contentStatus": "fetch-failed",
+  "chineseTitle": "停火结束后俄罗斯对乌克兰发动导弹袭击",
+  "chineseSummary": "基辅部分地区断电断水，造成至少 1 人死亡、13 人受伤",
+  "chineseContent": "基辅部分地区断电断水，造成至少 1 人死亡、13 人受伤",
+  "whyItMatters": "这条信息属于财经市场信号，适合用于观察利率、汇率、股债商品、金融机构和宏观政策变化。",
+  "translationStatus": "translated"
+}
