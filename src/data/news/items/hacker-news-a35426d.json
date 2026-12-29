@@ -1,0 +1,25 @@
+{
+  "source": "Hacker News",
+  "category": "ai-tech",
+  "originalTitle": "Time to DeClaude",
+  "summary": "1430 points · 317 comments",
+  "content": "Claude adds cross-project messaging with permission controls in paid beta\n\nAnthropic announced on December 22 that users of Claude's Pro, Max and Ultra plans can try messaging between projects. The first request to another project prompts for either one-time or continuing permission; messaging can also be disabled in project settings.",
+  "url": "https://de-claude.net/",
+  "publishedAt": "2026-12-28T20:36:07.000Z",
+  "points": 1430,
+  "id": "hacker-news-a35426d",
+  "slug": "hacker-news-a35426d",
+  "fetchedAt": "2026-12-29T04:47:51.820Z",
+  "score": 78,
+  "sourceWeight": 86,
+  "tags": [
+    "科技"
+  ],
+  "rank": 4,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "Time to DeClaude",
+  "chineseSummary": "1430 points · 317 comments",
+  "chineseContent": "Claude adds cross-project messaging with permission controls in paid beta\n\nAnthropic announced on December 22 that users of Claude's Pro, Max and Ultra plans can try messaging between projects. The first request to another project prompts for either one-time or continuing permission; messaging can also be disabled in project settings.",
+  "whyItMatters": "该条目已进入今日趋势池，后续可在翻译服务恢复后自动补全中文解读。",
+  "translationStatus": "fallback"
+}

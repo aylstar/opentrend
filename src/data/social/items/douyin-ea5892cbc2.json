@@ -1,0 +1,21 @@
+{
+  "id": "douyin-ea5892cbc2",
+  "slug": "douyin-今日辟谣",
+  "platform": "douyin",
+  "platformLabel": "抖音",
+  "rank": 13,
+  "title": "今日辟谣",
+  "summary": "抖音热榜第 13 位：今日辟谣。",
+  "url": "https://www.douyin.com/search/%E4%BB%8A%E6%97%A5%E8%BE%9F%E8%B0%A3?type=general",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-29T04:32:33.618Z",
+  "fetchedAt": "2026-12-29T04:48:19.554Z",
+  "tags": [
+    "抖音",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "weibo-307d897cca",
+  "slug": "weibo-pel",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 19,
+  "title": "PEL",
+  "summary": "微博热榜第 19 位：PEL。",
+  "url": "https://s.weibo.com/weibo?q=PEL",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-29T04:32:33.618Z",
+  "fetchedAt": "2026-12-29T04:48:19.888Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

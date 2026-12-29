@@ -1,0 +1,25 @@
+{
+  "source": "The Verge",
+  "category": "ai-tech",
+  "originalTitle": "Springer Nature’s websites have been offline for days after a cyberattack",
+  "summary": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Nature said in a LinkedIn post on Friday that it had \"proactively suspended some systems\" while it investigated the cybersecurity incident, noting that \"there is currently no […]",
+  "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+  "publishedAt": "2026-12-28T15:46:39.000Z",
+  "id": "the-verge-793cf599",
+  "slug": "the-verge-793cf599",
+  "content": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Nature said in a LinkedIn post on Friday that it had “proactively suspended some systems” while it investigated the cybersecurity incident, noting that “there is currently no evidence that customer data has been impacted.” The outage has cut off researchers’ online access to Nature’s thousands of peer-reviewed articles that are among the most-cited papers in the world. Springer Nature didn’t immediately respond to a request for comment. The company said in a December 27th notice that it plans to bring its systems back online after it has finished investigating, although it doesn’t give an exact timeline: > It is anticipated that access will be restored in a phased approach starting in the coming week. For the time being, websites and publishing systems remain suspended. There is no evidence that research records have been impacted.",
+  "fetchedAt": "2026-12-29T04:47:51.822Z",
+  "score": 72,
+  "sourceWeight": 80,
+  "tags": [
+    "全球",
+    "安全"
+  ],
+  "rank": 13,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "Springer Nature’s websites have been offline for days after a cyberattack",
+  "chineseSummary": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Nature said in a LinkedIn post on Friday that it had \"proactively suspended some systems\" while it investigated the cybersecurity incident, noting that \"there is currently no […]",
+  "chineseContent": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Nature said in a LinkedIn post on Friday that it had “proactively suspended some systems” while it investigated the cybersecurity incident, noting that “there is currently no evidence that customer data has been impacted.” The outage has cut off researchers’ online access to Nature’s thousands of peer-reviewed articles that are among the most-cited papers in the world. Springer Nature didn’t immediately respond to a request for comment. The company said in a December 27th notice that it plans to bring its systems back online after it has finished investigating, although it doesn’t give an exact timeline: > It is anticipated that access will be restored in a phased approach starting in the coming week. For the time being, websites and publishing systems remain suspended. There is no evidence that research records have been impacted.",
+  "whyItMatters": "该条目已进入今日趋势池，后续可在翻译服务恢复后自动补全中文解读。",
+  "translationStatus": "fallback"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "weibo-8b2689c157",
+  "slug": "weibo-飞马事变",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 9,
+  "title": "飞马事变",
+  "summary": "微博热榜第 9 位：飞马事变。",
+  "url": "https://s.weibo.com/weibo?q=%E9%A3%9E%E9%A9%AC%E4%BA%8B%E5%8F%98",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-29T04:32:33.618Z",
+  "fetchedAt": "2026-12-29T04:48:19.888Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

@@ -1,0 +1,75 @@
+{
+  "slug": "2026-12-29",
+  "date": "2026-12-29",
+  "title": "2026-12-29 社媒雷达日报",
+  "description": "小红书、抖音、微博每日热榜聚合。",
+  "generatedAt": "2026-12-29T04:48:19.892Z",
+  "stats": {
+    "totalItems": 50,
+    "xiaohongshuItems": 10,
+    "douyinItems": 20,
+    "weiboItems": 20
+  },
+  "sections": {
+    "xiaohongshu": [
+      "xiaohongshu-b91a43aba1",
+      "xiaohongshu-eed2f2c42c",
+      "xiaohongshu-dcf0cec246",
+      "xiaohongshu-c42214c777",
+      "xiaohongshu-a9819ff066",
+      "xiaohongshu-41e51c7b98",
+      "xiaohongshu-ac6435de2e",
+      "xiaohongshu-f49341a3c9",
+      "xiaohongshu-5ba1941f97",
+      "xiaohongshu-54772be403"
+    ],
+    "douyin": [
+      "douyin-ee1c0b57f5",
+      "douyin-d50d21bc53",
+      "douyin-403244780d",
+      "douyin-52d88728d1",
+      "douyin-c1bda7e29b",
+      "douyin-326da21f17",
+      "douyin-f146a4b7a0",
+      "douyin-4764ae7720",
+      "douyin-70968441c5",
+      "douyin-ba47e606e0",
+      "douyin-e6b4381804",
+      "douyin-650c31bc67",
+      "douyin-ea5892cbc2",
+      "douyin-7dd232196b",
+      "douyin-099d266977",
+      "douyin-f4222c8e2f",
+      "douyin-156b1aa8a6",
+      "douyin-6310194022",
+      "douyin-07ebe61381",
+      "douyin-70effe0602"
+    ],
+    "weibo": [
+      "weibo-e08dde0a17",
+      "weibo-88be960854",
+      "weibo-cae34add40",
+      "weibo-836ef76be5",
+      "weibo-bb38ea1863",
+      "weibo-155729a12d",
+      "weibo-068de71531",
+      "weibo-00f9ceed30",
+      "weibo-8b2689c157",
+      "weibo-d88124a54b",
+      "weibo-2bfceb1ffe",
+      "weibo-91f35b376a",
+      "weibo-05d3bdf6bb",
+      "weibo-541c9ff44c",
+      "weibo-28a89a46b1",
+      "weibo-42c89f3e6f",
+      "weibo-88648f6e6c",
+      "weibo-3465c8035b",
+      "weibo-307d897cca",
+      "weibo-6d4321e7e4"
+    ]
+  },
+  "sources": [
+    "Fallback",
+    "UAPI Hotboard"
+  ]
+}
