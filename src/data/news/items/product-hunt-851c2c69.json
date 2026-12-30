@@ -1,0 +1,25 @@
+{
+  "source": "Product Hunt",
+  "category": "ai-tech",
+  "originalTitle": "TinyASR by Telegram",
+  "summary": "Offline speech to text in 75 languages, about 35 MB a model Discussion | Link",
+  "url": "https://www.producthunt.com/products/telegram-messenger",
+  "publishedAt": "2026-12-28T12:18:27.000Z",
+  "id": "product-hunt-851c2c69",
+  "slug": "product-hunt-851c2c69",
+  "content": "Offline speech to text in 75 languages, about 35 MB a model Discussion | Link",
+  "fetchedAt": "2026-12-30T03:36:05.111Z",
+  "score": 73,
+  "sourceWeight": 84,
+  "tags": [
+    "AI",
+    "全球"
+  ],
+  "rank": 11,
+  "contentStatus": "fetch-failed",
+  "chineseTitle": "Telegram 的 TinyASR",
+  "chineseSummary": "75 种语言的离线语音转文本，一个模型约 35 MB 讨论 |关联",
+  "chineseContent": "75 种语言的离线语音转文本，一个模型约 35 MB 讨论 |关联",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

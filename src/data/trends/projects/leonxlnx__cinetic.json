@@ -8,12 +8,12 @@
   "language": "TypeScript",
   "githubUrl": "https://github.com/Leonxlnx/cinetic",
   "docsUrl": "",
-  "stars": 15313,
-  "forks": 968,
-  "openIssues": 76,
+  "stars": 15859,
+  "forks": 1019,
+  "openIssues": 72,
   "license": "MIT",
   "pushedAt": "2026-12-26T18:28:23Z",
-  "updatedAt": "2026-12-29T04:44:49Z",
+  "updatedAt": "2026-12-30T03:35:19Z",
   "createdAt": "2026-09-28T22:57:22Z",
   "archived": false,
   "trendWindows": [
@@ -25,14 +25,14 @@
   ],
   "recommendation": 2,
   "readmeExcerpt": "<h1 align=\"center\">\n  <a href=\"https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3.1-launch.mp4\">\n    <img src=\"https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3.1-launch.gif\" alt=\"Cinetic 3.1. A butterfly flies out of the word video and the letters follow the cursor.\" width=\"752\">\n  </a>\n</h1>\n\n<p align=\"center\">\n  <a href=\"https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3.1-launch.mp4\"><b>Watch with sound</b></a> · 40 seconds · 1080p60 ·\n  <a href=\"https://github.com/Leonxlnx/cinetic/blob/media/cinetic-v3.1-launch.en.vtt\">Captions</a> ·\n  <a href=\"https://github.com/Leonxlnx/cinetic/blob/media/cinetic-v3.1-launch.credits.md\">Credits</a> ·\n  <a href=\"https://github.com/Leonxlnx/cinetic/releases/download/v3.1.0/Cinetic-3.1-Source.zip\">Film source</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/sponsors/Leonxlnx\"><img src=\".github/sponsor.svg\" alt=\"Sponsor Leon Lin on GitHub\"></a>\n</p>\n\n**Cinetic Studio** is a motion design skill for coding agents. Give your agent a brief for a launch, a feature demo, a product update or an explainer. Cinetic Studio helps it write the script, animate the artwork, cut to music and check the export. You get the film **and the code to change it**.\n\n**New in 3.1** · Put a moving shot inside a word, bend type along a path and [time each word to your voice](skills/cinetic-studio/assets/phrasing.html). The [motion design guide](skills/cinetic-studio/references/motion-design.md) shows how to build a scene around a single line.\n\n<p align=\"center\">\n  <a href=\"#install-studio\">Install Studio</a> ·\n  <a href=\"examples/jump\">Try the edit</a> ·\n  <a href=\"examples/launch\">Study the cut</a> ·\n  <a href=\"docs/studio.md\">Field guide</a>\n</p>\n\n## Install Studio\n\nFor the version in this checkout, copy [`skills/cinetic-studio`](skills/cinetic-studio) into your agent’s skills directory. Keep the folder name and contents intact.\n\nFor the version on the default branch, run this in your terminal.\n\n```sh\nnpx skills add Leonxlnx/cinetic --skill cinetic-studio\n```\n\nThe [published downloads](https://github.com/Leonxlnx/cinetic/releases/latest) include a ZIP and a `.skill` file. Pick one installation method.\n\n### Codex and Claude Code plugins\n\nBoth plugins include Studio and the [Cinetic 2 Remotion kit](docs/setup.md). For new films, ask your agent to use Cinetic Studio. Existing projects can continue using `cinetic`.\n\n**Codex CLI** · Run these commands in your terminal.\n\n```sh\ncodex plugin marketplace add Leonxlnx/cinetic\ncodex plugin add cinetic@cinetic\n```\n\n**Claude Code** · Run these commands one at a time inside Claude Code.\n\n```text\n/plugin marketplace add Leonxlnx/cinetic\n/plugin install cinetic@cinetic\n```\n\n### Rendering locally\n\n**Tools** · The direction guides work with your renderer. The bundled local tools use Python 3.10+ and FFmpeg with libx264 and ffprobe. For the drawing, audio and review tools, run this in the film project’s Python environment.\n\n```sh\npython -m pi",
-  "generatedAt": "2026-12-29T04:47:26.939Z",
+  "generatedAt": "2026-12-30T03:35:47.135Z",
   "analysis": {
     "oneLine": "cinetic 是一个偏反检测场景的自动化浏览器项目，适合用于提升自动化浏览器在测试、采集和复杂网页交互中的兼容性。",
     "problem": "常规 Playwright 或 Chromium 在部分站点容易被自动化检测拦截，影响测试和合规采集流程",
     "audience": "自动化测试团队、数据采集团队、浏览器自动化开发者",
     "detailParagraphs": [
       "cinetic 更准确地说是一个偏反检测场景的自动化浏览器项目，而不是一个只因为短期热度上榜的仓库。对国内用户来说，判断重点不应停留在 README 的自我描述，而要看它是否能解决一个真实、可复用、可持续维护的工作流问题：常规 Playwright 或 Chromium 在部分站点容易被自动化检测拦截，影响测试和合规采集流程。",
-      "如果把它放进实际使用场景，cinetic 的价值主要来自提升自动化浏览器在测试、采集和复杂网页交互中的兼容性。当前 Star 约 15,313，说明它已经具备一定社区关注度，但商业用户更需要继续验证三件事：是否能嵌入现有业务流程，是否能由团队基于 TypeScript 技术栈持续维护，以及是否能形成稳定交付而不是一次性 Demo。",
+      "如果把它放进实际使用场景，cinetic 的价值主要来自提升自动化浏览器在测试、采集和复杂网页交互中的兼容性。当前 Star 约 15,859，说明它已经具备一定社区关注度，但商业用户更需要继续验证三件事：是否能嵌入现有业务流程，是否能由团队基于 TypeScript 技术栈持续维护，以及是否能形成稳定交付而不是一次性 Demo。",
       "从商业化和私有化角度看，可作为自动化链路的底层工具，但在商业化使用前必须明确合规边界，不能把反检测能力直接用于绕过平台规则。应重点核对浏览器补丁来源、运行镜像、系统依赖、并发稳定性和服务器资源消耗。当前最需要警惕的是：合规风险和安全风险高于普通工具，必须避免用于违反目标网站条款的场景。因此建议先用一个小范围真实任务做部署测试，再决定它适合作为内部工具、客户方案组件，还是仅作为趋势观察样本。"
     ],
     "scenarios": [

@@ -8,19 +8,19 @@
   "id": "reuters-212c4442",
   "slug": "reuters-212c4442",
   "content": "World stocks under pressure, dollar gains after US strike on Cuba &nbsp;&nbsp; Reuters",
-  "fetchedAt": "2026-12-29T04:47:51.830Z",
-  "score": 90,
+  "fetchedAt": "2026-12-30T03:36:05.118Z",
+  "score": 84,
   "sourceWeight": 94,
   "tags": [
     "全球",
     "金融",
     "财经"
   ],
-  "rank": 7,
+  "rank": 22,
   "contentStatus": "article-extracted",
-  "chineseTitle": "World stocks under pressure, dollar gains after US strike on Cuba",
-  "chineseSummary": "World stocks under pressure, dollar gains after US strike on Cuba &nbsp;&nbsp; Reuters",
-  "chineseContent": "World stocks under pressure, dollar gains after US strike on Cuba &nbsp;&nbsp; Reuters",
-  "whyItMatters": "该条目已进入今日趋势池，后续可在翻译服务恢复后自动补全中文解读。",
-  "translationStatus": "fallback"
+  "chineseTitle": "美国打击古巴后，世界股市承压，美元上涨",
+  "chineseSummary": "美国打击古巴后世界股市承压，美元上涨 路透",
+  "chineseContent": "美国打击古巴后世界股市承压，美元上涨 路透",
+  "whyItMatters": "这条信息属于财经市场信号，适合用于观察利率、汇率、股债商品、金融机构和宏观政策变化。",
+  "translationStatus": "translated"
 }

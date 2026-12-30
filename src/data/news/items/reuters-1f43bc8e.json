@@ -8,19 +8,19 @@
   "id": "reuters-1f43bc8e",
   "slug": "reuters-1f43bc8e",
   "content": "Russian oil exports beyond China, India remain limited in 2026 despite new market plans, LSEG data shows &nbsp;&nbsp; Reuters",
-  "fetchedAt": "2026-12-29T04:47:51.830Z",
-  "score": 90,
+  "fetchedAt": "2026-12-30T03:36:05.118Z",
+  "score": 84,
   "sourceWeight": 94,
   "tags": [
     "全球",
     "金融",
     "财经"
   ],
-  "rank": 8,
+  "rank": 23,
   "contentStatus": "article-extracted",
-  "chineseTitle": "Russian oil exports beyond China, India remain limited in 2026 despite new market plans, LSEG data shows",
-  "chineseSummary": "Russian oil exports beyond China, India remain limited in 2026 despite new market plans, LSEG data shows &nbsp;&nbsp; Reuters",
-  "chineseContent": "Russian oil exports beyond China, India remain limited in 2026 despite new market plans, LSEG data shows &nbsp;&nbsp; Reuters",
-  "whyItMatters": "该条目已进入今日趋势池，后续可在翻译服务恢复后自动补全中文解读。",
-  "translationStatus": "fallback"
+  "chineseTitle": "伦敦证券交易所数据显示，尽管有新的市场计划，2026年俄罗斯对中国和印度以外的石油出口仍然有限",
+  "chineseSummary": "伦敦证券交易所数据显示，尽管有新的市场计划，2026 年俄罗斯对中国和印度以外的石油出口仍然有限 路透",
+  "chineseContent": "伦敦证券交易所数据显示，尽管有新的市场计划，2026 年俄罗斯对中国和印度以外的石油出口仍然有限 路透",
+  "whyItMatters": "这条信息属于财经市场信号，适合用于观察利率、汇率、股债商品、金融机构和宏观政策变化。",
+  "translationStatus": "translated"
 }

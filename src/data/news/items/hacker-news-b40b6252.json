@@ -1,0 +1,26 @@
+{
+  "source": "Hacker News",
+  "category": "ai-tech",
+  "originalTitle": "Small, quirky, needy: building language models from scratch [video]",
+  "summary": "246 points · 27 comments",
+  "content": "Language is a decentralised system. It lives in every one of us and reflects our culture, knowledge and beliefs in an extremely personal way. It also encodes our finitude: individually, there is only so much we can say, we often need others to speak for us when we come to the limits of what we know or can express. In linguistics, this diversity is regarded as a major drive for language change and even conceptual innovation.\n\nArtificial language systems could, in principle, be built the way we are: small, quirky and needy. Instead, corporate LLMs aggregate our collective data to build a monolithic simulacrum of human verbal behaviour. This has consequences for the way chatbots mediate our interactions with the world and more fundamentally, for our relation to our language faculty.\n\nThis talk asks what language technology would look like if it were built collectively to resemble us. I will present a framework for training tiny chatbots entirely from scratch, with self-made data, and show how the end products are faulty, incomplete and personal -- just like humans. I will demonstrate how the interaction with such systems not only develops our understanding of the corporate models but also allows us to intervene in their processes, transforming them into a medium for experimentation.\n\nThe talk will include a presentation of a tiny AI model built for the philosophical series \"Maschinenraum der Zukunft\" (in collaboration with Eva von Redecker and Fulvia Modica at the Schauspielhaus Hamburg), as well as another system built for the Frankfurt-based digital space \"display\".\n\nMore details can be found on the chatbots at those URLs: Maschinenraum der Zukunft (the chatbot): https://www.botchen.org/ Maschinenraum der Zukunft (the show): https://schauspielhaus.de/maschinenraum-der-zukunft display: https://d-i-s-p-l-a-y.de/de/events/how-to-raise-a-chatbot\n\nLicensed to the public under http://creativecommons.org/licenses/by/4.0\n\nThis Talk was translated into multiple languages. The files available for download contain all languages as separate audio-tracks. Most desktop video players allow you to choose between them.\n\nPlease look for \"audio tracks\" in your desktop video player.",
+  "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+  "publishedAt": "2026-12-29T16:30:26.000Z",
+  "points": 246,
+  "id": "hacker-news-b40b6252",
+  "slug": "hacker-news-b40b6252",
+  "fetchedAt": "2026-12-30T03:36:05.111Z",
+  "score": 75,
+  "sourceWeight": 86,
+  "tags": [
+    "AI",
+    "视频"
+  ],
+  "rank": 7,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "小、古怪、需要：从头开始构建语言模型 [视频]",
+  "chineseSummary": "246 分 · 27 条评论",
+  "chineseContent": "语言是一个分散的系统。它存在于我们每个人的内心，并以一种极其个人化的方式反映我们的文化、知识和信仰。它还编码了我们的有限性：就个人而言，我们能说的只有这么多，当我们达到我们所知道或能表达的极限时，我们常常需要别人为我们说话。在语言学中，这种多样性被视为语言变革甚至概念创新的主要驱动力。\n\n原则上，人工语言系统可以按照我们现在的方式构建：小型、古怪且需要帮助。相反，企业法学硕士会汇总我们的集体数据，以构建人类言语行为的整体模拟。这对聊天机器人调解我们与世界互动的方式产生了影响，更根本的是，对我们与语言能力的关系产生了影响。\n\n本次演讲探讨的是，如果语言技术是像我们一样共同构建的，那么它会是什么样子。我将提出一个框架，用于使用自制数据完全从头开始训练微型聊天机器人，并展示最终产品如何有缺陷、不完整和个人化——就像人类一样。我将展示与此类系统的交互如何不仅发展我们对公司模式的理解，而且使我们能够干预它们的流程，将它们转变为实验媒介。\n\n演讲将包括介绍为哲学系列“Maschinenraum der Zukunft”（与汉堡戏剧院的 Eva von Redecker 和 Fulvia Modica 合作）构建的微型人工智能模型，以及为法兰克福数字空间“显示”构建的另一个系统。\n\n有关聊天机器人的更多详细信息，请访问这些 URL： Maschinenraum der Zukunft（聊天机器人）：https://www.botchen.org/ Maschinenraum der Zukunft（表演）：https://schhauspielhaus.de/maschinenraum-der-zukunft 显示：https://d-i-s-p-l-a-y.de/de/events/how-to-raise-a-chatbot\n\n根据 http://creativecommons.org/licenses/by/4.0 向公众许可\n\n本次演讲被翻译成多种语言。可供下载的文件包含所有语言作为单独的音轨。大多数桌面视频播放器允许您在它们之间进行选择。\n\n请在桌面视频播放器中查找“音轨”。",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

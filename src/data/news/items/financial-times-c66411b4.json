@@ -1,0 +1,25 @@
+{
+  "source": "Financial Times",
+  "category": "finance",
+  "originalTitle": "FBI investigates theft of Google’s state of the art AI model",
+  "summary": "A hacker stole code from the Gemini 4 Carbon model, with advanced capabilities in cyber security, coding and scientific reasoning",
+  "url": "https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54?syn-25a6b1a6=1",
+  "publishedAt": "2026-12-29T19:11:29.000Z",
+  "id": "financial-times-c66411b4",
+  "slug": "financial-times-c66411b4",
+  "content": "A hacker stole code from the Gemini 4 Carbon model, with advanced capabilities in cyber security, coding and scientific reasoning",
+  "fetchedAt": "2026-12-30T03:36:05.116Z",
+  "score": 80,
+  "sourceWeight": 93,
+  "tags": [
+    "AI",
+    "安全"
+  ],
+  "rank": 29,
+  "contentStatus": "fetch-failed",
+  "chineseTitle": "FBI 调查谷歌最先进的 AI 模型被盗事件",
+  "chineseSummary": "黑客窃取了 Gemini 4 Carbon 模型的代码，该模型具有网络安全、编码和科学推理方面的先进能力",
+  "chineseContent": "黑客窃取了 Gemini 4 Carbon 模型的代码，该模型具有网络安全、编码和科学推理方面的先进能力",
+  "whyItMatters": "这条信息属于财经市场信号，适合用于观察利率、汇率、股债商品、金融机构和宏观政策变化。",
+  "translationStatus": "translated"
+}

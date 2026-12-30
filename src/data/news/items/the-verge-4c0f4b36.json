@@ -1,0 +1,26 @@
+{
+  "source": "The Verge",
+  "category": "ai-tech",
+  "originalTitle": "PlayStation has been training AI on your personal data for months",
+  "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it […]",
+  "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+  "publishedAt": "2026-12-29T13:57:14.000Z",
+  "id": "the-verge-4c0f4b36",
+  "slug": "the-verge-4c0f4b36",
+  "content": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony’s updated privacy policy allows it to use personal information to develop and train “artificial intelligence and machine learning models,” with the changes effective from September 29th, 2026. Here’s the full notification that was emailed out to PlayStation users: > We want to let you know that we are updating our user Privacy Policy, effective from 29 September 2026. These updates are intended to make our Privacy Policy more consistent and easier to understand and navigate. > The new global Privacy Policy brings together previous, region-specific versions into a single global policy that applies across all our PlayStation services. For certain countries and regions, additional information is included in the policy where this is required by local laws. > We have also expanded and clarified some parts of the policy to better explain how we may use your personal information to operate our services, including to develop, enhance, and optimize new technologies, such as AI powered tools and capabilities. No action is needed from you for these changes to take effect. Personal information gathered by Sony may include names, usernames, passwords, email addresses, physical addresses, date of birth, billing information, and more. Archival snapshots of the PlayStation policy show that the updated sections around AI training were quietly added in September despite Sony only now choosing to notify its users. Sony hasn’t provided a clear way for anyone to keep their personal information out of AI training datasets. We’ve asked Sony if it’s allowing PlayStation users to opt out of the AI training policy, and will update if we hear back.",
+  "fetchedAt": "2026-12-30T03:36:05.112Z",
+  "score": 72,
+  "sourceWeight": 80,
+  "tags": [
+    "AI",
+    "全球",
+    "安全"
+  ],
+  "rank": 18,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "几个月来，PlayStation 一直在根据你的个人数据训练 AI",
+  "chineseSummary": "尽管索尼上周才通知用户这一变化，但在过去几个月里，索尼可能一直在使用从 PlayStation 账户自动收集的个人数据来训练其人工智能系统。根据截至 12 月 26 日发送给 PlayStation 用户（包括 Verge 编辑 Tom Warren）的通知，索尼更新的隐私政策允许 [...]",
+  "chineseContent": "尽管索尼上周才通知用户这一变化，但在过去几个月里，索尼可能一直在使用从 PlayStation 账户自动收集的个人数据来训练其人工智能系统。根据截至 12 月 26 日发送给 PlayStation 用户（包括 Verge 编辑 Tom Warren）的通知，索尼更新后的隐私政策允许其使用个人信息来开发和训练“人工智能和机器学习模型”，这些更改自 2026 年 9 月 29 日起生效。以下是通过电子邮件发送给 PlayStation 用户的完整通知：> 我们想让您知道，我们正在更新我们的用户隐私政策，自 2026 年 9 月 29 日起生效。这些更新旨在使我们的隐私政策更加一致、更易于理解和导航。 > 新的全球隐私政策将以前的、特定于地区的版本合并为适用于我们所有 PlayStation 服务的单一全球政策。对于某些国家和地区，如果当地法律要求，政策中会包含其他信息。 > 我们还扩展并澄清了政策的某些部分，以更好地解释我们如何使用您的个人信息来运营我们的服务，包括开发、增强和优化新技术，例如人工智能驱动的工具和功能。您无需执行任何操作即可使这些更改生效。索尼收集的个人信息可能包括姓名、用户名、密码、电子邮件地址、实际地址、出生日期、账单信息等。 PlayStation 政策的档案快照显示，尽管索尼现在才选​​择通知用户，但有关人工智能训练的更新部分已于 9 月份悄然添加。索尼尚未为任何人提供保存个人信息的明确方法",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

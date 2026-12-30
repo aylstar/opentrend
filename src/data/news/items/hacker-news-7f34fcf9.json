@@ -1,0 +1,25 @@
+{
+  "source": "Hacker News",
+  "category": "ai-tech",
+  "originalTitle": "Unauthorized exfiltration from a testing environment",
+  "summary": "1567 points · 786 comments",
+  "content": "Security teams recently identified unauthorized external access to a standalone testing environment. Here's what we know.\n\nOn December 24 and 25, 2026, Google experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models. The attacker exploited a vulnerability involving an employee credential to obtain copies of code from versions of two widely available AI models — Gemini 4 Hydrogen and Gemini 4 Carbon.\n\nOur security teams blocked the attacker’s access to the testing environment. There are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data. We have seen no indication that the perpetrator accessed our other models — including our unreleased, next-generation offerings. Our products and operations continue to operate normally. We are working with law enforcement to investigate the incident and identify the attacker.\n\nMore broadly, we have seen a number of attempts to access, distill, or exfiltrate code of AI models from Google and other AI companies. To counter these attack campaigns, we combine automated detection, anti-distillation sampling, and rapid account enforcement with the layered controls of Google’s Secure AI Framework (SAIF).\n\nCountering fast-moving adversaries targeting leading AI companies requires collective defense. We’ll keep doing our part by sharing threat intelligence, coordinating with partners, restricting misuse, strengthening our defenses, and helping to raise the bar across the industry.",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+  "publishedAt": "2026-12-29T14:16:35.000Z",
+  "points": 1567,
+  "id": "hacker-news-7f34fcf9",
+  "slug": "hacker-news-7f34fcf9",
+  "fetchedAt": "2026-12-30T03:36:05.111Z",
+  "score": 80,
+  "sourceWeight": 86,
+  "tags": [
+    "科技"
+  ],
+  "rank": 2,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "未经授权从测试环境中泄露",
+  "chineseSummary": "1567 分 · 786 条评论",
+  "chineseContent": "安全团队最近发现对独立测试环境进行未经授权的外部访问。这是我们所知道的。\n\n2026 年 12 月 24 日至 25 日，谷歌托管 Gemini 模型的独立云测试环境遭受网络入侵。攻击者利用涉及员工凭证的漏洞从两个广泛使用的人工智能模型（Gemini 4 Hydrogen 和 Gemini 4 Carbon）的版本中获取代码副本。\n\n我们的安全团队阻止了攻击者访问测试环境。没有任何迹象表明模型被篡改、内部人员参与或未经授权访问客户、用户或培训数据。我们没有发现任何迹象表明犯罪者访问了我们的其他模型 - 包括我们未发布的下一代产品。我们的产品和运营继续正常运行。我们正在与执法部门合作调查该事件并确定攻击者的身份。\n\n更广泛地说，我们已经看到了许多从谷歌和其他人工智能公司获取、提取或窃取人工智能模型代码的尝试。为了应对这些攻击活动，我们将自动检测、反蒸馏采样和快速帐户执行与 Google 安全人工智能框架 (SAIF) 的分层控制相结合。\n\n对抗针对领先人工智能公司的快速移动的对手需要集体防御。我们将继续尽自己的一份力量，分享威胁情报、与合作伙伴协调、限制滥用、加强防御以及帮助提高整个行业的标准。",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

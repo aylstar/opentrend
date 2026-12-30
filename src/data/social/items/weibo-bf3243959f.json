@@ -1,0 +1,21 @@
+{
+  "id": "weibo-bf3243959f",
+  "slug": "weibo-金晨路人缘",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 16,
+  "title": "金晨路人缘",
+  "summary": "微博热榜第 16 位：金晨路人缘。",
+  "url": "https://s.weibo.com/weibo?q=%E9%87%91%E6%99%A8%E8%B7%AF%E4%BA%BA%E7%BC%98",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-30T03:22:31.442Z",
+  "fetchedAt": "2026-12-30T03:38:20.834Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}
