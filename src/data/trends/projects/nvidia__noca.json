@@ -8,12 +8,12 @@
   "language": "Python",
   "githubUrl": "https://github.com/NVIDIA/NOCA",
   "docsUrl": "https://docs.nvidia.com/noca/docs/overview",
-  "stars": 14572,
-  "forks": 1311,
-  "openIssues": 125,
+  "stars": 15011,
+  "forks": 1368,
+  "openIssues": 129,
   "license": "Apache-2.0",
-  "pushedAt": "2026-12-29T20:53:22Z",
-  "updatedAt": "2026-12-30T03:32:25Z",
+  "pushedAt": "2026-12-31T02:30:06Z",
+  "updatedAt": "2026-12-31T03:42:49Z",
   "createdAt": "2026-07-21T22:04:12Z",
   "archived": false,
   "trendWindows": [
@@ -29,14 +29,14 @@
   ],
   "recommendation": 2.3,
   "readmeExcerpt": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/readme/noca-dark.svg\">\n    <img src=\"docs/readme/noca-light.svg\" width=\"820\" alt=\"NVIDIA-Labs Open Computer Agent (NOCA)\">\n  </picture>\n</p>\n\n<h3 align=\"center\">Run AI agents across multiple desktops from one terminal.</h3>\n\n<p align=\"center\">\n  <a href=\"https://github.com/NVIDIA\"><img src=\"docs/readme/nvidia.svg\" alt=\"NVIDIA\"></a>\n  <a href=\"https://arxiv.org/abs/2612.29645\"><img src=\"docs/readme/arxiv.svg\" alt=\"arXiv 2612.29645\"></a>\n  <a href=\"https://arxiv.org/pdf/2612.29645\"><img src=\"docs/readme/paper.svg\" alt=\"NOCA paper (PDF)\"></a>\n  <a href=\"https://research.nvidia.com/ai-security/five-controls-help-keep-computer-use-agents-within-scope\"><img src=\"docs/readme/blog.svg\" alt=\"Blog NVIDIA\"></a>\n  <a href=\"LICENSE\"><img src=\"docs/readme/license.svg\" alt=\"License: Apache 2.0\"></a>\n</p>\n\n<p align=\"center\">\n  <strong>\n  <a href=\"https://nvidia-noca.docs.buildwithfern.com/noca/docs/overview\">Docs</a> &nbsp;·&nbsp;\n  <a href=\"https://nvidia-noca.docs.buildwithfern.com/noca/docs/quickstart\">Quick Start</a> &nbsp;·&nbsp;\n  <a href=\"docs/cli/README.md\">CLI Reference</a> &nbsp;·&nbsp;\n  <a href=\"examples/demos/README.md\">Examples</a> &nbsp;·&nbsp;\n  <a href=\"https://arxiv.org/abs/2612.29645\">Paper</a> &nbsp;·&nbsp;\n  <a href=\"https://research.nvidia.com/ai-security/five-controls-help-keep-computer-use-agents-within-scope\">Blog</a> &nbsp;·&nbsp;\n  <a href=\"SECURITY.md\">Security</a>\n  </strong>\n</p>\n\n**NOCA** is an experimental toolkit for researchers studying secure computer use by AI agents across desktop applications, browsers and terminals. Use it to run a task on an isolated target machine, vary the models used for planning and execution, and inspect tool approvals, recorded actions and outcomes.\n\nNOCA provides the agent and tools to configure, run, and inspect experiments. [NVIDIA OpenShell](https://github.com/NVIDIA/OpenShell) provides the sandbox the agent runs in, with runtime controls for filesystem and network access. The target machine is separate from the agent sandbox; its controllers act through the target user's session.\n\nhttps://github.com/user-attachments/assets/e2138b01-bcf1-4cb4-9120-080ea8edf0b7\n\n<p align=\"center\">\n  <sub>An example experiment with eight VMs, eight sandboxes and eight tasks running in parallel, scripted from one terminal.</sub>\n</p>\n\nStart with the [quickstart](hosted_docs/docs/quickstart/index.mdx) to set up NOCA, run your first task, and inspect its answer and recorded actions. Then choose a task from the [repeatable examples](examples/demos/README.md).\n\n## Research focus\n\n- **Security controls:** study how sandbox policies, credential separation and tool approvals constrain agent access and actions.\n- **Planning and execution:** investigate how agents turn natural-language goals into actions across graphical applications, browsers and shells.\n- **Model configurations:** compare models used for planning, execution and ass",
-  "generatedAt": "2026-12-30T03:35:45.155Z",
+  "generatedAt": "2026-12-31T03:46:08.571Z",
   "analysis": {
     "oneLine": "NOCA 是一个面向学术研究或资料整理的效率工具，适合用于改善文献检索、阅读、整理和研究输出流程。",
     "problem": "研究工作中资料分散、阅读链路长、引用和笔记难以结构化沉淀",
     "audience": "研究人员、学生、行业分析师、知识工作者",
     "detailParagraphs": [
       "NOCA 更准确地说是一个面向学术研究或资料整理的效率工具，而不是一个只因为短期热度上榜的仓库。对国内用户来说，判断重点不应停留在 README 的自我描述，而要看它是否能解决一个真实、可复用、可持续维护的工作流问题：研究工作中资料分散、阅读链路长、引用和笔记难以结构化沉淀。",
-      "如果把它放进实际使用场景，NOCA 的价值主要来自改善文献检索、阅读、整理和研究输出流程。当前 Star 约 14,572，说明它已经具备一定社区关注度，但商业用户更需要继续验证三件事：是否能嵌入现有业务流程，是否能由团队基于 Python 技术栈持续维护，以及是否能形成稳定交付而不是一次性 Demo。",
+      "如果把它放进实际使用场景，NOCA 的价值主要来自改善文献检索、阅读、整理和研究输出流程。当前 Star 约 15,011，说明它已经具备一定社区关注度，但商业用户更需要继续验证三件事：是否能嵌入现有业务流程，是否能由团队基于 Python 技术栈持续维护，以及是否能形成稳定交付而不是一次性 Demo。",
       "从商业化和私有化角度看，适合包装成研究工作流模板或内部知识生产工具，付费价值取决于是否真正减少资料整理和写作前处理时间。重点核对数据来源、文件格式、引用管理工具兼容性和本地化使用体验。当前最需要警惕的是：风险在于不同研究场景差异较大，自动化效果需要真实任务验证。因此建议先用一个小范围真实任务做部署测试，再决定它适合作为内部工具、客户方案组件，还是仅作为趋势观察样本。"
     ],
     "scenarios": [

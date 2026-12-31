@@ -1,0 +1,21 @@
+{
+  "id": "weibo-c0c3985bd8",
+  "slug": "weibo-跨年红包",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 15,
+  "title": "跨年红包",
+  "summary": "微博热榜第 15 位：跨年红包。",
+  "url": "https://s.weibo.com/weibo?q=%E8%B7%A8%E5%B9%B4%E7%BA%A2%E5%8C%85",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-31T03:32:32.094Z",
+  "fetchedAt": "2026-12-31T03:47:19.159Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

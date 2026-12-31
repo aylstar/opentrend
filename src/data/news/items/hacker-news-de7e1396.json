@@ -1,0 +1,25 @@
+{
+  "source": "Hacker News",
+  "category": "ai-tech",
+  "originalTitle": "Ladybird is now available for Windows",
+  "summary": "980 points · 469 comments",
+  "content": "Andreas Kling &mdash; Wed, 30 Dec 2026\n\nHello friends! The Ladybird alpha is now available for Windows. You can download it today, starting with version 2026.53.0.\n\nWe were originally going to do this much later. But so many of you kept asking for it that we made it a priority, and here we are. :^)\n\nThis is a native Windows build, with the same engine as on macOS and Linux. It draws pages with Direct3D, decodes video on the GPU, and runs web content in a sandbox. It integrates with various Windows services like spell checking and media controls, etc. When there’s a new version, Ladybird can download and install it for you. For now, it’s for x64 PCs only.\n\nOur Windows version is the youngest of the three, so expect some bugs that macOS and Linux don’t have. Please tell us when you find one! You can report a broken site from inside the browser, and after a crash, you can read the crash report and decide whether to send it. Reports from the first month of the alpha have helped us fix a lot of problems, and there are far more kinds of Windows PCs out there than we could ever test ourselves.\n\nAs before, we make no promises about security in the alpha. If you break into Ladybird on Windows, please tell us how so we can fix it.\n\nThank you to our sponsors and donors, who make it possible for us to work on this full-time, and to everyone who has been testing the alpha and sending us reports.\n\nI’m really happy that many more of you can now try Ladybird. We have a lot of work ahead of us on Windows, and we’re looking forward to your feedback!",
+  "url": "https://ladybird.org/posts/windows-alpha/",
+  "publishedAt": "2026-12-30T16:50:14.000Z",
+  "points": 980,
+  "id": "hacker-news-de7e1396",
+  "slug": "hacker-news-de7e1396",
+  "fetchedAt": "2026-12-31T03:46:29.002Z",
+  "score": 84,
+  "sourceWeight": 86,
+  "tags": [
+    "科技"
+  ],
+  "rank": 1,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "Ladybird 现在可用于 Windows",
+  "chineseSummary": "980 分 · 469 条评论",
+  "chineseContent": "安德烈亚斯·克林 — 2026 年 12 月 30 日，星期三\n\n朋友们大家好！ Ladybird alpha 现已可用于 Windows。您今天就可以下载它，从版本 2026.53.0 开始。\n\n我们本来打算稍后再做这件事。但你们中的许多人一直要求它，因此我们将其作为优先事项，我们就在这里。 :^)\n\n这是原生 Windows 版本，具有与 macOS 和 Linux 上相同的引擎。它使用 Direct3D 绘制页面，在 GPU 上解码视频，并在沙箱中运行 Web 内容。它集成了各种 Windows 服务，如拼写检查和媒体控制等。当有新版本时，Ladybird 可以为您下载并安装它。目前，它仅适用于 x64 PC。\n\n我们的 Windows 版本是三个版本中最年轻的，因此可能会出现一些 macOS 和 Linux 没有的错误。当您找到时请告诉我们！您可以从浏览器内部报告损坏的网站，崩溃后，您可以阅读崩溃报告并决定是否发送它。 Alpha 版第一个月的报告帮助我们解决了很多问题，而且 Windows PC 的种类远远超出了我们自己测试的范围。\n\n和以前一样，我们对 Alpha 版的安全性不做任何承诺。如果您在 Windows 上侵入 Ladybird，请告诉我们如何修复它。\n\n感谢我们的赞助商和捐助者，他们使我们能够全职从事这项工作，并感谢所有测试 alpha 并向我们发送报告的人。\n\n我很高兴现在有更多人可以尝试 Ladybird。我们在 Windows 上还有很多工作要做，期待您的反馈！",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

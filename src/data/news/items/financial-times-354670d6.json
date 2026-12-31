@@ -1,0 +1,27 @@
+{
+  "source": "Financial Times",
+  "category": "finance",
+  "originalTitle": "US stocks slip after Fed minutes hint at further rate rises",
+  "summary": "Tech shares come under selling pressure as worries over high borrowing costs prevail in thin year-end trading",
+  "url": "https://www.ft.com/content/f68a9c97-3391-4b6b-9108-01383187b6bf?syn-25a6b1a6=1",
+  "publishedAt": "2026-12-30T21:14:13.000Z",
+  "id": "financial-times-354670d6",
+  "slug": "financial-times-354670d6",
+  "content": "Tech shares come under selling pressure as worries over high borrowing costs prevail in thin year-end trading",
+  "fetchedAt": "2026-12-31T03:46:29.012Z",
+  "score": 90,
+  "sourceWeight": 93,
+  "tags": [
+    "科技",
+    "全球",
+    "金融",
+    "财经"
+  ],
+  "rank": 13,
+  "contentStatus": "fetch-failed",
+  "chineseTitle": "美联储会议纪要暗示进一步加息后美股下跌",
+  "chineseSummary": "由于年底交易清淡，对高借贷成本的担忧盛行，科技股面临抛售压力",
+  "chineseContent": "由于年底交易清淡，对高借贷成本的担忧盛行，科技股面临抛售压力",
+  "whyItMatters": "这条信息属于财经市场信号，适合用于观察利率、汇率、股债商品、金融机构和宏观政策变化。",
+  "translationStatus": "translated"
+}

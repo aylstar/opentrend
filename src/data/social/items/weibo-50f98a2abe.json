@@ -1,0 +1,21 @@
+{
+  "id": "weibo-50f98a2abe",
+  "slug": "weibo-明日方舟",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 8,
+  "title": "明日方舟",
+  "summary": "微博热榜第 8 位：明日方舟。",
+  "url": "https://s.weibo.com/weibo?q=%E6%98%8E%E6%97%A5%E6%96%B9%E8%88%9F",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2026-12-31T03:32:32.094Z",
+  "fetchedAt": "2026-12-31T03:47:19.159Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

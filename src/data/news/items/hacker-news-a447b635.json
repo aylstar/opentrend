@@ -1,0 +1,26 @@
+{
+  "source": "Hacker News",
+  "category": "ai-tech",
+  "originalTitle": "SpaceX used Anthropic AI to train Grok",
+  "summary": "471 points · 393 comments",
+  "content": "https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert...",
+  "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+  "publishedAt": "2026-12-30T18:09:34.000Z",
+  "points": 471,
+  "id": "hacker-news-a447b635",
+  "slug": "hacker-news-a447b635",
+  "fetchedAt": "2026-12-31T03:46:29.003Z",
+  "score": 78,
+  "sourceWeight": 86,
+  "tags": [
+    "AI",
+    "全球"
+  ],
+  "rank": 4,
+  "contentStatus": "fetch-failed",
+  "chineseTitle": "SpaceX 使用 Anthropic AI 训练 Grok",
+  "chineseSummary": "471 分 · 393 条评论",
+  "chineseContent": "https://archive.ph/G6gAj，https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert...",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

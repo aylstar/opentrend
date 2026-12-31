@@ -1,0 +1,25 @@
+{
+  "source": "The Verge",
+  "category": "ai-tech",
+  "originalTitle": "Google’s Gemini AI code breach is being investigated by the FBI",
+  "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 […]",
+  "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+  "publishedAt": "2026-12-30T14:28:47.000Z",
+  "id": "the-verge-bc8eb16a",
+  "slug": "the-verge-bc8eb16a",
+  "content": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing “a person familiar with the matter,” the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 Hydrogen and Carbon models remains unconfirmed. In the absence of detailed information on what was stolen, speculation has spread on X and Reddit that the hack could be as serious as the theft of Gemini model weights. Weights, the numerical parameters that determine how AI models achieve their outputs, would be highly valuable and create a major security risk far beyond Google in the hands of an attacker. Google didn’t respond to The Verge’s request for comment on exactly what was taken. The company described the attack as “material cybersecurity incidents” in its SEC filing. The attack took place on December 24th and 25th, according to a blog post published by Google yesterday, with the company reporting “a cyber intrusion into a standalone cloud testing environment hosting Gemini models.” Google said that “copies of code” from its Gemini 4 Hydrogen and Gemini 4 Carbon models were obtained by the infiltrator by exploiting a vulnerability using Google employee credentials. The company says it’s working with law enforcement to identify the hacker. “Our security teams blocked the attacker’s access to the testing environment. There are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data,” Google said in the attack disclosure. “We have seen no indication that the perpetrator accessed our other models — including our unreleased, next-generation offerings.” Gemini 4 Hydrogen and Carbon were both released in November 2026. While Gemini Hydrogen is pitched as a workhorse AI model for Search and everyday tasks, Google says that Gemini Carbon provides its “strongest cybersecurity capabilities to date.” “More broadly, we have seen a number of attempts to access, distill, or exfiltrate code of AI models from Google and other AI companies,” Google said in the disclosure blog. “Countering fast-moving adversaries targeting leading AI companies requires collective defense. We’ll keep doing our part by sharing threat intelligence, coordinating with partners, restricting misuse, strengthening our defenses, and helping to raise the bar across the industry.”",
+  "fetchedAt": "2026-12-31T03:46:29.005Z",
+  "score": 72,
+  "sourceWeight": 80,
+  "tags": [
+    "AI",
+    "安全"
+  ],
+  "rank": 16,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "FBI 正在调查谷歌 Gemini AI 代码泄露事件",
+  "chineseSummary": "据报道，美国联邦调查局正在调查针对谷歌的网络攻击，该攻击使黑客能够从最近发布的两个 Gemini AI 模型中窃取代码。英国《金融时报》援引“一位知情人士”的话说，谷歌正在与该机构合作解决这一事件，尽管从 Gemini 4 中被盗的东西的程度 […]",
+  "chineseContent": "据报道，美国联邦调查局正在调查针对谷歌的网络攻击，该攻击使黑客能够从最近发布的两个 Gemini AI 模型中窃取代码。英国《金融时报》援引“一位知情人士”的话说，谷歌正在与该机构合作解决这一事件，但 Gemini 4 氢和碳模型中被盗的程度仍未得到证实。由于缺乏有关被盗内容的详细信息，X 和 Reddit 上纷纷猜测此次黑客攻击可能与盗窃 Gemini 模型权重一样严重。权重是决定人工智能模型如何实现输出的数值参数，它具有极高的价值，并且在攻击者手中会造成远远超出谷歌范围的重大安全风险。谷歌没有回应 The Verge 就所拍摄内容发表评论的请求。该公司在向美国证券交易委员会提交的文件中将此次攻击描述为“重大网络安全事件”。根据谷歌昨天发布的一篇博客文章，此次攻击发生在 12 月 24 日至 25 日，该公司报告称“托管 Gemini 模型的独立云测试环境遭到网络入侵”。谷歌表示，渗透者利用谷歌员工凭据利用漏洞获得了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 型号的“代码副本”。该公司表示正在与执法部门合作以查明黑客身份。谷歌在攻击披露中表示：“我们的安全团队阻止了攻击者访问测试环境。没有任何迹象表明存在模型篡改、内部人员参与或未经授权访问客户、用户或培训数据的情况。” “我们没有发现任何迹象表明犯罪者访问了我们的其他模型 - 包括我们未发布的下一代产品。” Gemini 4 氢和碳我们",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

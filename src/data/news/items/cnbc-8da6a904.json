@@ -1,0 +1,24 @@
+{
+  "source": "CNBC",
+  "category": "finance",
+  "originalTitle": "Prediction market traders are split on rate outlook for 2027",
+  "summary": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.",
+  "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
+  "publishedAt": "2026-12-30T19:47:49.000Z",
+  "id": "cnbc-8da6a904",
+  "slug": "cnbc-8da6a904",
+  "content": "Traders on prediction markets are undecided on what is the most likely path for the Federal Reserve to take interest rates next year.\n\nOn platform Kalshi , speculators place just under one-in-three odds that the central bank will hike rates exactly two times in 2027. Under this contract, one rate hike is defined as a 25 basis point increase, which means that a 50 basis point increase at one meeting would count as two hikes.\n\nHowever, Kalshi also shows a 26% likelihood that the Fed raises rates by just 25 basis points next year. There's a 21% chance that the central bank hikes rates three times for a total of 75 basis points.\n\nContracts on Kalshi are resolved using official announcements from the Federal Reserve.\n\nTraders on prediction market platform Polymarket place 45% odds for two hikes in 2026. Those contracts consider a rate increase of any magnitude at a given central bank meeting to be one hike alone.\n\nThe Fed raised rates at its September and December meetings this year, lifting its federal funds target range by a total of 50 basis points to 4% to 4.25%. Investors are broadly expecting more hikes in 2027, according to CME FedWatch .\n\nInflation remains stubborn and holds well above the Fed's 2% target, with November's personal consumption expenditures price index growing at an annual rate of 3.8%.\n\n\"Almost all participants judged that further increases in the target range for the federal funds rate would likely be appropriate under their baseline outlooks,\" according to minutes of the Fed's December meeting released on Wednesday.\n\nAt that same meeting, the median forecast by members of the policymaking Federal Open Market Committee showed two 25-basis-point hikes in 2027 , though eight members saw three hikes of the same size during the period.\n\nDisclosure: CNBC and Kalshi have a commercial relationship that includes customer acquisition and a minority investment.",
+  "fetchedAt": "2026-12-31T03:46:29.007Z",
+  "score": 90,
+  "sourceWeight": 88,
+  "tags": [
+    "金融"
+  ],
+  "rank": 17,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "预测市场交易者对 2027 年利率前景存在分歧",
+  "chineseSummary": "交易员也认为该行明年加息 25、50 或 75 个基点的可能性类似。",
+  "chineseContent": "预测市场上的交易员尚未确定美联储明年最有可能加息的路径。\n\n在 Kalshi 平台上，投机者认为央行将在 2027 年加息两次的可能性略低于三分之一。根据该合约，一次加息被定义为加息 25 个基点，这意味着在一次会议上加息 50 个基点将被视为两次加息。\n\n然而，Kalshi 还显示，美联储明年加息 25 个基点的可能性为 26%。央行加息三次、总计75个基点的可能性为21%。\n\nKalshi 合同是根据美联储的官方公告解决的。\n\n预测市场平台 Polymarket 上的交易员认为 2026 年两次加息的可能性为 45%。这些合约认为，在特定央行会议上任何幅度的加息都算作一次加息。\n\n美联储在今年9月和12月的会议上加息，将联邦基金目标区间总共上调50个基点至4%至4.25%。根据 CME FedWatch 的数据，投资者普遍预期 2027 年将有更多加息。\n\n通货膨胀依然顽固，远高于美联储2%的目标，11月份个人消费支出价格指数年增长率为3.8%。\n\n周三公布的美联储 12 月会议纪要显示，“几乎所有参与者都认为，根据他们的基准前景，进一步提高联邦基金利率目标区间可能是合适的”。\n\n在同一次会议上，决策联邦公开市场委员会成员的预测中值显示 2027 年将两次加息 25 个基点，尽管八名成员在此期间预测了 3 次相同规模的加息。\n\n披露：CNBC 和 Kalshi 之间存在商业关系，包括客户获取和少数股权投资。",
+  "whyItMatters": "这条信息属于财经市场信号，适合用于观察利率、汇率、股债商品、金融机构和宏观政策变化。",
+  "translationStatus": "translated"
+}

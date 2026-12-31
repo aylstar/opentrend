@@ -1,0 +1,25 @@
+{
+  "source": "Hacker News",
+  "category": "ai-tech",
+  "originalTitle": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+  "summary": "1098 points · 741 comments",
+  "content": "I applied for an engineering role and was sent a 90-minute HackerRank assessment that requires their Desktop App on macOS. Before you can even see a question, the app blocks you from continuing unless you grant: - Screen Recording - Accessibility - Full Disk Access On macOS, Full Disk Access isn't a narrow \"check system security settings\" toggle it's a broad TCC grant that bypasses sandboxing for a closed-source binary. Meanwhile, HackerRank's own \"Desktop App Mode\" knowledge base article (updated Dec 22, 2026) lists webcam, display checks, and screen sharing, without mentioning Full Disk Access or Accessibility at all. I'm in a position where I can walk away from the process, so I did. My bigger concern is candidates who actually need the job and don't have much leverage to say no. Link to their doc: https://support.hackerrank.com/articles/5973590014-hackerrank-desktop-app-mode How are people handling this? Separate macOS user account, burner machine, or just declining?",
+  "url": "https://news.ycombinator.com/item?id=51090202",
+  "publishedAt": "2026-12-28T16:44:20.000Z",
+  "points": 1098,
+  "id": "hacker-news-9937366a",
+  "slug": "hacker-news-9937366a",
+  "fetchedAt": "2026-12-31T03:46:29.003Z",
+  "score": 68,
+  "sourceWeight": 86,
+  "tags": [
+    "科技"
+  ],
+  "rank": 20,
+  "contentStatus": "source-fulltext",
+  "chineseTitle": "问 HN：现在编码测试需要全磁盘访问正常吗？",
+  "chineseSummary": "1098 分 · 741 条评论",
+  "chineseContent": "我申请了一个工程职位，并收到了一份 90 分钟的 HackerRank 评估，需要他们在 macOS 上的桌面应用程序。在您看到问题之前，应用程序会阻止您继续，除非您授予： - 屏幕录制 - 辅助功能 - 全盘访问 在 macOS 上，全盘访问不是狭义的“检查系统安全设置”切换，而是广泛的 TCC 授权，可绕过闭源二进制文件的沙箱。与此同时，HackerRank 自己的“桌面应用程序模式”知识库文章（于 2026 年 12 月 22 日更新）列出了网络摄像头、显示检查和屏幕共享，但根本没有提及完整磁盘访问或可访问性。我处于可以放弃这个过程的位置，所以我就这么做了。我更担心的是那些真正需要这份工作却没有太多说服力的候选人。链接到他们的文档：https://support.hackerrank.com/articles/5973590014-hackerrank-desktop-app-mode 人们如何处理这个问题？单独的 macOS 用户帐户、刻录机，还是只是拒绝？",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}
