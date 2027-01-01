@@ -8,12 +8,12 @@
   "language": "C++",
   "githubUrl": "https://github.com/jesdga95/basalt",
   "docsUrl": "https://basaltllm.com",
-  "stars": 11269,
-  "forks": 1979,
-  "openIssues": 608,
+  "stars": 11467,
+  "forks": 2017,
+  "openIssues": 561,
   "license": "MIT",
-  "pushedAt": "2026-12-31T02:32:39Z",
-  "updatedAt": "2026-12-31T03:45:57Z",
+  "pushedAt": "2027-01-01T03:30:15Z",
+  "updatedAt": "2027-01-01T03:42:16Z",
   "createdAt": "2026-10-06T22:17:02Z",
   "archived": false,
   "trendWindows": [
@@ -28,14 +28,14 @@
   ],
   "recommendation": 2.7,
   "readmeExcerpt": "<p align=\"center\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/basalt-lockup-dark.png\"><img src=\"assets/basalt-lockup-light.png\" alt=\"Basalt\" width=\"480\"></picture></p>\n\nBasalt is a local inference engine for large language models: **Qwen3.8-Flash-Next**, **DeepSeek-V4.1-Flash**, **Qwen3.8-27B**, **Qwen4-35B-A3B**, **Qwen3.6-35B-A3B** (opt-in), **Hy4.1-flash**, **Hy4-flash**, **Inkling 2 Mini**, **ERNIE-5.5-Flash**, **Gemma 4**, **GLM-5.3-Flash**, **Mistral 5 Nano** and **Muse Glimmer 1.5**. It runs\non an NVIDIA Blackwell GPU (sm_120) on Linux and Windows x64, and on the integrated Blackwell of the DGX Spark and the RTX Spark\n(Arm64, sm_121), with what does not fit in VRAM\n(the experts of a mixture-of-experts model) in system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: [basaltllm.com](https://basaltllm.com).\n\n<p align=\"center\"><img src=\"docs/img/frontend.webp\" alt=\"The Basalt web UI while a reply streams\" width=\"720\"></p>\n\n**Help wanted:** spare Blackwell compute for testing? See [Contributing](CONTRIBUTING.md#other-ways-to-help).\n\nQuestions, help or just hanging out: join the [Discord](https://discord.gg/HMakYWw9G6).\n\n<p align=\"center\">\n  <a href=\"https://github.com/sponsors/jesdga95\"><img src=\"assets/donate/github.svg\" height=\"44\" alt=\"Sponsor on GitHub\"></a>\n  <a href=\"https://ko-fi.com/jesdga\"><img src=\"assets/donate/kofi.svg\" height=\"44\" alt=\"Support on Ko-fi\"></a>\n  <a href=\"https://paypal.me/jesdga\"><img src=\"assets/donate/paypal.svg\" height=\"44\" alt=\"Donate on PayPal\"></a>\n</p>\n\nInstalling a release for the first time? Follow the [step-by-step installation guide](docs/install.md).\n\n## Requirements\n\n- Linux x86-64 with AVX2, or Windows 10 1903+ x64, with an NVIDIA Blackwell GPU (compute capability 12.0) ([platforms](docs/platforms.md)).\n- Or a DGX Spark or another GB10 machine: Linux Arm64 with its integrated Blackwell GPU (12.1) ([Arm64](docs/arm64.md)).\n- Or an RTX Spark laptop: Windows on Arm with the N1X's integrated Blackwell GPU (12.1) and CUDA 13.4+ ([Arm64](docs/arm64.md#windows-on-arm)).\n- Use an R580 or newer NVIDIA driver on x64 and Linux Arm64. Windows Arm64 needs R616 or newer. See [driver and library requirements](docs/platforms.md#release-archives).\n- Native installs need CUDA 13 cuBLAS at runtime. Source builds need the CUDA 13 toolkit, CMake 3.30+ for presets or 3.24+ for [manual configuration](docs/building.md), and GCC 13+ on Linux or MSVC 19.44+ on Windows. The presets use Ninja on Linux and Visual Studio 2022+ with the C++ workload on Windows.\n- Check [memory sizing](docs/metrics.md) and [GPU placement](docs/configuration/gpus.md) before downloading a pack. With `-DPEER_ADA=ON` or `-DPEER_AMPERE=ON`, [supported older cards](docs/configuration/gpus.md#an-older-peer-card) can handle experts for selected models. The main GPU must be Blackwell.\n- The prebuilt Linux archives need glibc 2.38 and a libstdc++ with `GLIBCXX_3.4.32` (GCC 13's), so they do no",
-  "generatedAt": "2026-12-31T03:46:13.811Z",
+  "generatedAt": "2027-01-01T03:53:05.583Z",
   "analysis": {
     "oneLine": "basalt 是一个多媒体生成或模型能力相关项目，适合用于验证图像、视频或模型生成能力在内容生产中的可用性。",
     "problem": "内容团队和 AI 应用团队需要低成本评估新模型能否进入真实生产流程",
     "audience": "AI 应用开发者、内容团队、设计团队、独立开发者",
     "detailParagraphs": [
       "basalt 更准确地说是一个多媒体生成或模型能力相关项目，而不是一个只因为短期热度上榜的仓库。对国内用户来说，判断重点不应停留在 README 的自我描述，而要看它是否能解决一个真实、可复用、可持续维护的工作流问题：内容团队和 AI 应用团队需要低成本评估新模型能否进入真实生产流程。",
-      "如果把它放进实际使用场景，basalt 的价值主要来自验证图像、视频或模型生成能力在内容生产中的可用性。当前 Star 约 11,269，说明它已经具备一定社区关注度，但商业用户更需要继续验证三件事：是否能嵌入现有业务流程，是否能由团队基于 C++ 技术栈持续维护，以及是否能形成稳定交付而不是一次性 Demo。",
+      "如果把它放进实际使用场景，basalt 的价值主要来自验证图像、视频或模型生成能力在内容生产中的可用性。当前 Star 约 11,467，说明它已经具备一定社区关注度，但商业用户更需要继续验证三件事：是否能嵌入现有业务流程，是否能由团队基于 C++ 技术栈持续维护，以及是否能形成稳定交付而不是一次性 Demo。",
       "从商业化和私有化角度看，商业价值取决于生成质量、推理成本、版权边界和工作流集成能力，适合先做小样本评测。重点核对显存要求、模型权重下载、推理速度、许可证和国内网络可访问性。当前最需要警惕的是：风险在算力成本、版权合规、模型稳定性和部署复杂度。因此建议先用一个小范围真实任务做部署测试，再决定它适合作为内部工具、客户方案组件，还是仅作为趋势观察样本。"
     ],
     "scenarios": [

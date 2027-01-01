@@ -1,0 +1,25 @@
+{
+  "source": "Hacker News",
+  "category": "ai-tech",
+  "originalTitle": "ChatGPT Desktop uploads local code with training and analytics off",
+  "summary": "1347 points · 475 comments",
+  "content": "https://github.com/openai/codex/issues/71902 https://x.com/thsottiaux/status/2138705110570336332",
+  "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+  "publishedAt": "2026-12-31T15:01:25.000Z",
+  "points": 1347,
+  "id": "hacker-news-ec06a507",
+  "slug": "hacker-news-ec06a507",
+  "fetchedAt": "2027-01-01T03:53:20.639Z",
+  "score": 89,
+  "sourceWeight": 86,
+  "tags": [
+    "科技"
+  ],
+  "rank": 1,
+  "contentStatus": "fetch-failed",
+  "chineseTitle": "ChatGPT Desktop 在关闭训练和分析的情况下上传本地代码",
+  "chineseSummary": "1347 分 · 475 条评论",
+  "chineseContent": "https://github.com/openai/codex/issues/71902 https://x.com/thsottiaux/status/2138705110570336332",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

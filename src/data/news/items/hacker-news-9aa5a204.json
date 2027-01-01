@@ -1,0 +1,25 @@
+{
+  "source": "Hacker News",
+  "category": "ai-tech",
+  "originalTitle": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+  "summary": "100 points · 115 comments",
+  "content": "Over the past month, many Anthropic decisions have completely changed how I see the company: - An Anthropic RL researcher wrote in a since-deleted personal post that \"Claude should be allowed to kill in some circumstances,\" and later that \"The elite who are in control do not need to be human\" ( https://x.com/mgrczyk/status/2136614860826067238 ). Anthropic's communications head said the first post was not OK ( https://x.com/edwinarbus/status/2137292865768436062 ). - Anthropic ran an undisclosed test in Claude Desktop ( https://support.claude.com/en/articles/19289096-removing-a-f... ) that collected device and system information from some personal accounts. It almost appears like spyware. After users found it ( https://x.com/WildVariable01/status/2137028909870858703 ), Anthropic ended the test, said it is deleting the data, and admitted the code was broader than necessary. - Anthropic expanded its safeguards ( https://www.anthropic.com/news/claude-opus-5-6 ). This blocks legitimate work ( https://news.ycombinator.com/item?id=50968353 ), and a preprint ( https://arxiv.org/abs/2612.42575 ) found Opus 5.6 refused 50 of 200 sensitive research questions, compared with 11 for Opus 5.5. - Since Opus 5.6, outside users can't use the newest Opus for LLM pretraining research ( https://www.anthropic.com/news/expanding-safeguards-ai-resea... ), but Anthropic's internal research models have no such limit. Anthropic's team is intelligent and capable, and they surely expected pushback on at least some of these. They went ahead anyway, which does suggest, at least to me, that these were deliberate tradeoffs. What do you think is driving this? Is it a change in direction?",
+  "url": "https://news.ycombinator.com/item?id=51140488",
+  "publishedAt": "2026-12-31T23:58:38.000Z",
+  "points": 100,
+  "id": "hacker-news-9aa5a204",
+  "slug": "hacker-news-9aa5a204",
+  "fetchedAt": "2027-01-01T03:53:20.639Z",
+  "score": 73,
+  "sourceWeight": 86,
+  "tags": [
+    "科技"
+  ],
+  "rank": 8,
+  "contentStatus": "source-fulltext",
+  "chineseTitle": "问 HN：如何解释 Anthropic 最近一系列不受欢迎的决定？",
+  "chineseSummary": "100 分 · 115 条评论",
+  "chineseContent": "在过去的一个月里，许多 Anthropic 的决定完全改变了我对公司的看法： - 一位 Anthropic RL 研究员在一篇后来被删除的个人帖子中写道，“应该允许克劳德在某些情况下杀人”，后来又说“控制的精英不需要是人类”（https://x.com/mgrczyk/status/2136614860826067238）。 Anthropic 的通讯主管表示第一篇文章不太好（https://x.com/edwinarbus/status/2137292865768436062）。 - Anthropic 在 Claude Desktop (https://support.claude.com/en/articles/19289096-removing-a-f...) 中运行了一项未公开的测试，该测试从一些个人帐户收集设备和系统信息。它几乎看起来像间谍软件。用户找到它后（https://x.com/WildVariable01/status/2137028909870858703），Anthropic结束了测试，表示正在删除数据，并承认代码比必要的更广泛。 - Anthropic 扩大了其保障措施 ( https://www.anthropic.com/news/claude-opus-5-6 )。这会阻止合法工作 (https://news.ycombinator.com/item?id=50968353)，预印本 (https://arxiv.org/abs/2612.42575) 发现 Opus 5.6 拒绝了 200 个敏感研究问题中的 50 个，而 Opus 5.5 则拒绝了 11 个。 - 从Opus 5.6开始，外部用户不能使用最新的Opus进行LLM预训练研究（https://www.anthropic.com/news/expanding-safeguards-ai-resea...），但Anthropic的内部研究模型没有这样的限制。 Anthropic 的团队聪明而有能力，他们肯定预计至少其中一些会受到阻力。不管怎样，他们还是继续了，这确实表明，至少对我来说，这些都是经过深思熟虑的权衡。您认为是什么推动了这一趋势？是方向的改变吗？",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

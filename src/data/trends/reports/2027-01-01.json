@@ -1,0 +1,91 @@
+{
+  "slug": "2027-01-01",
+  "date": "2027-01-01",
+  "title": "2027年01月01日 GitHub 趋势项目报告",
+  "description": "汇总 GitHub 周榜和月榜项目，面向国内用户提供中文解读、部署判断和商业价值筛选。",
+  "generatedAt": "2027-01-01T03:53:08.380Z",
+  "stats": {
+    "totalProjects": 17,
+    "weeklyProjects": 10,
+    "monthlyProjects": 10,
+    "averageRecommendation": 2.5
+  },
+  "sections": {
+    "recommended": [
+      "opendatalab__mineru",
+      "baarai__artex",
+      "langbot-app__langbot"
+    ],
+    "weekly": [
+      "thysrael__horizon",
+      "0x0funky__agent-sprite-forge",
+      "kalil0321__reverse-api-engineer",
+      "opendatalab__mineru",
+      "panniantong__agent-reach",
+      "bittersecurity__decepticon",
+      "nextlevelbuilder__ui-ux-pro-max-skill",
+      "anhao__ai-pose-gallery-zh",
+      "sergebulaev__linkedin-skills",
+      "shinyobjectz__raea"
+    ],
+    "monthly": [
+      "thysrael__horizon",
+      "0x0funky__agent-sprite-forge",
+      "bittersecurity__decepticon",
+      "jesdga95__basalt",
+      "leonxlnx__cinetic",
+      "langbot-app__langbot",
+      "google-gemini__demolab",
+      "baarai__artex",
+      "stablyai__orca",
+      "openai__plugins"
+    ],
+    "commercial": [
+      "thysrael__horizon",
+      "0x0funky__agent-sprite-forge",
+      "kalil0321__reverse-api-engineer",
+      "opendatalab__mineru",
+      "panniantong__agent-reach",
+      "bittersecurity__decepticon"
+    ],
+    "deployable": [
+      "thysrael__horizon",
+      "0x0funky__agent-sprite-forge",
+      "kalil0321__reverse-api-engineer",
+      "opendatalab__mineru",
+      "panniantong__agent-reach",
+      "bittersecurity__decepticon"
+    ],
+    "risky": [
+      "thysrael__horizon",
+      "0x0funky__agent-sprite-forge",
+      "kalil0321__reverse-api-engineer",
+      "opendatalab__mineru",
+      "panniantong__agent-reach",
+      "bittersecurity__decepticon"
+    ]
+  },
+  "summary": {
+    "overview": "本期共纳入 17 个项目，其中周趋势 10 个、月趋势 10 个。筛选重点不是热度本身，而是项目是否具备明确场景、可部署性、商业复用价值和持续跟踪意义。",
+    "conclusion": "建议先把高推荐项目作为选型观察池，再对部署成本、许可协议、数据安全和国内网络依赖进行人工复核。对商业用户而言，真正有价值的是把热门项目转化为可验证的内部效率工具、客户解决方案或学习样本。"
+  },
+  "projectSlugs": [
+    "thysrael__horizon",
+    "0x0funky__agent-sprite-forge",
+    "kalil0321__reverse-api-engineer",
+    "opendatalab__mineru",
+    "panniantong__agent-reach",
+    "bittersecurity__decepticon",
+    "nextlevelbuilder__ui-ux-pro-max-skill",
+    "anhao__ai-pose-gallery-zh",
+    "sergebulaev__linkedin-skills",
+    "shinyobjectz__raea",
+    "jesdga95__basalt",
+    "leonxlnx__cinetic",
+    "langbot-app__langbot",
+    "google-gemini__demolab",
+    "baarai__artex",
+    "stablyai__orca",
+    "openai__plugins"
+  ]
+}

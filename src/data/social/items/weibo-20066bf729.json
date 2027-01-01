@@ -1,0 +1,21 @@
+{
+  "id": "weibo-20066bf729",
+  "slug": "weibo-2027新年贺词",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 1,
+  "title": "2027新年贺词",
+  "summary": "微博热榜第 1 位：2027新年贺词。",
+  "url": "https://s.weibo.com/weibo?q=2027%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2027-01-01T03:42:30.573Z",
+  "fetchedAt": "2027-01-01T03:53:57.495Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

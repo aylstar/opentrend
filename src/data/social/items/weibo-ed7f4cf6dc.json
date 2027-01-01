@@ -1,0 +1,21 @@
+{
+  "id": "weibo-ed7f4cf6dc",
+  "slug": "weibo-湖南卫视杀疯了",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 8,
+  "title": "湖南卫视杀疯了",
+  "summary": "微博热榜第 8 位：湖南卫视杀疯了。",
+  "url": "https://s.weibo.com/weibo?q=%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86%E6%9D%80%E7%96%AF%E4%BA%86",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2027-01-01T03:42:30.573Z",
+  "fetchedAt": "2027-01-01T03:53:57.495Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}
