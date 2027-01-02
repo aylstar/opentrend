@@ -1,0 +1,21 @@
+{
+  "id": "weibo-aeb03b03cd",
+  "slug": "weibo-跨年舞台top1",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 9,
+  "title": "跨年舞台TOP1",
+  "summary": "微博热榜第 9 位：跨年舞台TOP1。",
+  "url": "https://s.weibo.com/weibo?q=%E8%B7%A8%E5%B9%B4%E8%88%9E%E5%8F%B0TOP1",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2027-01-02T03:22:34.056Z",
+  "fetchedAt": "2027-01-02T03:35:02.239Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

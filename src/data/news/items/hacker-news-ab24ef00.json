@@ -1,0 +1,25 @@
+{
+  "source": "Hacker News",
+  "category": "ai-tech",
+  "originalTitle": "localhost has automatic subdomains",
+  "summary": "912 points · 202 comments",
+  "content": "Something I only found out recently: localhost has automatic subdomains that all resolve to 127.0.0.1 . For example, anything.localhost , or you can even go deeper and have many.nested.subdomains.localhost .\n\nThis is particularly handy for development of non-trivial web apps/sites/services that might involve a few different domains – not only because you don't have to tinker with /etc/hosts , but because browsers treat these domains as secure, even without HTTPS. So everything \"just works\" as it would if accessed over HTTPS.",
+  "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+  "publishedAt": "2027-01-01T12:46:10.000Z",
+  "points": 912,
+  "id": "hacker-news-ab24ef00",
+  "slug": "hacker-news-ab24ef00",
+  "fetchedAt": "2027-01-02T03:34:19.926Z",
+  "score": 83,
+  "sourceWeight": 86,
+  "tags": [
+    "科技"
+  ],
+  "rank": 1,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "localhost 有自动子域",
+  "chineseSummary": "912 分 · 202 条评论",
+  "chineseContent": "我最近才发现： localhost 有自动子域，全部解析为 127.0.0.1 。例如， everything.localhost ，或者您甚至可以更深入并拥有 Many.nested.subdomains.localhost 。\n\n这对于开发可能涉及几个不同域的重要 Web 应用程序/站点/服务特别方便 - 不仅因为您不必修改 /etc/hosts ，而且因为浏览器将这些域视为安全的，即使没有 HTTPS。因此，一切都“正常工作”，就像通过 HTTPS 访问一样。",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "weibo-ae6031ec96",
+  "slug": "weibo-伊朗",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 20,
+  "title": "伊朗",
+  "summary": "微博热榜第 20 位：伊朗。",
+  "url": "https://s.weibo.com/weibo?q=%E4%BC%8A%E6%9C%97",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2027-01-02T03:22:34.056Z",
+  "fetchedAt": "2027-01-02T03:35:02.239Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

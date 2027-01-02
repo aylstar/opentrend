@@ -1,0 +1,21 @@
+{
+  "id": "weibo-7d1834a72c",
+  "slug": "weibo-穆杰塔巴",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 1,
+  "title": "穆杰塔巴",
+  "summary": "微博热榜第 1 位：穆杰塔巴。",
+  "url": "https://s.weibo.com/weibo?q=%E7%A9%86%E6%9D%B0%E5%A1%94%E5%B7%B4",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2027-01-02T03:22:34.056Z",
+  "fetchedAt": "2027-01-02T03:35:02.239Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

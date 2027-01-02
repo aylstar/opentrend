@@ -8,12 +8,12 @@
   "language": "TypeScript",
   "githubUrl": "https://github.com/shinyobjectz/raea",
   "docsUrl": "https://renderanything.ai",
-  "stars": 9693,
-  "forks": 692,
-  "openIssues": 25,
+  "stars": 10357,
+  "forks": 734,
+  "openIssues": 27,
   "license": "NOASSERTION",
-  "pushedAt": "2026-12-31T22:55:41Z",
-  "updatedAt": "2027-01-01T03:52:45Z",
+  "pushedAt": "2027-01-01T21:24:12Z",
+  "updatedAt": "2027-01-02T03:27:07Z",
   "createdAt": "2026-10-18T18:08:48Z",
   "archived": false,
   "trendWindows": [
@@ -26,14 +26,14 @@
   ],
   "recommendation": 2,
   "readmeExcerpt": "<p align=\"center\">\n  <a href=\"https://renderanything.ai\"><img src=\".github/readme/banner.webp\" width=\"100%\" alt=\"Render Anything. Make more. Learn faster. Videos, graphics and games, with your AI agent.\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"#get-it\"><b>Install</b></a> ·\n  <a href=\"https://renderanything.ai\">Website</a> ·\n  <a href=\"https://renderanything.ai/docs\">Guide</a> ·\n  <a href=\"https://renderanything.ai/4k-render-benchmark\">Benchmark</a> ·\n  <a href=\"https://github.com/shinyobjectz/raea/releases\">Releases</a>\n</p>\n\n**Render Anything makes videos, ads, motion graphics and games on your own computer.** Your AI agent does the editing, and you say what to change. The engine and its command are called `raea`.\n\nThe picture above is a film it drew: 180 frames in 0.8 seconds, from [one file of code](.github/readme/banner.tsx).\n\n## Get it\n\nMac (Apple silicon) and Linux (x86_64):\n\n```sh\ncurl -fsSL https://raea.io/install | sh\n```\n\nWindows 10 and 11, in PowerShell:\n\n```powershell\nirm https://raea.io/install.ps1 | iex\n```\n\nIt's free and needs no account. Claude Code, Codex and other agents that can run a command learn how to use it from the skill that comes with it. Then ask for something:\n\n> Cut these clips into a 15-second ad with captions. Try three openings, in 9:16 and 1:1.\n\nLinux uses the system's FFmpeg, and its sound for music: `sudo apt install ffmpeg libasound2t64 libpipewire-0.3-0`. Used raea before? [See what changed](#coming-from-02).\n\n## Every version, in one place\n\n<p align=\"center\"><img src=\".github/readme/app.webp\" width=\"100%\" alt=\"24 versions of an ad for a made-up drink in one grid: four openings, two lengths and three shapes, with one playing and a comment beside it\"></p>\n\n`raea serve` opens your work in the browser.\n\n- **Cut by the words.** raea hears who says what. Your agent picks lines, not timecodes, and captions follow when the cut changes.\n- **One cut, every version.** Openings, offers, lengths and sizes share it, so one change reaches them all.\n- **Comment on the picture.** Pause, point and write. Your agent answers with what it was and what it is now.\n- **See what works.** Find what the best posts in your field have in common, and put it in the next brief.\n\n## Fast where campaigns are slow\n\n<p align=\"center\"><img src=\".github/readme/speed.png\" width=\"100%\" alt=\"Making all 12 ads: Render Anything 36.5 seconds, Remotion 12 minutes 8, HyperFrames 14 minutes 22. Changing the price in all 12: 7.9 seconds, 12 minutes 9 and 13 minutes 33.\"></p>\n\nCampaigns repeat themselves: the same footage under a different opening or price. Render Anything makes each part once and uses it in every ad that has it, so it draws 2,062 of the campaign's 12,084 frames. You don't set anything up.\n\nThese are each tool's own render command on an M5 Pro. A script made for one campaign could have the others share parts too. [The benchmark](https://renderanything.ai/4k-render-benchmark) says how it was measured and where it won't help.\n\n## A film is ",
-  "generatedAt": "2027-01-01T03:53:05.140Z",
+  "generatedAt": "2027-01-02T03:34:05.636Z",
   "analysis": {
     "oneLine": "raea 是一个面向 AI 编程工作流的规则与提示词资产，适合用于提升 Claude Code 或同类编码 Agent 的执行稳定性。",
     "problem": "AI 编程工具容易在上下文、测试、回滚和任务边界上犯重复错误，需要可复用的工程约束",
     "audience": "使用 AI 编程的开发者、技术负责人、希望建立团队级 AI 编码规范的小团队",
     "detailParagraphs": [
       "raea 更准确地说是一个面向 AI 编程工作流的规则与提示词资产，而不是一个只因为短期热度上榜的仓库。对国内用户来说，判断重点不应停留在 README 的自我描述，而要看它是否能解决一个真实、可复用、可持续维护的工作流问题：AI 编程工具容易在上下文、测试、回滚和任务边界上犯重复错误，需要可复用的工程约束。",
-      "如果把它放进实际使用场景，raea 的价值主要来自提升 Claude Code 或同类编码 Agent 的执行稳定性。当前 Star 约 9,693，说明它已经具备一定社区关注度，但商业用户更需要继续验证三件事：是否能嵌入现有业务流程，是否能由团队基于 TypeScript 技术栈持续维护，以及是否能形成稳定交付而不是一次性 Demo。",
+      "如果把它放进实际使用场景，raea 的价值主要来自提升 Claude Code 或同类编码 Agent 的执行稳定性。当前 Star 约 10,357，说明它已经具备一定社区关注度，但商业用户更需要继续验证三件事：是否能嵌入现有业务流程，是否能由团队基于 TypeScript 技术栈持续维护，以及是否能形成稳定交付而不是一次性 Demo。",
       "从商业化和私有化角度看，它更像知识资产而非软件系统，价值在于能否转化为团队开发规范、评审清单或定制化 Agent 工作流。无需复杂部署，但需要根据团队技术栈、代码规范和安全要求改写后才能稳定使用。当前最需要警惕的是：风险在于规则泛化过度，直接复制可能不适合本地项目；需要结合真实仓库测试迭代。因此建议先用一个小范围真实任务做部署测试，再决定它适合作为内部工具、客户方案组件，还是仅作为趋势观察样本。"
     ],
     "scenarios": [

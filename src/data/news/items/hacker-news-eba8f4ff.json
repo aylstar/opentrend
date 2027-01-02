@@ -1,0 +1,25 @@
+{
+  "source": "Hacker News",
+  "category": "ai-tech",
+  "originalTitle": "What if the bottleneck is software demand, not supply?",
+  "summary": "508 points · 469 comments",
+  "content": "App store data shows a very interesting experiment’s underway. We’d been arguing for decades that software development – expensive and uncertain and slow as it has been – suffered from a supply-side bottleneck. If we could just speed up the creation of software and make it cheaper, the unmet demand would happily eat up our extra capacity.\n\nWhat app store data’s showing, though, is that as additions have been accelerating, demand has barely moved. Users aren’t downloading or using more apps.\n\nThis rather implies that the bottleneck to creating value was on the demand side all along. There’s only so many users with so much attention to spare, and we’re all competing for a share of that finite audience.\n\nFaster code generation won’t help if the demand isn’t there, and – as powerful as they are – LLMs can’t generate demand out of thin air.\n\nWill 2027 be the year we spend less time tinkering with agents and harnesses and “factories” that address nobody’s needs, and more time trying to understand whose needs aren’t being met?\n\nWhat if we’re not searching for solutions, but searching for valuable problems to solve?\n\nFounder of Codemanship Ltd and code craft coach and trainer View all posts by codemanship",
+  "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+  "publishedAt": "2027-01-01T15:43:02.000Z",
+  "points": 508,
+  "id": "hacker-news-eba8f4ff",
+  "slug": "hacker-news-eba8f4ff",
+  "fetchedAt": "2027-01-02T03:34:19.926Z",
+  "score": 78,
+  "sourceWeight": 86,
+  "tags": [
+    "科技"
+  ],
+  "rank": 3,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "如果瓶颈是软件需求而不是供应怎么办？",
+  "chineseSummary": "508 分 · 469 条评论",
+  "chineseContent": "应用商店数据显示，一项非常有趣的实验正在进行中。几十年来，我们一直认为软件开发——尽管成本高昂、不确定且缓慢——受到了供应方瓶颈的影响。如果我们能够加快软件的创建速度并使其更便宜，那么未满足的需求将很高兴地耗尽我们的额外产能。\n\n不过，应用商店数据显示，随着添加量的不断增加，需求却几乎没有变化。用户不会下载或使用更多应用程序。\n\n这恰恰意味着创造价值的瓶颈始终存在于需求方。需要关注的用户数量是有限的，而我们都在争夺有限受众的份额。\n\n如果没有需求，更快的代码生成也无济于事，而且，尽管法学硕士很强大，但它无法凭空产生需求。\n\n2027 年，我们是否会花更少的时间修补无法满足任何人需求的代理、工具和“工厂”，而花更多的时间来尝试了解谁的需求没有得到满足？\n\n如果我们不是在寻找解决方案，而是在寻找有价值的问题来解决怎么办？\n\nCodemanship Ltd 创始人兼代码工艺教练和培训师 查看 codemanship 的所有帖子",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

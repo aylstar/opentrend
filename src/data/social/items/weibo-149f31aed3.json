@@ -1,0 +1,21 @@
+{
+  "id": "weibo-149f31aed3",
+  "slug": "weibo-宝马-奔驰",
+  "platform": "weibo",
+  "platformLabel": "微博",
+  "rank": 19,
+  "title": "宝马 奔驰",
+  "summary": "微博热榜第 19 位：宝马 奔驰。",
+  "url": "https://s.weibo.com/weibo?q=%E5%AE%9D%E9%A9%AC%20%E5%A5%94%E9%A9%B0",
+  "hotValue": "",
+  "author": "",
+  "publishedAt": "2027-01-02T03:22:34.056Z",
+  "fetchedAt": "2027-01-02T03:35:02.239Z",
+  "tags": [
+    "微博",
+    "社媒热榜",
+    "每日趋势"
+  ],
+  "source": "UAPI Hotboard",
+  "sourceStatus": "live"
+}

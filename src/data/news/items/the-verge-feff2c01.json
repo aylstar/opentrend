@@ -1,0 +1,26 @@
+{
+  "source": "The Verge",
+  "category": "ai-tech",
+  "originalTitle": "Plaud says a hacker may have accessed your private recordings and conversations",
+  "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone […]",
+  "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+  "publishedAt": "2027-01-01T21:08:31.000Z",
+  "id": "the-verge-feff2c01",
+  "slug": "the-verge-feff2c01",
+  "content": "Has someone ever recorded you with a Plaud AI voice recorder? It’s possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone AI voice recorders and notetakers, one that may have recently crossed half a billion dollars in total sales. It sells AI pins and credit-card-shaped recording devices, as well as a new set of AI recording earbuds, and says it has over 3 million users worldwide. On December 15th, the company says it detected a “cybersecurity incident” — one where “certain recordings, transcriptions, and AI summaries belonging to a subset of our customers” were accessed by an “unauthorized actor.” Plaud is not saying how many customers are affected, and spokesperson Stella Hall declined to answer that question when we reached out. The company says if you are an affected customer, you’ll know because it’ll reach out to you directly, and it’ll try to let you know which specific files a hacker might have accessed. “We expect to be able to deliver this information within the Plaud application in the near future,” the company writes. It’ll also offer you 90 extra days of Plaud’s services for free. But that only helps if you’re a Plaud customer, instead of someone who was recorded by Plaud. As we’ve discussed again and again, you can’t opt-out of being recorded by devices like these. Plaid says it has “shut down the unauthorized access, notified law enforcement and hired independent cybersecurity experts,” that it is fully complying with authorities, and that the service is now safe: > Plaud devices remain secure and Plaud’s global operations have continued without disruption. Our independent cybersecurity experts have also confirmed that the unauthorized access to our AWS cloud storage has been remediated. You can read the company’s full support page here, but note that it’s missing some of the answers you deserve. We do not know how many customers or files were affected, how long hackers had access before Plaud noticed, or what might have been done with the files. Plaud would not answer those questions when we got in touch today.",
+  "fetchedAt": "2027-01-02T03:34:19.928Z",
+  "score": 72,
+  "sourceWeight": 80,
+  "tags": [
+    "AI",
+    "全球",
+    "安全"
+  ],
+  "rank": 15,
+  "contentStatus": "article-extracted",
+  "chineseTitle": "普劳德说黑客可能已经访问了你的私人录音和对话",
+  "chineseSummary": "有人用 Plaud AI 录音机给你录音过吗？黑客现在可能拥有您所说内容的完整录音、转录和/或人工智能摘要。普劳德刚刚宣布了一起数据泄露事件，一名黑客实际上访问了数据。 Plaud 是最受欢迎的独立品牌之一 [...]",
+  "chineseContent": "有人用 Plaud AI 录音机给你录音过吗？黑客现在可能拥有您所说内容的完整录音、转录和/或人工智能摘要。普劳德刚刚宣布了一起数据泄露事件，一名黑客实际上访问了数据。 Plaud 是最受欢迎的独立人工智能录音机和记事本品牌之一，该品牌最近的总销售额可能已突破 10 亿美元。该公司销售人工智能别针和信用卡形状的录音设备，以及一套新的人工智能录音耳塞，并称其在全球拥有超过 300 万用户。 12 月 15 日，该公司表示检测到一起“网络安全事件”，其中“属于我们一部分客户的某些录音、转录和人工智能摘要”被“未经授权的行为者”访问。普劳德没有透露有多少客户受到影响，发言人斯特拉·霍尔在我们联系时拒绝回答这个问题。该公司表示，如果您是受影响的客户，您就会知道，因为它会直接与您联系，并且会尝试让您知道黑客可能访问了哪些特定文件。该公司写道：“我们希望在不久的将来能够在 Plaud 应用程序中提供这些信息。”它还将为您免费提供 90 天额外的 Plaud 服务。但这仅当您是 Plaud 客户而不是由 Plaud 录制的人时才有帮助。正如我们一再讨论的那样，您无法选择不被此类设备录制。 Plaid 表示，它已经“关闭了未经授权的访问，通知了执法部门，并聘请了独立的网络安全专家”，它完全遵守当局的规定，并且该服务现在是安全的：> Plaud 设备保持安全，Plaud 的全球运营继续进行，没有中断。我们的独立",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

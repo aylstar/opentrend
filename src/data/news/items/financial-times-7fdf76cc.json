@@ -1,0 +1,26 @@
+{
+  "source": "Financial Times",
+  "category": "finance",
+  "originalTitle": "US and Israel launch new strikes on Iran as Middle East war reignites",
+  "summary": "Iranian Supreme Leader Mojtaba Khamenei was targeted in attacks that plunged the region into turmoil",
+  "url": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b",
+  "publishedAt": "2027-01-01T23:14:46.000Z",
+  "id": "financial-times-7fdf76cc",
+  "slug": "financial-times-7fdf76cc",
+  "content": "Iranian Supreme Leader Mojtaba Khamenei was targeted in attacks that plunged the region into turmoil",
+  "fetchedAt": "2027-01-02T03:34:19.934Z",
+  "score": 90,
+  "sourceWeight": 93,
+  "tags": [
+    "全球",
+    "财经",
+    "产品"
+  ],
+  "rank": 2,
+  "contentStatus": "fetch-failed",
+  "chineseTitle": "中东战争重燃，美国和以色列对伊朗发动新的打击",
+  "chineseSummary": "伊朗最高领袖哈梅内伊成为袭击目标，导致该地区陷入混乱",
+  "chineseContent": "伊朗最高领袖哈梅内伊成为袭击目标，导致该地区陷入混乱",
+  "whyItMatters": "这条信息属于财经市场信号，适合用于观察利率、汇率、股债商品、金融机构和宏观政策变化。",
+  "translationStatus": "translated"
+}

@@ -1,0 +1,27 @@
+{
+  "source": "Hacker News",
+  "category": "ai-tech",
+  "originalTitle": "Ask HN: What tools are you using to avoid AI lock in?",
+  "summary": "355 points · 322 comments",
+  "content": "If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic's recent fall from grace people are also re-learning that relying on a single vendor for critical business functions is a recipe for disaster. Furthermore, there is also a tremendous amount of volatility in the market. More capable models are being introduced every few weeks, there's talk of banning open weight models and then there's the omnipresent specter of a mass wave of bankruptcies if and when the bubble pops. With all of that in mind, what tools and models are you using to avoid vendor lock in?",
+  "url": "https://news.ycombinator.com/item?id=51147014",
+  "publishedAt": "2027-01-01T14:12:19.000Z",
+  "points": 355,
+  "id": "hacker-news-9aa8c0bc",
+  "slug": "hacker-news-9aa8c0bc",
+  "fetchedAt": "2027-01-02T03:34:19.926Z",
+  "score": 76,
+  "sourceWeight": 86,
+  "tags": [
+    "AI",
+    "全球",
+    "产品"
+  ],
+  "rank": 5,
+  "contentStatus": "summary-fallback",
+  "chineseTitle": "询问 HN：您使用哪些工具来避免 AI 锁定？",
+  "chineseSummary": "355 分 · 322 条评论",
+  "chineseContent": "如果说 2026 年教会了我们什么的话，那就是人工智能编码代理已经成为业务基础设施中不可替代的关键部分，并且它们只会变得更加重要。随着 Anthropic 最近的失宠，人们也重新认识到，依赖单一供应商来提供关键业务功能将导致灾难。此外，市场也存在巨大的波动。每隔几周就会推出更强大的模型，有人讨论禁止开放重量模型，然后一旦泡沫破灭，就会出现大规模破产浪潮的无所不在的幽灵。考虑到所有这些，您使用哪些工具和模型来避免供应商锁定？",
+  "whyItMatters": "这条信息属于 AI 与科技趋势信号，适合用于观察工具选型、产品机会、开发者关注点和技术路线变化。",
+  "translationStatus": "translated"
+}

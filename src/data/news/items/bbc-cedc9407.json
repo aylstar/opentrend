@@ -8,7 +8,7 @@
   "id": "bbc-cedc9407",
   "slug": "bbc-cedc9407",
   "content": "Australian supermarket chain Woolworths has reported losses of A$1bn this month\n\nAustralian retail giant Woolworths has revealed A$1bn ($647m, £509m) in losses this month after it suffered a cyber-attack that forced it to shut down its online operations.\n\nThe country's largest supermarket chain announced in early December that a database containing the information of 14 million customers had been breached.\n\nDays later, it said it had detected further potential \"unauthorised activity\" and shut the Woolworths and Big W department store websites and Milkrun delivery service.\n\nOn Thursday it said the worst impact of its losses, between 8 and 30 December, were in the week before Christmas \"as customer demand peaked and availability was most constrained\".\n\nAround A$860m of the total figure was related to food sales in Australia, the company's largest source of revenue.\n\nThe outage also cost the firm's Big W department stores A$80m, while its New Zealand food operations took a NZ$90m ($48.1m; £37.9m) hit.\n\nThe company said it expected online shopping at Woolworths to be restored by the end of January and that customers can now browse its website. Some Milkrun delivery services have also been restored.\n\nThe supermarket's physical stores have remained open but disruption to its distribution network has led to empty shelves in some stores, particularly regional areas.\n\nDays after the company said hackers had accessed data including the names, addresses, dates of birth and emails of its customers the Australian national broadcaster, ABC, reported that the data of 10 million customers had been put up for sale on the dark web.\n\nThe hack was one of many that have hit Australian companies in the recent weeks.\n\nAustralia Post, DIY chain Bunnings, department store David Jones, home appliances company Electrolux, fertility firm Monash IVF and the country's second largest supermarket chain Coles are among those that have also reported attacks.\n\nThe country's government has also been affected, with the Department of Home Affairs, which is responsible for cyber-security, reporting a cyber-incident just before Christmas and the Attorney General's department confirming a breach on 11 December.\n\nThe hacks have raised concerns that the rapid development of artificial intelligence (AI) has made it easier for cyber criminals to attack businesses and other organisations, including key infrastructure like water and power providers.\n\nAustralian Home Affairs Minister Tony Burke warned on 9 December that cyber-attacks that were previously two and a half years in the making could now take just 31 minutes due to hackers having access to tools that were \"previously unheard of\".",
-  "fetchedAt": "2027-01-01T03:53:20.632Z",
+  "fetchedAt": "2027-01-02T03:34:19.923Z",
   "score": 81,
   "sourceWeight": 90,
   "tags": [
@@ -16,7 +16,7 @@
     "金融",
     "安全"
   ],
-  "rank": 6,
+  "rank": 4,
   "contentStatus": "article-extracted",
   "chineseTitle": "Woolworths 称网络攻击使这家澳大利亚超市巨头损失 6.47 亿美元",
   "chineseSummary": "本月早些时候，在黑客侵入其系统后，该零售商关闭了其网站。",

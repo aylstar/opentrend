@@ -8,12 +8,12 @@
   "language": "Python",
   "githubUrl": "https://github.com/sergebulaev/linkedin-skills",
   "docsUrl": "https://cccrafts.ai",
-  "stars": 9808,
-  "forks": 1243,
-  "openIssues": 32,
+  "stars": 9976,
+  "forks": 1247,
+  "openIssues": 34,
   "license": "MIT",
   "pushedAt": "2026-12-29T11:04:26Z",
-  "updatedAt": "2027-01-01T03:51:43Z",
+  "updatedAt": "2027-01-02T03:11:08Z",
   "createdAt": "2026-04-14T16:35:45Z",
   "archived": false,
   "trendWindows": [
@@ -30,14 +30,14 @@
   ],
   "recommendation": 2.3,
   "readmeExcerpt": "<p align=\"center\">\n  <img src=\"assets/linkedin-skills-hero.png\" alt=\"12 Claude Code and Codex skills for LinkedIn marketing — open source, MIT licensed\" width=\"900\" />\n</p>\n\n# LinkedIn Marketing Skills for Claude Code and Codex\n\n<p align=\"center\">\n  <a href=\"https://github.com/hesreallyhim/awesome-claude-code\"><img src=\"https://awesome.re/mentioned-badge.svg\" alt=\"Mentioned in Awesome Claude Code\"></a>\n  <img src=\"https://img.shields.io/github/v/release/sergebulaev/linkedin-skills?color=1E40AF&label=release\" alt=\"Latest release\">\n  <img src=\"https://img.shields.io/badge/Claude_Code-Compatible-D97757?logo=anthropic&logoColor=white\" alt=\"Claude Code Compatible\">\n  <img src=\"https://img.shields.io/badge/Codex-Compatible-111827\" alt=\"Codex Compatible\">\n  <img src=\"https://img.shields.io/badge/Claude-Skills-8A63D2\" alt=\"Claude Skills\">\n  <img src=\"https://img.shields.io/badge/License-MIT-22C55E.svg\" alt=\"MIT License\">\n  <img src=\"https://img.shields.io/github/stars/sergebulaev/linkedin-skills?style=social\" alt=\"GitHub stars\">\n  <img src=\"https://img.shields.io/badge/PRs-welcome-F59E0B.svg\" alt=\"PRs Welcome\">\n</p>\n\n**Claude skills for LinkedIn.** 12 Claude Code and Codex skills that write LinkedIn posts, comments, and replies in your voice. They draft content, strip AI tells, and wait for your approval before anything gets published. No coding required.\n\n> **On another platform too?** The same team ships matching marketing skill bundles for [X (Twitter)](https://github.com/sergebulaev/x-skills) · [Instagram](https://github.com/sergebulaev/instagram-skills) · [YouTube](https://github.com/sergebulaev/youtube-skills) · [TikTok](https://github.com/sergebulaev/tiktok-skills) · [Threads](https://github.com/sergebulaev/threads-skills) · [Facebook](https://github.com/sergebulaev/facebook-skills). Same voice engine, same approve-before-publish flow.\n\n## Install\n\nPick whichever way you use Claude Code or Codex:\n\n### Codex CLI\n\n```bash\ncodex plugin marketplace add sergebulaev/linkedin-skills\ncodex plugin add linkedin-skills@linkedin-skills\n```\n\nTo test a local clone before publishing changes:\n\n```bash\ngit clone https://github.com/sergebulaev/linkedin-skills.git\ncd linkedin-skills\ncodex plugin marketplace add .\ncodex plugin add linkedin-skills@linkedin-skills\n```\n\n### claude.ai (web)\n\n1. Open [claude.ai](https://claude.ai) and click **Customize** in the sidebar\n2. Open the **Plugins** tab\n3. Click **Add**\n4. Choose **Add marketplace** → **Add from a repository**\n5. Paste `sergebulaev/linkedin-skills` there and sync\n6. Find the plugin under **Discover**, then click **Add**\n7. Done. The skills activate automatically when you ask about LinkedIn.\n\n> Note: Skills/Plugins require a paid Claude plan (Pro, Max, Team, or Enterprise) with code execution enabled.\n\n### Claude Desktop (Mac / Windows)\n\n1. Open Claude Desktop\n2. Click **Customize** in the left sidebar, then open the **Plugins** tab\n3. Click the **Add** dropdown at the top right and choose **Add marketplace**\n4. ",
-  "generatedAt": "2027-01-01T03:53:04.733Z",
+  "generatedAt": "2027-01-02T03:34:06.045Z",
   "analysis": {
     "oneLine": "linkedin-skills 是一个面向个人私有 AI 助手的开源项目，适合用于把个人知识、工具调用和 AI 能力组织成可自主管理的工作入口。",
     "problem": "个人和小团队在使用 AI 时，往往面临数据分散、工具链割裂、隐私不可控和工作流难沉淀的问题",
     "audience": "重视隐私的个人用户、AI 工具重度使用者、希望自建 AI 工作台的小团队",
     "detailParagraphs": [
       "linkedin-skills 更准确地说是一个面向个人私有 AI 助手的开源项目，而不是一个只因为短期热度上榜的仓库。对国内用户来说，判断重点不应停留在 README 的自我描述，而要看它是否能解决一个真实、可复用、可持续维护的工作流问题：个人和小团队在使用 AI 时，往往面临数据分散、工具链割裂、隐私不可控和工作流难沉淀的问题。",
-      "如果把它放进实际使用场景，linkedin-skills 的价值主要来自把个人知识、工具调用和 AI 能力组织成可自主管理的工作入口。当前 Star 约 9,808，说明它已经具备一定社区关注度，但商业用户更需要继续验证三件事：是否能嵌入现有业务流程，是否能由团队基于 Python 技术栈持续维护，以及是否能形成稳定交付而不是一次性 Demo。",
+      "如果把它放进实际使用场景，linkedin-skills 的价值主要来自把个人知识、工具调用和 AI 能力组织成可自主管理的工作入口。当前 Star 约 9,976，说明它已经具备一定社区关注度，但商业用户更需要继续验证三件事：是否能嵌入现有业务流程，是否能由团队基于 Python 技术栈持续维护，以及是否能形成稳定交付而不是一次性 Demo。",
       "从商业化和私有化角度看，价值不在“又一个聊天界面”，而在能否把私有数据、任务流程和工具调用沉淀为稳定入口；若部署体验足够顺滑，可以包装成私有 AI 助手或企业内部效率工作台。应重点核对本地模型或外部模型依赖、数据存储位置、权限控制、插件/工具调用边界，以及是否支持 Docker 或服务器长期运行。当前最需要警惕的是：风险集中在隐私承诺是否有工程实现支撑、AI 能力是否依赖海外服务、长期维护是否稳定，以及普通用户部署门槛是否过高。因此建议先用一个小范围真实任务做部署测试，再决定它适合作为内部工具、客户方案组件，还是仅作为趋势观察样本。"
     ],
     "scenarios": [
